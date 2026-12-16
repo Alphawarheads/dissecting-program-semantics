@@ -1,0 +1,20 @@
+brackets 1 6 56 61 119 132
+palindrome 10 48 72 73 107 112
+divisibility_primes 13 24 25 31 59 75 82 94 96 150
+digit_properties 36 78 97 104 108 113 131 146 155
+number_representation 44 65 79 84 156
+recurrences 39 46 55 63 106 123 130 139
+scalar_arithmetic 2 41 49 53 60 76 77 92 99 102 138 144 159
+geometry 45 71 127 157
+numeric_reduction 4 8 47 85 115 121 122 133 142 151
+extremum_selection 20 35 68 74 120 136 153 158
+ordered_sequences 3 9 52 57 109 114 126 135
+combinations 0 40 43 83 110 147
+sorting 19 33 37 70 86 88 105 116 145 149
+frequency_sets 16 26 34 54 58 69 111
+text_counting 18 23 64 66 91 98
+text_transformation 11 27 28 51 89 93 140 161
+filtering 7 29 30 117 143 163
+parsing 17 67 101 160
+validation_patterns 80 95 118 124 134 141 154
+sequence_construction 5 14 15 21 42 62 81 87 100 129 152

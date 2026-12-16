@@ -1,0 +1,45 @@
+# Dissecting Program Semantics in Small Code Language Models
+## A Neuron-Level Study Across Programming Languages and Tasks
+
+This repository accompanies the December 15, 2026 paper snapshot. We study recurrence of high-attribution modules in 532,000 T1 generations from five checkpoints, seven programming languages and 152 shared HumanEval problems. Head-level evidence is exploratory. Repeated module selection alone cannot establish a causal circuit.
+
+| Experiment | Measurement | Snapshot |
+|---|---|---|
+| 1 | Same problem, repeated attempts and outcome separation | 1,076 of 1,202 eligible instances had positive pooled same-ID gains |
+| 2.1 | Different problems within one language | 3/21 supported pass vs. fail differences |
+| 2.2 | Matched IDs across languages | 25/34 supported passing contrasts, 16/34 failing |
+| 2.3 | Related vs. unrelated problems | 3/18 supported passing contrasts, 2/18 failing |
+| 2.4 | Five tasks at a common attribution position | 0/897 supported under strict scoring. T2 had severe JSON formatting failures |
+| 2.5 | Four versions of the opening instruction | Interim results for Qwen2.5-Coder and Qwen3 only |
+
+## Reproduce the paper summaries and plots
+
+Run these commands from the project root in a clean Python environment. The summary check uses the standard library. Figure generation uses the pinned plotting dependencies.
+
+```sh
+python scripts/check_results.py
+python -m pip install -r requirements.txt
+python scripts/figures.py
+```
+
+See the [data dictionary](tables/README.md) for the 13 CSV tables, eligibility rules and scoring policies. The summary script recomputes aggregate counts and medians from the tables and reads their stored statistical support flags. It does not rerun the permutation tests.
+
+![Module recurrence and matched head frequencies](figures/recurrence.png)
+
+Figure 1 uses the 100-row binary selection matrix in [module_selection.tsv](figures/module_selection.tsv). The first column indicates passing. The next 48 alternate attention and MLP inclusion indicators for layers 0 through 23. The lower panels use the matched head counts in [E1_heatmap.csv](tables/E1_heatmap.csv).
+
+![Contrasts across questions, languages and categories](figures/contrasts.png)
+
+Figure 2 shows eligible comparisons in percentage points. Filled dots meet the support criterion. Orange bars mark medians. The horizontal scales differ across panels.
+
+## Statistical analysis with private inputs
+
+The [statistical scripts](scripts/statistics) preserve the analysis routines for researchers with access to the underlying run artifacts. Raw answers, model weights, private traces and cluster launch files are excluded. These scripts require the original intermediate inputs and write derived data outside the frozen tables.
+
+- **Experiment 1** — Set `STATS_DIR` to a directory containing the per-language NPZ records and run `python scripts/statistics/analysis.py --language python`. Use `--smoke` for a reduced test. The records store problem ID, seed, length, outcome, code hash, truncation and top-module membership.
+- **2.1 and 2.2** — Run `transfer.py` with the Coder NPZ files under `results/statistical_review_v1` and the other models under `results/cross_model_repeat_v1/<model>/statistics`. The script checks the results against the frozen E1 summary.
+- **2.3** — With those same inputs and PyTorch installed, run `categories.py 0 1` and then `aggregate_categories.py`. Category labels are provided in `groups.txt`.
+- **2.4** — Run `tasks.py` with `cases.json` and the 20 numbered JSONL attribution shards in `results/xtask24_v1`.
+- **2.5** — Set `MODEL_KEY` and run `wording.py` with the P1 statistics under `results/cross_model_repeat_v1/<model>/statistics` and P2 through P4 under `results/multi_prompt_v1/<model>/<opening>/statistics`. This is the multi-model driver.
+
+Keep subsequent analysis snapshots in distinct commits so each version of the paper can reference the exact results it reports.
