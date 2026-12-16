@@ -1,0 +1,417 @@
+left,right,title_match,jaccard
+AOJ Courses:ALDS1_12_B,AOJ Courses:ALDS1_12_C,0,0.9206
+AOJ Courses:ALDS1_14_A,AOJ Courses:ALDS1_14_B,0,0.7697
+AOJ Courses:ALDS1_4_A,AOJ Courses:ALDS1_4_B,0,0.7612
+AOJ Courses:CGL_2_B,AOJ Courses:CGL_7_A,1,0.0374
+AOJ Courses:CGL_7_B,AOJ Courses:CGL_7_C,0,0.7214
+AOJ Courses:DPL_1_B,AOJ Courses:DPL_1_F,0,0.7603
+AOJ Courses:DPL_1_B,AOJ Courses:DPL_1_H,0,0.7725
+AOJ Courses:DPL_1_F,AOJ Courses:DPL_1_H,0,0.7572
+AOJ Courses:DPL_3_A,AOJ Courses:DPL_3_B,0,0.8073
+AOJ Courses:DPL_5_A,AOJ Courses:DPL_5_B,0,0.7366
+AOJ Courses:DPL_5_B,AOJ Courses:DPL_5_C,0,0.751
+AOJ Courses:DPL_5_A,AOJ Courses:DPL_5_D,0,0.7769
+AOJ Courses:DPL_5_B,AOJ Courses:DPL_5_E,0,0.7186
+AOJ Courses:DPL_5_C,AOJ Courses:DPL_5_F,0,0.7186
+AOJ Courses:DPL_5_D,AOJ Courses:DPL_5_F,0,0.7256
+AOJ Courses:DPL_5_A,AOJ Courses:DPL_5_G,0,0.75
+AOJ Courses:DPL_5_D,AOJ Courses:DPL_5_G,0,0.7378
+AOJ Courses:DPL_5_B,AOJ Courses:DPL_5_H,0,0.7441
+AOJ Courses:DPL_5_E,AOJ Courses:DPL_5_H,0,0.7315
+AOJ Courses:DPL_5_G,AOJ Courses:DPL_5_H,0,0.7045
+AOJ Courses:DPL_5_C,AOJ Courses:DPL_5_I,0,0.7519
+AOJ Courses:DPL_5_F,AOJ Courses:DPL_5_I,0,0.7945
+AOJ Courses:DPL_5_H,AOJ Courses:DPL_5_I,0,0.7181
+AOJ Courses:DPL_5_A,AOJ Courses:DPL_5_J,0,0.7529
+AOJ Courses:DPL_5_D,AOJ Courses:DPL_5_J,0,0.8157
+AOJ Courses:DPL_5_F,AOJ Courses:DPL_5_J,0,0.7026
+AOJ Courses:DPL_5_G,AOJ Courses:DPL_5_J,0,0.7739
+AOJ Courses:DPL_5_B,AOJ Courses:DPL_5_K,0,0.7198
+AOJ Courses:DPL_5_E,AOJ Courses:DPL_5_K,0,0.748
+AOJ Courses:DPL_5_F,AOJ Courses:DPL_5_K,0,0.7011
+AOJ Courses:DPL_5_H,AOJ Courses:DPL_5_K,0,0.9248
+AOJ Courses:DPL_5_J,AOJ Courses:DPL_5_K,0,0.7099
+AOJ Courses:DPL_5_F,AOJ Courses:DPL_5_L,0,0.749
+AOJ Courses:DPL_5_I,AOJ Courses:DPL_5_L,0,0.749
+AOJ Courses:DPL_5_K,AOJ Courses:DPL_5_L,0,0.7171
+AOJ Courses:ALDS1_12_A,AOJ Courses:GRL_2_A,1,0.0391
+AOJ Courses:GRL_5_D,AOJ Courses:GRL_5_E,0,0.8517
+AOJ Courses:CGL_2_D,AOJ Courses:ITP1_10_A,1,0.0547
+AOJ Courses:ALDS1_3_A,AOJ Courses:ITP2_2_A,1,0.0253
+AOJ Courses:ALDS1_3_B,AOJ Courses:ITP2_2_B,1,0.0219
+AOJ Courses:ALDS1_9_C,AOJ Courses:ITP2_2_C,1,0.0386
+AOJ Courses:ALDS1_4_B,AOJ Courses:ITP2_6_A,1,0.0348
+AOJ Courses:ITP2_6_C,AOJ Courses:ITP2_6_D,0,0.7268
+AOJ Courses:ITP2_7_C,AOJ Courses:ITP2_7_D,0,0.72
+AOJ Courses:ITP2_9_A,AOJ Courses:ITP2_9_B,0,0.7619
+AOJ Courses:ITP2_9_C,AOJ Courses:ITP2_9_D,0,0.7245
+AOJ Courses:NTL_2_C,AOJ Courses:NTL_2_F,0,0.7958
+AOJ Courses:CGL_7_C,AOJ Volumes:0010,1,0.1317
+AOJ Courses:ITP1_9_C,AOJ Volumes:0060,1,0.0349
+AOJ Volumes:0043,AOJ Volumes:0126,1,0.0581
+AOJ Volumes:0079,AOJ Volumes:0166,1,0.0465
+AOJ Courses:ALDS1_2_A,AOJ Volumes:0167,1,0.0417
+AOJ Volumes:0025,AOJ Volumes:0226,1,0.0353
+AOJ Volumes:0078,AOJ Volumes:0251,1,0.0339
+AOJ Volumes:0282,AOJ Volumes:0319,1,0.0255
+AOJ Volumes:0110,AOJ Volumes:0327,1,0.0295
+AOJ Courses:ITP1_1_C,AOJ Volumes:0345,1,0.0452
+AOJ Volumes:0340,AOJ Volumes:0442,1,0.033
+AOJ Volumes:0458,AOJ Volumes:0459,0,0.8566
+AOJ Volumes:0165,AOJ Volumes:0470,1,0.0162
+AOJ Courses:ITP1_9_C,AOJ Volumes:0500,1,0.0304
+AOJ Volumes:0060,AOJ Volumes:0500,1,0.0312
+AOJ Volumes:0017,AOJ Volumes:0512,1,0.0302
+AOJ Volumes:0475,AOJ Volumes:0515,1,0.0176
+AOJ Courses:ITP1_9_C,AOJ Volumes:0523,1,0.0418
+AOJ Volumes:0060,AOJ Volumes:0523,1,0.0435
+AOJ Volumes:0500,AOJ Volumes:0523,1,0.056
+AOJ Courses:ITP1_9_B,AOJ Volumes:0536,1,0.0206
+AOJ Volumes:0334,AOJ Volumes:0540,1,0.0136
+AOJ Volumes:0377,AOJ Volumes:0545,1,0.0219
+AOJ Volumes:0364,AOJ Volumes:0553,1,0.0183
+AOJ Courses:ITP1_8_D,AOJ Volumes:0555,1,0.0481
+AOJ Volumes:0170,AOJ Volumes:0565,1,0.0308
+AOJ Volumes:0063,AOJ Volumes:0586,1,0.05
+AOJ Courses:ITP1_4_C,AOJ Volumes:0588,1,0.0491
+AOJ Volumes:0569,AOJ Volumes:0603,1,0.0604
+AOJ Courses:ALDS1_2_A,AOJ Volumes:0607,1,0.0216
+AOJ Volumes:0167,AOJ Volumes:0607,1,0.0257
+AOJ Volumes:0033,AOJ Volumes:0617,1,0.0211
+AOJ Volumes:0566,AOJ Volumes:0639,1,0.0091
+AOJ Volumes:0544,AOJ Volumes:0642,1,0.026
+AOJ Volumes:0569,AOJ Volumes:0656,1,0.0331
+AOJ Volumes:0603,AOJ Volumes:0656,1,0.0283
+AOJ Volumes:0340,AOJ Volumes:0692,1,0.0149
+AOJ Volumes:0442,AOJ Volumes:0692,1,0.022
+AOJ Courses:ITP1_1_C,AOJ Volumes:0735,1,0.0553
+AOJ Volumes:0345,AOJ Volumes:0735,1,0.0431
+AOJ Volumes:0510,AOJ Volumes:0742,1,0.0226
+AOJ Volumes:0370,AOJ Volumes:0747,1,0.0289
+AOJ Volumes:0169,AOJ Volumes:0800,1,0.0432
+AOJ Courses:CGL_3_A,AOJ Volumes:0818,1,0.0268
+AOJ Courses:CGL_2_D,AOJ Volumes:0825,1,0.0199
+AOJ Courses:ITP1_10_A,AOJ Volumes:0825,1,0.0253
+AOJ Courses:ITP1_4_A,AOJ Volumes:1000,1,0.0565
+AOJ Courses:ALDS1_1_B,AOJ Volumes:1009,1,0.0793
+AOJ Volumes:1020,AOJ Volumes:1140,1,0.0279
+AOJ Volumes:0145,AOJ Volumes:1163,1,0.0141
+AOJ Volumes:0056,AOJ Volumes:1200,1,0.044
+AOJ Volumes:1100,AOJ Volumes:1242,1,0.0207
+AOJ Volumes:0171,AOJ Volumes:1253,1,0.019
+AOJ Volumes:0537,AOJ Volumes:1264,1,0.0151
+AOJ Volumes:0358,AOJ Volumes:1347,1,0.0179
+AOJ Volumes:0659,AOJ Volumes:1354,1,0.0182
+AOJ Volumes:0576,AOJ Volumes:1385,1,0.0177
+AOJ Volumes:0330,AOJ Volumes:1405,1,0.0085
+AOJ Volumes:0151,AOJ Volumes:1501,1,0.035
+AOJ Volumes:0364,AOJ Volumes:1505,1,0.0198
+AOJ Volumes:0553,AOJ Volumes:1505,1,0.0275
+AOJ Volumes:0502,AOJ Volumes:1506,1,0.0329
+AOJ Courses:ITP1_8_B,AOJ Volumes:1556,1,0.049
+AOJ Volumes:1361,AOJ Volumes:1604,1,0.0097
+AOJ Volumes:0334,AOJ Volumes:1665,1,0.0148
+AOJ Volumes:0540,AOJ Volumes:1665,1,0.0107
+AOJ Volumes:0804,AOJ Volumes:1677,1,0.0088
+AOJ Volumes:0169,AOJ Volumes:2024,1,0.017
+AOJ Volumes:0800,AOJ Volumes:2024,1,0.015
+AOJ Volumes:0323,AOJ Volumes:2030,1,0.015
+AOJ Volumes:0025,AOJ Volumes:2084,1,0.0213
+AOJ Volumes:0226,AOJ Volumes:2084,1,0.0221
+AOJ Volumes:0232,AOJ Volumes:2115,1,0.0206
+AOJ Volumes:0455,AOJ Volumes:2157,1,0.0164
+AOJ Volumes:1133,AOJ Volumes:2180,1,0.0132
+AOJ Courses:ITP1_9_C,AOJ Volumes:2187,1,0.0406
+AOJ Volumes:0060,AOJ Volumes:2187,1,0.0453
+AOJ Volumes:0500,AOJ Volumes:2187,1,0.0357
+AOJ Volumes:0523,AOJ Volumes:2187,1,0.0526
+AOJ Volumes:0011,AOJ Volumes:2192,1,0.0251
+AOJ Volumes:0302,AOJ Volumes:2210,1,0.0017
+AOJ Volumes:0403,AOJ Volumes:2249,1,0.0146
+AOJ Volumes:0282,AOJ Volumes:2259,1,0.0192
+AOJ Volumes:0319,AOJ Volumes:2259,1,0.0247
+AOJ Volumes:2260,AOJ Volumes:2261,1,0.1549
+AOJ Courses:DPL_2_A,AOJ Volumes:2269,1,0.0195
+AOJ Volumes:0033,AOJ Volumes:2276,1,0.036
+AOJ Volumes:0617,AOJ Volumes:2276,1,0.0177
+AOJ Courses:ITP1_4_A,AOJ Volumes:2350,1,0.0291
+AOJ Volumes:1000,AOJ Volumes:2350,1,0.031
+AOJ Volumes:1562,AOJ Volumes:2352,1,0.0354
+AOJ Courses:ITP2_5_C,AOJ Volumes:2357,1,0.0396
+AOJ Volumes:0353,AOJ Volumes:2361,1,0.0192
+AOJ Volumes:0772,AOJ Volumes:2392,1,0.0366
+AOJ Courses:NTL_1_B,AOJ Volumes:2409,1,0.0572
+AOJ Volumes:0016,AOJ Volumes:2414,1,0.0228
+AOJ Volumes:0016,AOJ Volumes:2426,1,0.0259
+AOJ Volumes:2414,AOJ Volumes:2426,1,0.02
+AOJ Volumes:0221,AOJ Volumes:2441,1,0.1261
+AOJ Courses:CGL_4_C,AOJ Volumes:2442,1,0.0345
+AOJ Volumes:1504,AOJ Volumes:2449,1,0.029
+AOJ Volumes:1688,AOJ Volumes:2490,1,0.0247
+AOJ Volumes:0334,AOJ Volumes:2516,1,0.015
+AOJ Volumes:0540,AOJ Volumes:2516,1,0.0218
+AOJ Volumes:1665,AOJ Volumes:2516,1,0.015
+AOJ Volumes:0521,AOJ Volumes:2525,1,0.0276
+AOJ Courses:ALDS1_4_C,AOJ Volumes:2534,1,0.0271
+AOJ Volumes:0720,AOJ Volumes:2547,1,0.0197
+AOJ Volumes:0544,AOJ Volumes:2548,1,0.0217
+AOJ Volumes:0642,AOJ Volumes:2548,1,0.0227
+AOJ Volumes:1510,AOJ Volumes:2550,1,0.0153
+AOJ Courses:ALDS1_12_A,AOJ Volumes:2559,1,0.0248
+AOJ Courses:GRL_2_A,AOJ Volumes:2559,1,0.0314
+AOJ Courses:ALDS1_4_C,AOJ Volumes:2630,1,0.0444
+AOJ Volumes:2534,AOJ Volumes:2630,1,0.0317
+AOJ Volumes:0561,AOJ Volumes:2657,1,0.0231
+AOJ Volumes:2552,AOJ Volumes:2660,1,0.0172
+AOJ Volumes:0566,AOJ Volumes:2662,1,0.0171
+AOJ Volumes:0639,AOJ Volumes:2662,1,0.0097
+AOJ Volumes:0358,AOJ Volumes:2664,1,0.0231
+AOJ Volumes:1347,AOJ Volumes:2664,1,0.0152
+AOJ Volumes:0457,AOJ Volumes:2671,1,0.0209
+AOJ Volumes:1688,AOJ Volumes:2681,1,0.0307
+AOJ Volumes:2490,AOJ Volumes:2681,1,0.0405
+AOJ Volumes:0452,AOJ Volumes:2704,1,0.0142
+AOJ Volumes:0373,AOJ Volumes:2755,1,0.028
+AOJ Volumes:0358,AOJ Volumes:2760,1,0.0193
+AOJ Volumes:1347,AOJ Volumes:2760,1,0.0134
+AOJ Volumes:2664,AOJ Volumes:2760,1,0.0173
+AOJ Volumes:0765,AOJ Volumes:2766,1,0.0326
+AOJ Volumes:1688,AOJ Volumes:2783,1,0.0234
+AOJ Volumes:2490,AOJ Volumes:2783,1,0.0318
+AOJ Volumes:2681,AOJ Volumes:2783,1,0.0582
+AOJ Volumes:2794,AOJ Volumes:2797,0,0.9086
+AOJ Volumes:2646,AOJ Volumes:2805,1,0.0187
+AOJ Volumes:1526,AOJ Volumes:2808,1,0.045
+AOJ Courses:ITP1_9_C,AOJ Volumes:2810,1,0.0248
+AOJ Volumes:0060,AOJ Volumes:2810,1,0.0254
+AOJ Volumes:0500,AOJ Volumes:2810,1,0.0229
+AOJ Volumes:0523,AOJ Volumes:2810,1,0.0288
+AOJ Volumes:2187,AOJ Volumes:2810,1,0.0282
+AOJ Courses:ALDS1_11_A,AOJ Volumes:2878,1,0.0196
+AOJ Volumes:2366,AOJ Volumes:2880,1,0.0249
+AOJ Volumes:2689,AOJ Volumes:2887,1,0.032
+AOJ Volumes:0826,AOJ Volumes:2896,1,0.0304
+AOJ Volumes:0009,AOJ Volumes:2898,1,0.0586
+AOJ Courses:ITP2_4_C,AOJ Volumes:2901,1,0.0219
+AOJ Volumes:0041,AOJ Volumes:2902,1,0.0302
+AOJ Volumes:0556,AOJ Volumes:2937,1,0.0333
+AOJ Volumes:0569,AOJ Volumes:2943,1,0.0283
+AOJ Volumes:0603,AOJ Volumes:2943,1,0.0255
+AOJ Volumes:0656,AOJ Volumes:2943,1,0.0232
+AOJ Volumes:2952,AOJ Volumes:2953,0,0.9029
+AOJ Volumes:2667,AOJ Volumes:2958,1,0.025
+AOJ Volumes:1398,AOJ Volumes:2995,1,0.0173
+AOJ Volumes:0063,AOJ Volumes:3015,1,0.0765
+AOJ Volumes:0586,AOJ Volumes:3015,1,0.0394
+AOJ Volumes:0055,AOJ Volumes:3020,1,0.0384
+AOJ Volumes:0033,AOJ Volumes:3028,1,0.033
+AOJ Volumes:0617,AOJ Volumes:3028,1,0.0163
+AOJ Volumes:2276,AOJ Volumes:3028,1,0.024
+AOJ Volumes:0749,AOJ Volumes:3045,1,0.0157
+AOJ Volumes:2273,AOJ Volumes:3047,1,0.0315
+AOJ Volumes:0170,AOJ Volumes:3051,1,0.0308
+AOJ Volumes:0565,AOJ Volumes:3051,1,0.0486
+AOJ Volumes:0587,AOJ Volumes:3054,1,0.0269
+AOJ Volumes:0820,AOJ Volumes:3059,1,0.0192
+AOJ Volumes:2562,AOJ Volumes:3060,1,0.0198
+AOJ Courses:ALDS1_6_B,AOJ Volumes:3086,1,0.0192
+AOJ Volumes:0792,AOJ Volumes:3103,1,0.0237
+AOJ Volumes:2916,AOJ Volumes:3122,1,0.1458
+AOJ Volumes:2646,AOJ Volumes:3147,1,0.0142
+AOJ Volumes:2805,AOJ Volumes:3147,1,0.0211
+AOJ Volumes:0798,AOJ Volumes:3165,1,0.0206
+AOJ Volumes:0749,AOJ Volumes:3177,1,0.0188
+AOJ Volumes:3045,AOJ Volumes:3177,1,0.0298
+AOJ Volumes:2957,AOJ Volumes:3189,1,0.0526
+AOJ Volumes:1235,AOJ Volumes:3245,1,0.0114
+AOJ Volumes:0708,AOJ Volumes:3248,1,0.0352
+AOJ Volumes:2954,AOJ Volumes:3253,1,0.0337
+AOJ Volumes:2644,AOJ Volumes:3266,1,0.0219
+AOJ Courses:ITP1_7_C,AOJ Volumes:3271,1,0.0309
+AOJ Volumes:2712,AOJ Volumes:3287,1,0.0245
+AOJ Volumes:0016,AOJ Volumes:3290,1,0.0226
+AOJ Volumes:2414,AOJ Volumes:3290,1,0.02
+AOJ Volumes:2426,AOJ Volumes:3290,1,0.0212
+AOJ Courses:ALDS1_1_B,AOJ Volumes:3296,1,0.0619
+AOJ Volumes:1009,AOJ Volumes:3296,1,0.0658
+AOJ Volumes:0705,AOJ Volumes:3299,1,0.0154
+AOJ Volumes:1383,AOJ Volumes:3306,1,0.028
+AOJ Volumes:3013,AOJ Volumes:3313,1,0.0452
+AOJ Volumes:0507,AOJ Volumes:3321,1,0.0309
+AOJ Volumes:3321,AOJ Volumes:3322,0,0.8026
+AOJ Volumes:2360,AOJ Volumes:3350,1,0.0225
+AOJ Volumes:2355,AOJ Volumes:3360,1,0.0219
+AOJ Volumes:1446,AOJ Volumes:3368,1,0.0183
+AOJ Volumes:2773,AOJ Volumes:3404,1,0.0167
+AOJ Volumes:1504,AOJ Volumes:3432,1,0.0393
+AOJ Volumes:2449,AOJ Volumes:3432,1,0.0273
+AOJ Volumes:2756,AOJ Volumes:3513,1,0.0231
+AOJ Volumes:2359,AOJ Volumes:3518,1,0.0264
+AOJ Courses:ALDS1_3_A,AOJ Volumes:3544,1,0.0203
+AOJ Courses:ITP2_2_A,AOJ Volumes:3544,1,0.0204
+AOJ Volumes:1387,AOJ Volumes:3548,1,0.0114
+AOJ Volumes:3006,AOJ Volumes:3650,1,0.0218
+AOJ Volumes:2097,AOJ Volumes:3662,1,0.0214
+AOJ Volumes:3444,AOJ Volumes:3681,1,0.0336
+AOJ Volumes:0507,AOJ Volumes:4015,1,0.025
+AOJ Volumes:3321,AOJ Volumes:4015,1,0.0273
+AOJ Volumes:1567,AOJ Volumes:4038,1,0.0266
+AOJ Volumes:0375,AOJ Volumes:4041,1,0.0211
+AOJ Volumes:4076,AOJ Volumes:4080,1,0.6734
+AOJ Volumes:0583,CSES:1081,1,0.0
+AOJ Volumes:1446,CSES:1090,1,0.0
+AOJ Volumes:3368,CSES:1090,1,0.0
+CSES:1132,CSES:1133,0,0.7134
+CSES:1137,CSES:1138,0,0.8165
+CSES:1635,CSES:1636,0,0.7294
+CSES:1640,CSES:1641,0,0.7333
+CSES:1646,CSES:1647,0,0.8743
+CSES:1648,CSES:1649,0,0.8473
+CSES:1646,CSES:1650,0,0.8976
+CSES:1647,CSES:1650,0,0.869
+CSES:1660,CSES:1661,0,0.7077
+AOJ Volumes:1324,CSES:1669,1,0.0019
+AOJ Volumes:0403,CSES:1676,1,0.0015
+AOJ Volumes:2249,CSES:1676,1,0.0012
+CSES:1700,CSES:1701,0,0.8621
+AOJ Volumes:1088,CSES:1706,1,0.0
+AOJ Volumes:0609,CSES:1717,1,0.0
+CSES:1098,CSES:1730,0,0.8584
+CSES:2072,CSES:2073,0,0.768
+CSES:1094,CSES:2132,0,0.817
+AOJ Volumes:0765,CSES:2136,1,0.0
+AOJ Volumes:2766,CSES:2136,1,0.0
+AOJ Courses:CGL_4_A,CSES:2195,1,0.0022
+CSES:3114,CSES:3149,0,0.9016
+CSES:3220,CSES:3221,0,0.722
+CSES:3311,CSES:3312,0,0.7844
+AOJ Courses:ALDS1_10_C,CSES:3403,1,0.0
+CSES:3220,CSES:3405,0,0.7304
+CSES:3221,CSES:3405,0,0.7245
+CSES:3413,CSES:3414,0,0.871
+CSES:3415,CSES:3416,0,0.8087
+CSES:3413,CSES:3417,0,0.7313
+CSES:3417,CSES:3418,0,0.7984
+CSES:3220,CSES:3426,0,0.7254
+CSES:3221,CSES:3426,0,0.7196
+CSES:3405,CSES:3426,0,0.7457
+AOJ Volumes:0169,CodingBat:p117019,1,0.0
+AOJ Volumes:0800,CodingBat:p117019,1,0.0
+AOJ Volumes:2024,CodingBat:p117019,1,0.0013
+AOJ Volumes:2961,CodingBat:p117665,1,0.0
+AOJ Volumes:0507,CodingBat:p139586,1,0.0
+AOJ Volumes:3321,CodingBat:p139586,1,0.0
+AOJ Volumes:4015,CodingBat:p139586,1,0.0
+AOJ Volumes:0221,CodingBat:p153059,1,0.0022
+AOJ Volumes:2441,CodingBat:p153059,1,0.0
+AOJ Volumes:0019,CodingBat:p154669,1,0.0
+CodingBat:p100246,CodingBat:p164144,0,0.7627
+CodingBat:p108997,CodingBat:p173469,0,0.7105
+AOJ Volumes:2920,CodingBat:p177181,1,0.0
+AOJ Courses:ITP1_10_B,CodingBat:p194781,1,0.0
+AOJ Volumes:0066,Harvard CS50AI:0/tictactoe,1,0.0
+AOJ Volumes:0358,Harvard CS50AI:4/shopping,1,0.0
+AOJ Volumes:1347,Harvard CS50AI:4/shopping,1,0.0
+AOJ Volumes:2664,Harvard CS50AI:4/shopping,1,0.0
+AOJ Volumes:2760,Harvard CS50AI:4/shopping,1,0.0
+AOJ Volumes:2036,Harvard CS50AI:5/traffic,1,0.0003
+AOJ Volumes:1044,Harvard CS50P:2/camel,1,0.0
+AOJ Volumes:2228,Harvard CS50SQL:3/dont-panic,1,0.0
+Harvard CS50X:1/mario/less,Harvard CS50X:1/mario/more,1,0.0904
+AOJ Courses:ITP1_1_A,Harvard CS50X:1/world,1,0.0
+AOJ Volumes:0353,Harvard CS50X:3/sort,1,0.0
+AOJ Volumes:2361,Harvard CS50X:3/sort,1,0.0
+Harvard CS50X:4/filter/less,Harvard CS50X:4/filter/more,1,0.5882
+AOJ Courses:ITP1_4_C,Helsinki Java MOOC:part01-Part01_23.SimpleCalculator,1,0.0037
+AOJ Volumes:0588,Helsinki Java MOOC:part01-Part01_23.SimpleCalculator,1,0.0
+AOJ Volumes:1526,Helsinki Java MOOC:part01-Part01_33.Password,1,0.0
+AOJ Volumes:2808,Helsinki Java MOOC:part01-Part01_33.Password,1,0.0
+Helsinki Java MOOC:part02-Part02_08.NumberOfNumbers,Helsinki Java MOOC:part02-Part02_09.NumberOfNegativeNumbers,0,0.8043
+AOJ Courses:ITP1_8_B,Helsinki Java MOOC:part02-Part02_10.SumOfNumbers,1,0.0
+AOJ Volumes:1556,Helsinki Java MOOC:part02-Part02_10.SumOfNumbers,1,0.0
+AOJ Volumes:0019,Helsinki Java MOOC:part02-Part02_19.Factorial,1,0.0
+CodingBat:p154669,Helsinki Java MOOC:part02-Part02_19.Factorial,1,0.0
+AOJ Volumes:0335,Helsinki Java MOOC:part02-Part02_28.Word,1,0.0
+AOJ Volumes:3048,Helsinki Java MOOC:part02-Part02_32.Averaging,1,0.0
+AOJ Courses:ITP2_4_C,Helsinki Java MOOC:part03-Part03_18.Swap,1,0.0
+AOJ Volumes:2901,Helsinki Java MOOC:part03-Part03_18.Swap,1,0.0
+AOJ Volumes:3062,Helsinki Java MOOC:part04-Part04_07.Product,1,0.0
+AOJ Volumes:0561,Helsinki Java MOOC:part04-Part04_20.Books,1,0.0
+AOJ Volumes:2657,Helsinki Java MOOC:part04-Part04_20.Books,1,0.0
+AOJ Volumes:0711,Helsinki Java MOOC:part05-Part05_03.Cube,1,0.0
+Helsinki Java MOOC:part04-Part04_10.Song,Helsinki Java MOOC:part05-Part05_12.Song,1,0.0163
+AOJ Volumes:0561,Helsinki Java MOOC:part05-Part05_14.Books,1,0.0
+AOJ Volumes:2657,Helsinki Java MOOC:part05-Part05_14.Books,1,0.0
+Helsinki Java MOOC:part04-Part04_20.Books,Helsinki Java MOOC:part05-Part05_14.Books,1,0.0
+Helsinki Java MOOC:part02-Part02_12.AverageOfNumbers,Helsinki Java MOOC:part10-Part10_01.AverageOfNumbers,1,0.0211
+AOJ Volumes:1503,Helsinki Java MOOC:part12-Part12_06.Numbers,1,0.0
+AOJ Volumes:0165,Helsinki Java MOOC:part12-Part12_08.Lottery,1,0.0
+AOJ Volumes:0470,Helsinki Java MOOC:part12-Part12_08.Lottery,1,0.0
+Helsinki Java MOOC:part01-Part01_10.Story,Helsinki Python MOOC 2025:part01-10_story,1,0.0
+AOJ Volumes:0221,Helsinki Python MOOC 2025:part02-11_fizzbuzz,1,0.0
+AOJ Volumes:2441,Helsinki Python MOOC 2025:part02-11_fizzbuzz,1,0.0
+CodingBat:p153059,Helsinki Python MOOC 2025:part02-11_fizzbuzz,1,0.0
+Helsinki Java MOOC:part01-Part01_10.Story,Helsinki Python MOOC 2025:part02-21_story,1,0.0049
+Helsinki Python MOOC 2025:part01-10_story,Helsinki Python MOOC 2025:part02-21_story,1,0.0088
+Helsinki Python MOOC 2025:part02-17_countdown,Helsinki Python MOOC 2025:part03-02_countdown,1,0.0427
+AOJ Volumes:1503,Helsinki Python MOOC 2025:part03-03_numbers,1,0.0
+Helsinki Java MOOC:part12-Part12_06.Numbers,Helsinki Python MOOC 2025:part03-03_numbers,1,0.0
+AOJ Volumes:0730,Helsinki Python MOOC 2025:part03-23_multiplication,1,0.0
+AOJ Volumes:0019,Helsinki Python MOOC 2025:part03-25_factorial,1,0.0
+CodingBat:p154669,Helsinki Python MOOC 2025:part03-25_factorial,1,0.0
+Helsinki Java MOOC:part02-Part02_19.Factorial,Helsinki Python MOOC 2025:part03-25_factorial,1,0.0181
+CSES:1621,Helsinki Python MOOC 2025:part04-28_distinct_numbers,1,0.0
+Helsinki Python MOOC 2025:part05-04_sudoku_row,Helsinki Python MOOC 2025:part05-05_sudoku_column,0,0.7046
+AOJ Volumes:0066,Helsinki Python MOOC 2025:part05-12_tic_tac_toe,1,0.0
+Harvard CS50AI:0/tictactoe,Helsinki Python MOOC 2025:part05-12_tic_tac_toe,1,0.0032
+AOJ Volumes:3035,Helsinki Python MOOC 2025:part06-03_matrix,1,0.0
+AOJ Volumes:3676,Helsinki Python MOOC 2025:part06-15_word_search,1,0.0
+Helsinki Java MOOC:part05-Part05_02.Book,Helsinki Python MOOC 2025:part08-05_book,1,0.0
+AOJ Volumes:3013,Helsinki Python MOOC 2025:part08-14_clock,1,0.0
+AOJ Volumes:3313,Helsinki Python MOOC 2025:part08-14_clock,1,0.0
+Helsinki Python MOOC 2025:part07-04_lottery_numbers,Helsinki Python MOOC 2025:part11-07_lottery_numbers,1,0.0048
+Helsinki Python MOOC 2025:part04-26_even_numbers,Helsinki Python MOOC 2025:part12-08_even_numbers,1,0.0
+AOJ Courses:ALDS1_1_C,Helsinki Python MOOC 2025:part12-09_prime_numbers,1,0.0059
+Helsinki Python MOOC 2025:part07-08_random_words,Helsinki Python MOOC 2025:part12-10_random_words,1,0.0076
+AOJ Volumes:3013,Helsinki Python MOOC 2025:part13-16_clock,1,0.0
+AOJ Volumes:3313,Helsinki Python MOOC 2025:part13-16_clock,1,0.0
+Helsinki Python MOOC 2025:part08-14_clock,Helsinki Python MOOC 2025:part13-16_clock,1,0.0
+AOJ Courses:ITP1_1_A,Exercism:c/practice/hello-world,1,0.0044
+Harvard CS50X:1/world,Exercism:c/practice/hello-world,1,0.0
+AOJ Volumes:0529,Exercism:c/practice/darts,1,0.0015
+AOJ Courses:ALDS1_4_B,Exercism:c/practice/binary-search,1,0.0
+AOJ Courses:ITP2_6_A,Exercism:c/practice/binary-search,1,0.0
+AOJ Courses:ITP1_10_B,Exercism:c/practice/triangle,1,0.0025
+CodingBat:p194781,Exercism:c/practice/triangle,1,0.0
+AOJ Volumes:3013,Exercism:c/practice/clock,1,0.0
+AOJ Volumes:3313,Exercism:c/practice/clock,1,0.0
+Helsinki Python MOOC 2025:part08-14_clock,Exercism:c/practice/clock,1,0.0
+Helsinki Python MOOC 2025:part13-16_clock,Exercism:c/practice/clock,1,0.0
+AOJ Volumes:3053,Exercism:c/practice/phone-number,1,0.0
+AOJ Volumes:2876,Exercism:c/practice/anagram,1,0.0
+Helsinki Python MOOC 2025:part08-16_series,Exercism:c/practice/series,1,0.0
+CodingBat:p117630,Exercism:c/practice/word-count,1,0.0
+AOJ Volumes:0040,Exercism:cpp/practice/affine-cipher,1,0.001
+AOJ Volumes:1504,Exercism:cpp/practice/connect,1,0.0022
+AOJ Volumes:2449,Exercism:cpp/practice/connect,1,0.0017
+AOJ Volumes:3432,Exercism:cpp/practice/connect,1,0.0021
+AOJ Volumes:2646,Exercism:csharp/practice/tournament,1,0.0
+AOJ Volumes:2805,Exercism:csharp/practice/tournament,1,0.0
+AOJ Volumes:3147,Exercism:csharp/practice/tournament,1,0.0
+AOJ Volumes:3035,Exercism:csharp/practice/matrix,1,0.0
+Helsinki Python MOOC 2025:part06-03_matrix,Exercism:csharp/practice/matrix,1,0.0
+AOJ Volumes:0521,Exercism:csharp/practice/change,1,0.0
+AOJ Volumes:2525,Exercism:csharp/practice/change,1,0.0
+AOJ Volumes:3676,Exercism:csharp/practice/word-search,1,0.0
+Helsinki Python MOOC 2025:part06-15_word_search,Exercism:csharp/practice/word-search,1,0.0
+AOJ Volumes:0152,Exercism:csharp/practice/bowling,1,0.0
+AOJ Volumes:1243,Exercism:go/concept/weather-forecast,1,0.0
+AOJ Volumes:0169,Exercism:go/concept/blackjack,1,0.0
+AOJ Volumes:0800,Exercism:go/concept/blackjack,1,0.0
+AOJ Volumes:2024,Exercism:go/concept/blackjack,1,0.0
+CodingBat:p117019,Exercism:go/concept/blackjack,1,0.0
+Helsinki Python MOOC 2025:part03-33_chessboard,Exercism:go/concept/chessboard,1,0.0
+Exercism:csharp/concept/jedliks-toys,Exercism:java/concept/jedliks-toy-car,0,0.8594
+AOJ Volumes:0078,Exercism:prolog/practice/magic-square,1,0.0216
+AOJ Volumes:0251,Exercism:prolog/practice/magic-square,1,0.0
+AOJ Courses:ALDS1_3_C,Exercism:rust/practice/doubly-linked-list,1,0.0

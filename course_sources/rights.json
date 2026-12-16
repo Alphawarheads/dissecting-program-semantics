@@ -1,0 +1,94 @@
+{
+  "AOJ Courses": [
+    "unresolved",
+    "https://judge.u-aizu.ac.jp/onlinejudge/submission_note.jsp"
+  ],
+  "AOJ Volumes": [
+    "unresolved",
+    "https://judge.u-aizu.ac.jp/onlinejudge/submission_note.jsp"
+  ],
+  "CodingBat": [
+    "unresolved",
+    "https://codingbat.com/privacy.html"
+  ],
+  "MIT Computational Thinking": [
+    "unresolved",
+    "https://computationalthinking.mit.edu/Fall24/"
+  ],
+  "Princeton Algorithms 4e": [
+    "unresolved",
+    "https://algs4.cs.princeton.edu/home/"
+  ],
+  "Princeton IntroCS": [
+    "unresolved",
+    "https://introcs.cs.princeton.edu/java/home/"
+  ],
+  "Prolog problems at UNICAMP": [
+    "unresolved",
+    "https://www.ic.unicamp.br/~meidanis/courses/mc336/2009s2/prolog/problemas/"
+  ],
+  "Stanford CS106B": [
+    "unresolved",
+    "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1272/"
+  ],
+  "UPenn CIS194": [
+    "unresolved",
+    "https://www.seas.upenn.edu/~cis1940/spring13/"
+  ],
+  "Helsinki Java MOOC": [
+    "CC BY-NC-SA 4.0",
+    "https://java-programming.mooc.fi/credits/"
+  ],
+  "Helsinki Python MOOC 2025": [
+    "CC BY-NC-SA 4.0",
+    "https://programming-25.mooc.fi/credits/"
+  ],
+  "MIT 6.0001": [
+    "CC BY-NC-SA 4.0",
+    "https://ocw.mit.edu/pages/privacy-and-terms-of-use/"
+  ],
+  "CSES": [
+    "CC BY-NC-SA 4.0",
+    "https://cses.fi/problemset/text/2433"
+  ],
+  "Harvard CS50AI": [
+    "CC BY-NC-SA 4.0",
+    "https://cs50.harvard.edu/ai/license/"
+  ],
+  "Harvard CS50P": [
+    "CC BY-NC-SA 4.0",
+    "https://cs50.harvard.edu/python/license/"
+  ],
+  "Harvard CS50R": [
+    "CC BY-NC-SA 4.0",
+    "https://cs50.harvard.edu/r/license/"
+  ],
+  "Harvard CS50SQL": [
+    "CC BY-NC-SA 4.0",
+    "https://cs50.harvard.edu/sql/license/"
+  ],
+  "Harvard CS50X": [
+    "CC BY-NC-SA 4.0",
+    "https://cs50.harvard.edu/x/license/"
+  ],
+  "Cornell CS3110": [
+    "CC BY-NC-ND 4.0",
+    "https://cs3110.github.io/textbook/ocaml_programming.pdf"
+  ],
+  "How to Design Programs 2e": [
+    "CC BY-NC-ND 2.0",
+    "https://htdp.org/2024-11-6/Book/index.html"
+  ],
+  "Helsinki Haskell MOOC": [
+    "CC BY-SA 4.0",
+    "https://github.com/moocfi/haskell-mooc/blob/master/LICENSE"
+  ],
+  "Exercism": [
+    "MIT",
+    "https://github.com/exercism/problem-specifications/blob/main/LICENSE"
+  ],
+  "Rustlings": [
+    "MIT",
+    "https://github.com/rust-lang/rustlings/blob/main/LICENSE"
+  ]
+}

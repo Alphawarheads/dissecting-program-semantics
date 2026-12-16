@@ -1,0 +1,32 @@
+{
+  "leap": {
+    "passed": 9
+  },
+  "armstrong-numbers": {
+    "passed": 11
+  },
+  "collatz-conjecture": {
+    "passed": 4
+  },
+  "raindrops": {
+    "passed": 18
+  },
+  "reverse-string": {
+    "passed": 9
+  },
+  "pangram": {
+    "passed": 11
+  },
+  "isogram": {
+    "passed": 14
+  },
+  "hamming": {
+    "passed": 5
+  },
+  "prime-factors": {
+    "passed": 12
+  },
+  "sieve": {
+    "passed": 5
+  }
+}

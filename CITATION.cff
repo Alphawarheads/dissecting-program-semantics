@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this project and the original task sources listed in course_sources/sources.bib and course_sources/manifest.csv."
+title: "Dissecting Program Semantics"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Zhenshan
+repository-code: "https://github.com/Alphawarheads/dissecting-program-semantics"

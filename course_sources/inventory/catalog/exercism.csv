@@ -1,0 +1,1776 @@
+track,language,kind,slug,name,difficulty,url
+c,C,practice,hello-world,Hello World,1,https://exercism.org/tracks/c/exercises/hello-world
+c,C,practice,leap,Leap,1,https://exercism.org/tracks/c/exercises/leap
+c,C,practice,difference-of-squares,Difference of Squares,1,https://exercism.org/tracks/c/exercises/difference-of-squares
+c,C,practice,grains,Grains,1,https://exercism.org/tracks/c/exercises/grains
+c,C,practice,resistor-color,Resistor Color,1,https://exercism.org/tracks/c/exercises/resistor-color
+c,C,practice,collatz-conjecture,Collatz Conjecture,2,https://exercism.org/tracks/c/exercises/collatz-conjecture
+c,C,practice,queen-attack,Queen Attack,2,https://exercism.org/tracks/c/exercises/queen-attack
+c,C,practice,darts,Darts,2,https://exercism.org/tracks/c/exercises/darts
+c,C,practice,resistor-color-duo,Resistor Color Duo,2,https://exercism.org/tracks/c/exercises/resistor-color-duo
+c,C,practice,hamming,Hamming,2,https://exercism.org/tracks/c/exercises/hamming
+c,C,practice,space-age,Space Age,2,https://exercism.org/tracks/c/exercises/space-age
+c,C,practice,rna-transcription,RNA Transcription,2,https://exercism.org/tracks/c/exercises/rna-transcription
+c,C,practice,binary,Binary,2,https://exercism.org/tracks/c/exercises/binary
+c,C,practice,eliuds-eggs,Eliud's Eggs,2,https://exercism.org/tracks/c/exercises/eliuds-eggs
+c,C,practice,two-fer,Two Fer,2,https://exercism.org/tracks/c/exercises/two-fer
+c,C,practice,raindrops,Raindrops,2,https://exercism.org/tracks/c/exercises/raindrops
+c,C,practice,dnd-character,D&D Character,2,https://exercism.org/tracks/c/exercises/dnd-character
+c,C,practice,perfect-numbers,Perfect Numbers,3,https://exercism.org/tracks/c/exercises/perfect-numbers
+c,C,practice,high-scores,High Scores,3,https://exercism.org/tracks/c/exercises/high-scores
+c,C,practice,pangram,Pangram,3,https://exercism.org/tracks/c/exercises/pangram
+c,C,practice,resistor-color-trio,Resistor Color Trio,3,https://exercism.org/tracks/c/exercises/resistor-color-trio
+c,C,practice,armstrong-numbers,Armstrong Numbers,3,https://exercism.org/tracks/c/exercises/armstrong-numbers
+c,C,practice,isogram,Isogram,3,https://exercism.org/tracks/c/exercises/isogram
+c,C,practice,binary-search,Binary Search,3,https://exercism.org/tracks/c/exercises/binary-search
+c,C,practice,robot-simulator,Robot Simulator,3,https://exercism.org/tracks/c/exercises/robot-simulator
+c,C,practice,gigasecond,Gigasecond,3,https://exercism.org/tracks/c/exercises/gigasecond
+c,C,practice,triangle,Triangle,3,https://exercism.org/tracks/c/exercises/triangle
+c,C,practice,luhn,Luhn,4,https://exercism.org/tracks/c/exercises/luhn
+c,C,practice,allergies,Allergies,4,https://exercism.org/tracks/c/exercises/allergies
+c,C,practice,complex-numbers,Complex Numbers,4,https://exercism.org/tracks/c/exercises/complex-numbers
+c,C,practice,sum-of-multiples,Sum of Multiples,4,https://exercism.org/tracks/c/exercises/sum-of-multiples
+c,C,practice,clock,Clock,4,https://exercism.org/tracks/c/exercises/clock
+c,C,practice,rotational-cipher,Rotational Cipher,4,https://exercism.org/tracks/c/exercises/rotational-cipher
+c,C,practice,sieve,Sieve,4,https://exercism.org/tracks/c/exercises/sieve
+c,C,practice,square-root,Square Root,4,https://exercism.org/tracks/c/exercises/square-root
+c,C,practice,reverse-string,Reverse String,4,https://exercism.org/tracks/c/exercises/reverse-string
+c,C,practice,nucleotide-count,Nucleotide Count,4,https://exercism.org/tracks/c/exercises/nucleotide-count
+c,C,practice,protein-translation,Protein Translation,4,https://exercism.org/tracks/c/exercises/protein-translation
+c,C,practice,beer-song,Beer Song,4,https://exercism.org/tracks/c/exercises/beer-song
+c,C,practice,prime-factors,Prime Factors,4,https://exercism.org/tracks/c/exercises/prime-factors
+c,C,practice,nth-prime,Nth Prime,4,https://exercism.org/tracks/c/exercises/nth-prime
+c,C,practice,all-your-base,All Your Base,4,https://exercism.org/tracks/c/exercises/all-your-base
+c,C,practice,yacht,Yacht,4,https://exercism.org/tracks/c/exercises/yacht
+c,C,practice,scrabble-score,Scrabble Score,4,https://exercism.org/tracks/c/exercises/scrabble-score
+c,C,practice,sublist,Sublist,4,https://exercism.org/tracks/c/exercises/sublist
+c,C,practice,kindergarten-garden,Kindergarten Garden,4,https://exercism.org/tracks/c/exercises/kindergarten-garden
+c,C,practice,variable-length-quantity,Variable Length Quantity,4,https://exercism.org/tracks/c/exercises/variable-length-quantity
+c,C,practice,spiral-matrix,Spiral Matrix,5,https://exercism.org/tracks/c/exercises/spiral-matrix
+c,C,practice,grade-school,Grade School,5,https://exercism.org/tracks/c/exercises/grade-school
+c,C,practice,rational-numbers,Rational Numbers,5,https://exercism.org/tracks/c/exercises/rational-numbers
+c,C,practice,circular-buffer,Circular Buffer,5,https://exercism.org/tracks/c/exercises/circular-buffer
+c,C,practice,list-ops,List Ops,5,https://exercism.org/tracks/c/exercises/list-ops
+c,C,practice,saddle-points,Saddle Points,5,https://exercism.org/tracks/c/exercises/saddle-points
+c,C,practice,phone-number,Phone Number,5,https://exercism.org/tracks/c/exercises/phone-number
+c,C,practice,pascals-triangle,Pascal's Triangle,5,https://exercism.org/tracks/c/exercises/pascals-triangle
+c,C,practice,acronym,Acronym,5,https://exercism.org/tracks/c/exercises/acronym
+c,C,practice,matching-brackets,Matching Brackets,5,https://exercism.org/tracks/c/exercises/matching-brackets
+c,C,practice,roman-numerals,Roman Numerals,5,https://exercism.org/tracks/c/exercises/roman-numerals
+c,C,practice,anagram,Anagram,5,https://exercism.org/tracks/c/exercises/anagram
+c,C,practice,bob,Bob,5,https://exercism.org/tracks/c/exercises/bob
+c,C,practice,secret-handshake,Secret Handshake,5,https://exercism.org/tracks/c/exercises/secret-handshake
+c,C,practice,etl,ETL,5,https://exercism.org/tracks/c/exercises/etl
+c,C,practice,series,Series,5,https://exercism.org/tracks/c/exercises/series
+c,C,practice,diamond,Diamond,5,https://exercism.org/tracks/c/exercises/diamond
+c,C,practice,flower-field,Flower Field,5,https://exercism.org/tracks/c/exercises/flower-field
+c,C,practice,run-length-encoding,Run-Length Encoding,5,https://exercism.org/tracks/c/exercises/run-length-encoding
+c,C,practice,atbash-cipher,Atbash Cipher,5,https://exercism.org/tracks/c/exercises/atbash-cipher
+c,C,practice,pythagorean-triplet,Pythagorean Triplet,6,https://exercism.org/tracks/c/exercises/pythagorean-triplet
+c,C,practice,linked-list,Linked List,6,https://exercism.org/tracks/c/exercises/linked-list
+c,C,practice,word-count,Word Count,6,https://exercism.org/tracks/c/exercises/word-count
+c,C,practice,rail-fence-cipher,Rail Fence Cipher,6,https://exercism.org/tracks/c/exercises/rail-fence-cipher
+c,C,practice,meetup,Meetup,6,https://exercism.org/tracks/c/exercises/meetup
+c,C,practice,pig-latin,Pig Latin,6,https://exercism.org/tracks/c/exercises/pig-latin
+c,C,practice,wordy,Wordy,6,https://exercism.org/tracks/c/exercises/wordy
+c,C,practice,crypto-square,Crypto Square,6,https://exercism.org/tracks/c/exercises/crypto-square
+c,C,practice,largest-series-product,Largest Series Product,6,https://exercism.org/tracks/c/exercises/largest-series-product
+c,C,practice,zebra-puzzle,Zebra Puzzle,7,https://exercism.org/tracks/c/exercises/zebra-puzzle
+c,C,practice,two-bucket,Two Bucket,7,https://exercism.org/tracks/c/exercises/two-bucket
+c,C,practice,binary-search-tree,Binary Search Tree,7,https://exercism.org/tracks/c/exercises/binary-search-tree
+c,C,practice,say,Say,7,https://exercism.org/tracks/c/exercises/say
+c,C,practice,knapsack,Knapsack,8,https://exercism.org/tracks/c/exercises/knapsack
+c,C,practice,palindrome-products,Palindrome Products,8,https://exercism.org/tracks/c/exercises/palindrome-products
+c,C,practice,react,React,10,https://exercism.org/tracks/c/exercises/react
+c,C,practice,intergalactic-transmission,Intergalactic Transmission,6,https://exercism.org/tracks/c/exercises/intergalactic-transmission
+cpp,C++,practice,hello-world,Hello World,1,https://exercism.org/tracks/cpp/exercises/hello-world
+cpp,C++,practice,leap,Leap,1,https://exercism.org/tracks/cpp/exercises/leap
+cpp,C++,practice,reverse-string,Reverse String,2,https://exercism.org/tracks/cpp/exercises/reverse-string
+cpp,C++,practice,space-age,Space Age,1,https://exercism.org/tracks/cpp/exercises/space-age
+cpp,C++,practice,triangle,Triangle,3,https://exercism.org/tracks/cpp/exercises/triangle
+cpp,C++,practice,grains,Grains,2,https://exercism.org/tracks/cpp/exercises/grains
+cpp,C++,practice,raindrops,Raindrops,2,https://exercism.org/tracks/cpp/exercises/raindrops
+cpp,C++,practice,pangram,Pangram,2,https://exercism.org/tracks/cpp/exercises/pangram
+cpp,C++,practice,two-fer,Two-Fer,1,https://exercism.org/tracks/cpp/exercises/two-fer
+cpp,C++,practice,grade-school,Grade School,3,https://exercism.org/tracks/cpp/exercises/grade-school
+cpp,C++,practice,hamming,Hamming,3,https://exercism.org/tracks/cpp/exercises/hamming
+cpp,C++,practice,nucleotide-count,Nucleotide Count,3,https://exercism.org/tracks/cpp/exercises/nucleotide-count
+cpp,C++,practice,rna-transcription,RNA Transcription,3,https://exercism.org/tracks/cpp/exercises/rna-transcription
+cpp,C++,practice,collatz-conjecture,Collatz Conjecture,2,https://exercism.org/tracks/cpp/exercises/collatz-conjecture
+cpp,C++,practice,difference-of-squares,Difference of Squares,3,https://exercism.org/tracks/cpp/exercises/difference-of-squares
+cpp,C++,practice,nth-prime,Nth Prime,5,https://exercism.org/tracks/cpp/exercises/nth-prime
+cpp,C++,practice,queen-attack,Queen Attack,5,https://exercism.org/tracks/cpp/exercises/queen-attack
+cpp,C++,practice,sieve,Sieve,5,https://exercism.org/tracks/cpp/exercises/sieve
+cpp,C++,practice,say,Say,10,https://exercism.org/tracks/cpp/exercises/say
+cpp,C++,practice,gigasecond,Gigasecond,2,https://exercism.org/tracks/cpp/exercises/gigasecond
+cpp,C++,practice,secret-handshake,Secret Handshake,2,https://exercism.org/tracks/cpp/exercises/secret-handshake
+cpp,C++,practice,allergies,Allergies,3,https://exercism.org/tracks/cpp/exercises/allergies
+cpp,C++,practice,protein-translation,Protein Translation,3,https://exercism.org/tracks/cpp/exercises/protein-translation
+cpp,C++,practice,sum-of-multiples,Sum of Multiples,3,https://exercism.org/tracks/cpp/exercises/sum-of-multiples
+cpp,C++,practice,prime-factors,Prime Factors,5,https://exercism.org/tracks/cpp/exercises/prime-factors
+cpp,C++,practice,robot-name,Robot Name,5,https://exercism.org/tracks/cpp/exercises/robot-name
+cpp,C++,practice,clock,Clock,5,https://exercism.org/tracks/cpp/exercises/clock
+cpp,C++,practice,meetup,Meetup,5,https://exercism.org/tracks/cpp/exercises/meetup
+cpp,C++,practice,beer-song,Beer Song,7,https://exercism.org/tracks/cpp/exercises/beer-song
+cpp,C++,practice,atbash-cipher,Atbash Cipher,3,https://exercism.org/tracks/cpp/exercises/atbash-cipher
+cpp,C++,practice,trinary,Trinary,3,https://exercism.org/tracks/cpp/exercises/trinary
+cpp,C++,practice,binary-search,Binary Search,4,https://exercism.org/tracks/cpp/exercises/binary-search
+cpp,C++,practice,phone-number,Phone Number,5,https://exercism.org/tracks/cpp/exercises/phone-number
+cpp,C++,practice,series,Series,5,https://exercism.org/tracks/cpp/exercises/series
+cpp,C++,practice,complex-numbers,Complex Numbers,6,https://exercism.org/tracks/cpp/exercises/complex-numbers
+cpp,C++,practice,food-chain,Food Chain,7,https://exercism.org/tracks/cpp/exercises/food-chain
+cpp,C++,practice,roman-numerals,Roman Numerals,7,https://exercism.org/tracks/cpp/exercises/roman-numerals
+cpp,C++,practice,bob,Bob,5,https://exercism.org/tracks/cpp/exercises/bob
+cpp,C++,practice,word-count,Word Count,5,https://exercism.org/tracks/cpp/exercises/word-count
+cpp,C++,practice,circular-buffer,Circular Buffer,6,https://exercism.org/tracks/cpp/exercises/circular-buffer
+cpp,C++,practice,crypto-square,Crypto Square,7,https://exercism.org/tracks/cpp/exercises/crypto-square
+cpp,C++,practice,etl,ETL,3,https://exercism.org/tracks/cpp/exercises/etl
+cpp,C++,practice,matching-brackets,Matching Brackets,3,https://exercism.org/tracks/cpp/exercises/matching-brackets
+cpp,C++,practice,anagram,Anagram,5,https://exercism.org/tracks/cpp/exercises/anagram
+cpp,C++,practice,binary-search-tree,Binary Search Tree,10,https://exercism.org/tracks/cpp/exercises/binary-search-tree
+cpp,C++,practice,luhn,Luhn,1,https://exercism.org/tracks/cpp/exercises/luhn
+cpp,C++,practice,acronym,Acronym,3,https://exercism.org/tracks/cpp/exercises/acronym
+cpp,C++,practice,armstrong-numbers,Armstrong Numbers,3,https://exercism.org/tracks/cpp/exercises/armstrong-numbers
+cpp,C++,practice,binary,Binary,3,https://exercism.org/tracks/cpp/exercises/binary
+cpp,C++,practice,hexadecimal,Hexadecimal,3,https://exercism.org/tracks/cpp/exercises/hexadecimal
+cpp,C++,practice,isogram,Isogram,3,https://exercism.org/tracks/cpp/exercises/isogram
+cpp,C++,practice,pascals-triangle,Pascal's Triangle,3,https://exercism.org/tracks/cpp/exercises/pascals-triangle
+cpp,C++,practice,perfect-numbers,Perfect Numbers,3,https://exercism.org/tracks/cpp/exercises/perfect-numbers
+cpp,C++,practice,scrabble-score,Scrabble Score,3,https://exercism.org/tracks/cpp/exercises/scrabble-score
+cpp,C++,practice,all-your-base,All Your Base,4,https://exercism.org/tracks/cpp/exercises/all-your-base
+cpp,C++,practice,robot-simulator,Robot Simulator,4,https://exercism.org/tracks/cpp/exercises/robot-simulator
+cpp,C++,practice,bank-account,Bank Account,8,https://exercism.org/tracks/cpp/exercises/bank-account
+cpp,C++,practice,darts,Darts,2,https://exercism.org/tracks/cpp/exercises/darts
+cpp,C++,practice,largest-series-product,Largest Series Product,4,https://exercism.org/tracks/cpp/exercises/largest-series-product
+cpp,C++,practice,isbn-verifier,ISBN Verifier,1,https://exercism.org/tracks/cpp/exercises/isbn-verifier
+cpp,C++,practice,linked-list,Linked List,6,https://exercism.org/tracks/cpp/exercises/linked-list
+cpp,C++,practice,simple-linked-list,Simple Linked List,4,https://exercism.org/tracks/cpp/exercises/simple-linked-list
+cpp,C++,practice,high-scores,High Scores,4,https://exercism.org/tracks/cpp/exercises/high-scores
+cpp,C++,practice,eliuds-eggs,Eliud's Eggs,3,https://exercism.org/tracks/cpp/exercises/eliuds-eggs
+cpp,C++,practice,diamond,Diamond,3,https://exercism.org/tracks/cpp/exercises/diamond
+cpp,C++,practice,run-length-encoding,Run-Length Encoding,3,https://exercism.org/tracks/cpp/exercises/run-length-encoding
+cpp,C++,practice,rotational-cipher,Rotational Cipher,3,https://exercism.org/tracks/cpp/exercises/rotational-cipher
+cpp,C++,practice,resistor-color,Resistor Color,2,https://exercism.org/tracks/cpp/exercises/resistor-color
+cpp,C++,practice,resistor-color-duo,Resistor Color Duo,3,https://exercism.org/tracks/cpp/exercises/resistor-color-duo
+cpp,C++,practice,flower-field,Flower Field,5,https://exercism.org/tracks/cpp/exercises/flower-field
+cpp,C++,practice,sublist,Sublist,5,https://exercism.org/tracks/cpp/exercises/sublist
+cpp,C++,practice,zebra-puzzle,Zebra Puzzle,7,https://exercism.org/tracks/cpp/exercises/zebra-puzzle
+cpp,C++,practice,list-ops,List Ops,5,https://exercism.org/tracks/cpp/exercises/list-ops
+cpp,C++,practice,knapsack,Knapsack,6,https://exercism.org/tracks/cpp/exercises/knapsack
+cpp,C++,practice,two-bucket,Two Bucket,7,https://exercism.org/tracks/cpp/exercises/two-bucket
+cpp,C++,practice,yacht,Yacht,3,https://exercism.org/tracks/cpp/exercises/yacht
+cpp,C++,practice,kindergarten-garden,Kindergarten Garden,3,https://exercism.org/tracks/cpp/exercises/kindergarten-garden
+cpp,C++,practice,dnd-character,D&D Character,3,https://exercism.org/tracks/cpp/exercises/dnd-character
+cpp,C++,practice,spiral-matrix,Spiral Matrix,5,https://exercism.org/tracks/cpp/exercises/spiral-matrix
+cpp,C++,practice,parallel-letter-frequency,Parallel Letter Frequency,6,https://exercism.org/tracks/cpp/exercises/parallel-letter-frequency
+cpp,C++,practice,pig-latin,Pig Latin,4,https://exercism.org/tracks/cpp/exercises/pig-latin
+cpp,C++,practice,rail-fence-cipher,Rail Fence Cipher,4,https://exercism.org/tracks/cpp/exercises/rail-fence-cipher
+cpp,C++,practice,affine-cipher,Affine Cipher,6,https://exercism.org/tracks/cpp/exercises/affine-cipher
+cpp,C++,practice,alphametics,Alphametics,6,https://exercism.org/tracks/cpp/exercises/alphametics
+cpp,C++,practice,twelve-days,Twelve Days,3,https://exercism.org/tracks/cpp/exercises/twelve-days
+cpp,C++,practice,connect,Connect,7,https://exercism.org/tracks/cpp/exercises/connect
+cpp,C++,concept,log-levels,Log Levels,,https://exercism.org/tracks/cpp/exercises/log-levels
+cpp,C++,concept,lasagna,Lasagna,,https://exercism.org/tracks/cpp/exercises/lasagna
+cpp,C++,concept,freelancer-rates,Freelancer Rates,,https://exercism.org/tracks/cpp/exercises/freelancer-rates
+cpp,C++,concept,last-will,Last Will,,https://exercism.org/tracks/cpp/exercises/last-will
+cpp,C++,concept,pacman-rules,Pacman Rules,,https://exercism.org/tracks/cpp/exercises/pacman-rules
+cpp,C++,concept,vehicle-purchase,Vehicle Purchase,,https://exercism.org/tracks/cpp/exercises/vehicle-purchase
+cpp,C++,concept,making-the-grade,Making the Grade,,https://exercism.org/tracks/cpp/exercises/making-the-grade
+cpp,C++,concept,interest-is-interesting,Interest is interesting,,https://exercism.org/tracks/cpp/exercises/interest-is-interesting
+cpp,C++,concept,ellens-alien-game,Ellen's Alien Game,,https://exercism.org/tracks/cpp/exercises/ellens-alien-game
+cpp,C++,concept,election-day,Election Day,,https://exercism.org/tracks/cpp/exercises/election-day
+cpp,C++,concept,troll-the-trolls,Troll the Trolls,,https://exercism.org/tracks/cpp/exercises/troll-the-trolls
+cpp,C++,concept,doctor-data,Doctor Data,,https://exercism.org/tracks/cpp/exercises/doctor-data
+cpp,C++,concept,lasagna-master,lasagna-master,,https://exercism.org/tracks/cpp/exercises/lasagna-master
+cpp,C++,concept,power-of-troy,Power of Troy,,https://exercism.org/tracks/cpp/exercises/power-of-troy
+cpp,C++,concept,speedywagon,Speedywagon Foundation,,https://exercism.org/tracks/cpp/exercises/speedywagon
+csharp,C#,practice,hello-world,Hello World,1,https://exercism.org/tracks/csharp/exercises/hello-world
+csharp,C#,practice,two-fer,Two Fer,1,https://exercism.org/tracks/csharp/exercises/two-fer
+csharp,C#,practice,leap,Leap,1,https://exercism.org/tracks/csharp/exercises/leap
+csharp,C#,practice,line-up,Line Up,1,https://exercism.org/tracks/csharp/exercises/line-up
+csharp,C#,practice,gigasecond,Gigasecond,1,https://exercism.org/tracks/csharp/exercises/gigasecond
+csharp,C#,practice,resistor-color,Resistor Color,1,https://exercism.org/tracks/csharp/exercises/resistor-color
+csharp,C#,practice,space-age,Space Age,1,https://exercism.org/tracks/csharp/exercises/space-age
+csharp,C#,practice,high-scores,High Scores,1,https://exercism.org/tracks/csharp/exercises/high-scores
+csharp,C#,practice,hamming,Hamming,2,https://exercism.org/tracks/csharp/exercises/hamming
+csharp,C#,practice,nucleotide-count,Nucleotide Count,2,https://exercism.org/tracks/csharp/exercises/nucleotide-count
+csharp,C#,practice,robot-name,Robot Name,3,https://exercism.org/tracks/csharp/exercises/robot-name
+csharp,C#,practice,allergies,Allergies,3,https://exercism.org/tracks/csharp/exercises/allergies
+csharp,C#,practice,grade-school,Grade School,3,https://exercism.org/tracks/csharp/exercises/grade-school
+csharp,C#,practice,rotational-cipher,Rotational Cipher,4,https://exercism.org/tracks/csharp/exercises/rotational-cipher
+csharp,C#,practice,circular-buffer,Circular Buffer,4,https://exercism.org/tracks/csharp/exercises/circular-buffer
+csharp,C#,practice,clock,Clock,4,https://exercism.org/tracks/csharp/exercises/clock
+csharp,C#,practice,bob,Bob,4,https://exercism.org/tracks/csharp/exercises/bob
+csharp,C#,practice,matching-brackets,Matching Brackets,5,https://exercism.org/tracks/csharp/exercises/matching-brackets
+csharp,C#,practice,spiral-matrix,Spiral Matrix,5,https://exercism.org/tracks/csharp/exercises/spiral-matrix
+csharp,C#,practice,tournament,Tournament,6,https://exercism.org/tracks/csharp/exercises/tournament
+csharp,C#,practice,variable-length-quantity,Variable Length Quantity,7,https://exercism.org/tracks/csharp/exercises/variable-length-quantity
+csharp,C#,practice,dominoes,Dominoes,8,https://exercism.org/tracks/csharp/exercises/dominoes
+csharp,C#,practice,forth,Forth,10,https://exercism.org/tracks/csharp/exercises/forth
+csharp,C#,practice,pangram,Pangram,2,https://exercism.org/tracks/csharp/exercises/pangram
+csharp,C#,practice,isogram,Isogram,3,https://exercism.org/tracks/csharp/exercises/isogram
+csharp,C#,practice,acronym,Acronym,4,https://exercism.org/tracks/csharp/exercises/acronym
+csharp,C#,practice,grains,Grains,2,https://exercism.org/tracks/csharp/exercises/grains
+csharp,C#,practice,perfect-numbers,Perfect Numbers,3,https://exercism.org/tracks/csharp/exercises/perfect-numbers
+csharp,C#,practice,collatz-conjecture,Collatz Conjecture,2,https://exercism.org/tracks/csharp/exercises/collatz-conjecture
+csharp,C#,practice,phone-number,Phone Number,3,https://exercism.org/tracks/csharp/exercises/phone-number
+csharp,C#,practice,scrabble-score,Scrabble Score,3,https://exercism.org/tracks/csharp/exercises/scrabble-score
+csharp,C#,practice,meetup,Meetup,4,https://exercism.org/tracks/csharp/exercises/meetup
+csharp,C#,practice,difference-of-squares,Difference of Squares,1,https://exercism.org/tracks/csharp/exercises/difference-of-squares
+csharp,C#,practice,resistor-color-duo,Resistor Color Duo,1,https://exercism.org/tracks/csharp/exercises/resistor-color-duo
+csharp,C#,practice,resistor-color-trio,Resistor Color Trio,1,https://exercism.org/tracks/csharp/exercises/resistor-color-trio
+csharp,C#,practice,series,Series,1,https://exercism.org/tracks/csharp/exercises/series
+csharp,C#,practice,sum-of-multiples,Sum of Multiples,1,https://exercism.org/tracks/csharp/exercises/sum-of-multiples
+csharp,C#,practice,accumulate,Accumulate,2,https://exercism.org/tracks/csharp/exercises/accumulate
+csharp,C#,practice,all-your-base,All Your Base,4,https://exercism.org/tracks/csharp/exercises/all-your-base
+csharp,C#,practice,largest-series-product,Largest Series Product,4,https://exercism.org/tracks/csharp/exercises/largest-series-product
+csharp,C#,practice,pascals-triangle,Pascal's Triangle,4,https://exercism.org/tracks/csharp/exercises/pascals-triangle
+csharp,C#,practice,prime-factors,Prime Factors,4,https://exercism.org/tracks/csharp/exercises/prime-factors
+csharp,C#,practice,pythagorean-triplet,Pythagorean Triplet,4,https://exercism.org/tracks/csharp/exercises/pythagorean-triplet
+csharp,C#,practice,armstrong-numbers,Armstrong Numbers,2,https://exercism.org/tracks/csharp/exercises/armstrong-numbers
+csharp,C#,practice,darts,Darts,2,https://exercism.org/tracks/csharp/exercises/darts
+csharp,C#,practice,triangle,Triangle,3,https://exercism.org/tracks/csharp/exercises/triangle
+csharp,C#,practice,rational-numbers,Rational Numbers,4,https://exercism.org/tracks/csharp/exercises/rational-numbers
+csharp,C#,practice,complex-numbers,Complex Numbers,6,https://exercism.org/tracks/csharp/exercises/complex-numbers
+csharp,C#,practice,raindrops,Raindrops,2,https://exercism.org/tracks/csharp/exercises/raindrops
+csharp,C#,practice,bottle-song,Bottle Song,3,https://exercism.org/tracks/csharp/exercises/bottle-song
+csharp,C#,practice,proverb,Proverb,3,https://exercism.org/tracks/csharp/exercises/proverb
+csharp,C#,practice,strain,Strain,3,https://exercism.org/tracks/csharp/exercises/strain
+csharp,C#,practice,house,House,4,https://exercism.org/tracks/csharp/exercises/house
+csharp,C#,practice,protein-translation,Protein Translation,3,https://exercism.org/tracks/csharp/exercises/protein-translation
+csharp,C#,practice,roman-numerals,Roman Numerals,5,https://exercism.org/tracks/csharp/exercises/roman-numerals
+csharp,C#,practice,simple-cipher,Simple Cipher,5,https://exercism.org/tracks/csharp/exercises/simple-cipher
+csharp,C#,practice,etl,ETL,2,https://exercism.org/tracks/csharp/exercises/etl
+csharp,C#,practice,parallel-letter-frequency,Parallel Letter Frequency,5,https://exercism.org/tracks/csharp/exercises/parallel-letter-frequency
+csharp,C#,practice,alphametics,Alphametics,10,https://exercism.org/tracks/csharp/exercises/alphametics
+csharp,C#,practice,sieve,Sieve,3,https://exercism.org/tracks/csharp/exercises/sieve
+csharp,C#,practice,anagram,Anagram,4,https://exercism.org/tracks/csharp/exercises/anagram
+csharp,C#,practice,binary-search,Binary Search,3,https://exercism.org/tracks/csharp/exercises/binary-search
+csharp,C#,practice,kindergarten-garden,Kindergarten Garden,3,https://exercism.org/tracks/csharp/exercises/kindergarten-garden
+csharp,C#,practice,secret-handshake,Secret Handshake,3,https://exercism.org/tracks/csharp/exercises/secret-handshake
+csharp,C#,practice,matrix,Matrix,4,https://exercism.org/tracks/csharp/exercises/matrix
+csharp,C#,practice,crypto-square,Crypto Square,5,https://exercism.org/tracks/csharp/exercises/crypto-square
+csharp,C#,practice,flower-field,Flower Field,5,https://exercism.org/tracks/csharp/exercises/flower-field
+csharp,C#,practice,food-chain,Food Chain,5,https://exercism.org/tracks/csharp/exercises/food-chain
+csharp,C#,practice,tree-building,Tree Building,5,https://exercism.org/tracks/csharp/exercises/tree-building
+csharp,C#,practice,change,Change,6,https://exercism.org/tracks/csharp/exercises/change
+csharp,C#,practice,rectangles,Rectangles,7,https://exercism.org/tracks/csharp/exercises/rectangles
+csharp,C#,practice,wordy,Wordy,7,https://exercism.org/tracks/csharp/exercises/wordy
+csharp,C#,practice,connect,Connect,8,https://exercism.org/tracks/csharp/exercises/connect
+csharp,C#,practice,sgf-parsing,SGF Parsing,9,https://exercism.org/tracks/csharp/exercises/sgf-parsing
+csharp,C#,practice,atbash-cipher,Atbash Cipher,5,https://exercism.org/tracks/csharp/exercises/atbash-cipher
+csharp,C#,practice,binary-search-tree,Binary Search Tree,5,https://exercism.org/tracks/csharp/exercises/binary-search-tree
+csharp,C#,practice,flatten-array,Flatten Array,5,https://exercism.org/tracks/csharp/exercises/flatten-array
+csharp,C#,practice,list-ops,List Ops,5,https://exercism.org/tracks/csharp/exercises/list-ops
+csharp,C#,practice,sublist,Sublist,5,https://exercism.org/tracks/csharp/exercises/sublist
+csharp,C#,practice,ledger,Ledger,5,https://exercism.org/tracks/csharp/exercises/ledger
+csharp,C#,practice,ocr-numbers,OCR Numbers,5,https://exercism.org/tracks/csharp/exercises/ocr-numbers
+csharp,C#,practice,saddle-points,Saddle Points,4,https://exercism.org/tracks/csharp/exercises/saddle-points
+csharp,C#,practice,palindrome-products,Palindrome Products,6,https://exercism.org/tracks/csharp/exercises/palindrome-products
+csharp,C#,practice,save-the-cow,Save the Cow,8,https://exercism.org/tracks/csharp/exercises/save-the-cow
+csharp,C#,practice,two-bucket,Two Bucket,8,https://exercism.org/tracks/csharp/exercises/two-bucket
+csharp,C#,practice,go-counting,Go Counting,9,https://exercism.org/tracks/csharp/exercises/go-counting
+csharp,C#,practice,dnd-character,D&D Character,3,https://exercism.org/tracks/csharp/exercises/dnd-character
+csharp,C#,practice,queen-attack,Queen Attack,3,https://exercism.org/tracks/csharp/exercises/queen-attack
+csharp,C#,practice,robot-simulator,Robot Simulator,3,https://exercism.org/tracks/csharp/exercises/robot-simulator
+csharp,C#,practice,bank-account,Bank Account,4,https://exercism.org/tracks/csharp/exercises/bank-account
+csharp,C#,practice,simple-linked-list,Simple Linked List,4,https://exercism.org/tracks/csharp/exercises/simple-linked-list
+csharp,C#,practice,error-handling,Error Handling,3,https://exercism.org/tracks/csharp/exercises/error-handling
+csharp,C#,practice,affine-cipher,Affine Cipher,4,https://exercism.org/tracks/csharp/exercises/affine-cipher
+csharp,C#,practice,isbn-verifier,ISBN Verifier,4,https://exercism.org/tracks/csharp/exercises/isbn-verifier
+csharp,C#,practice,prism,Prism,4,https://exercism.org/tracks/csharp/exercises/prism
+csharp,C#,practice,twelve-days,Twelve Days,4,https://exercism.org/tracks/csharp/exercises/twelve-days
+csharp,C#,practice,word-count,Word Count,4,https://exercism.org/tracks/csharp/exercises/word-count
+csharp,C#,practice,yacht,Yacht,5,https://exercism.org/tracks/csharp/exercises/yacht
+csharp,C#,practice,dot-dsl,DOT DSL,5,https://exercism.org/tracks/csharp/exercises/dot-dsl
+csharp,C#,practice,linked-list,Linked List,5,https://exercism.org/tracks/csharp/exercises/linked-list
+csharp,C#,practice,diamond,Diamond,8,https://exercism.org/tracks/csharp/exercises/diamond
+csharp,C#,practice,grep,Grep,5,https://exercism.org/tracks/csharp/exercises/grep
+csharp,C#,practice,luhn,Luhn,5,https://exercism.org/tracks/csharp/exercises/luhn
+csharp,C#,practice,markdown,Markdown,5,https://exercism.org/tracks/csharp/exercises/markdown
+csharp,C#,practice,state-of-tic-tac-toe,State of Tic-Tac-Toe,5,https://exercism.org/tracks/csharp/exercises/state-of-tic-tac-toe
+csharp,C#,practice,word-search,Word Search,6,https://exercism.org/tracks/csharp/exercises/word-search
+csharp,C#,practice,bowling,Bowling,6,https://exercism.org/tracks/csharp/exercises/bowling
+csharp,C#,practice,rest-api,REST API,6,https://exercism.org/tracks/csharp/exercises/rest-api
+csharp,C#,practice,poker,Poker,7,https://exercism.org/tracks/csharp/exercises/poker
+csharp,C#,practice,run-length-encoding,Run-Length Encoding,5,https://exercism.org/tracks/csharp/exercises/run-length-encoding
+csharp,C#,practice,pig-latin,Pig Latin,6,https://exercism.org/tracks/csharp/exercises/pig-latin
+csharp,C#,practice,transpose,Transpose,6,https://exercism.org/tracks/csharp/exercises/transpose
+csharp,C#,practice,say,Say,8,https://exercism.org/tracks/csharp/exercises/say
+csharp,C#,practice,book-store,Book Store,5,https://exercism.org/tracks/csharp/exercises/book-store
+csharp,C#,practice,custom-set,Custom Set,5,https://exercism.org/tracks/csharp/exercises/custom-set
+csharp,C#,practice,nth-prime,Nth Prime,6,https://exercism.org/tracks/csharp/exercises/nth-prime
+csharp,C#,practice,rail-fence-cipher,Rail Fence Cipher,6,https://exercism.org/tracks/csharp/exercises/rail-fence-cipher
+csharp,C#,practice,diffie-hellman,Diffie-Hellman,7,https://exercism.org/tracks/csharp/exercises/diffie-hellman
+csharp,C#,practice,zebra-puzzle,Zebra Puzzle,8,https://exercism.org/tracks/csharp/exercises/zebra-puzzle
+csharp,C#,practice,react,React,9,https://exercism.org/tracks/csharp/exercises/react
+csharp,C#,practice,pov,POV,10,https://exercism.org/tracks/csharp/exercises/pov
+csharp,C#,practice,zipper,Zipper,10,https://exercism.org/tracks/csharp/exercises/zipper
+csharp,C#,practice,reverse-string,Reverse String,1,https://exercism.org/tracks/csharp/exercises/reverse-string
+csharp,C#,practice,rna-transcription,RNA Transcription,1,https://exercism.org/tracks/csharp/exercises/rna-transcription
+csharp,C#,practice,game-of-life,Conway's Game of Life,5,https://exercism.org/tracks/csharp/exercises/game-of-life
+csharp,C#,practice,eliuds-eggs,Eliud's Eggs,3,https://exercism.org/tracks/csharp/exercises/eliuds-eggs
+csharp,C#,practice,knapsack,Knapsack,5,https://exercism.org/tracks/csharp/exercises/knapsack
+csharp,C#,practice,square-root,Square Root,2,https://exercism.org/tracks/csharp/exercises/square-root
+csharp,C#,practice,killer-sudoku-helper,Killer Sudoku Helper,7,https://exercism.org/tracks/csharp/exercises/killer-sudoku-helper
+csharp,C#,practice,satellite,Satellite,7,https://exercism.org/tracks/csharp/exercises/satellite
+csharp,C#,practice,intergalactic-transmission,Intergalactic Transmission,6,https://exercism.org/tracks/csharp/exercises/intergalactic-transmission
+csharp,C#,practice,relative-distance,Relative Distance,5,https://exercism.org/tracks/csharp/exercises/relative-distance
+csharp,C#,practice,split-second-stopwatch,Split-Second Stopwatch,5,https://exercism.org/tracks/csharp/exercises/split-second-stopwatch
+csharp,C#,practice,baffling-birthdays,Baffling Birthdays,6,https://exercism.org/tracks/csharp/exercises/baffling-birthdays
+csharp,C#,practice,swift-scheduling,Swift Scheduling,6,https://exercism.org/tracks/csharp/exercises/swift-scheduling
+csharp,C#,practice,camicia,Camicia,5,https://exercism.org/tracks/csharp/exercises/camicia
+csharp,C#,concept,bird-watcher,Bird Watcher,,https://exercism.org/tracks/csharp/exercises/bird-watcher
+csharp,C#,concept,lucians-luscious-lasagna,Lucian's Luscious Lasagna,,https://exercism.org/tracks/csharp/exercises/lucians-luscious-lasagna
+csharp,C#,concept,annalyns-infiltration,Annalyn's Infiltration,,https://exercism.org/tracks/csharp/exercises/annalyns-infiltration
+csharp,C#,concept,secure-munchester-united,Secure Munchester United,,https://exercism.org/tracks/csharp/exercises/secure-munchester-united
+csharp,C#,concept,squeaky-clean,Squeaky Clean,,https://exercism.org/tracks/csharp/exercises/squeaky-clean
+csharp,C#,concept,jedliks-toys,Jedlik's Toys,,https://exercism.org/tracks/csharp/exercises/jedliks-toys
+csharp,C#,concept,authentication-system,Authentication System,,https://exercism.org/tracks/csharp/exercises/authentication-system
+csharp,C#,concept,need-for-speed,Need for Speed,,https://exercism.org/tracks/csharp/exercises/need-for-speed
+csharp,C#,concept,booking-up-for-beauty,Booking up for Beauty,,https://exercism.org/tracks/csharp/exercises/booking-up-for-beauty
+csharp,C#,concept,international-calling-connoisseur,International Calling Connoisseur,,https://exercism.org/tracks/csharp/exercises/international-calling-connoisseur
+csharp,C#,concept,logs-logs-logs,"Logs, Logs, Logs!",,https://exercism.org/tracks/csharp/exercises/logs-logs-logs
+csharp,C#,concept,faceid-2,Face ID 2.0,,https://exercism.org/tracks/csharp/exercises/faceid-2
+csharp,C#,concept,calculator-conundrum,Calculator Conundrum,,https://exercism.org/tracks/csharp/exercises/calculator-conundrum
+csharp,C#,concept,the-weather-in-deather,The Weather in Deather,,https://exercism.org/tracks/csharp/exercises/the-weather-in-deather
+csharp,C#,concept,attack-of-the-trolls,Attack of the Trolls,,https://exercism.org/tracks/csharp/exercises/attack-of-the-trolls
+csharp,C#,concept,interest-is-interesting,Interest is Interesting,,https://exercism.org/tracks/csharp/exercises/interest-is-interesting
+csharp,C#,concept,wizards-and-warriors,Wizards and Warriors,,https://exercism.org/tracks/csharp/exercises/wizards-and-warriors
+csharp,C#,concept,hyper-optimized-telemetry,Hyper-optimized Telemetry,,https://exercism.org/tracks/csharp/exercises/hyper-optimized-telemetry
+csharp,C#,concept,remote-control-competition,Remote Control Competition,,https://exercism.org/tracks/csharp/exercises/remote-control-competition
+csharp,C#,concept,tracks-on-tracks-on-tracks,Tracks on Tracks on Tracks,,https://exercism.org/tracks/csharp/exercises/tracks-on-tracks-on-tracks
+csharp,C#,concept,wizards-and-warriors-2,Wizards and Warriors 2.0,,https://exercism.org/tracks/csharp/exercises/wizards-and-warriors-2
+csharp,C#,concept,red-vs-blue-darwin-style,Red vs. Blue: Darwin Style,,https://exercism.org/tracks/csharp/exercises/red-vs-blue-darwin-style
+csharp,C#,concept,remote-control-cleanup,Remote Control Cleanup,,https://exercism.org/tracks/csharp/exercises/remote-control-cleanup
+csharp,C#,concept,tim-from-marketing,Tim from Marketing,,https://exercism.org/tracks/csharp/exercises/tim-from-marketing
+csharp,C#,concept,cars-assemble,"Cars, Assemble!",,https://exercism.org/tracks/csharp/exercises/cars-assemble
+csharp,C#,concept,developer-privileges,Developer Privileges,,https://exercism.org/tracks/csharp/exercises/developer-privileges
+csharp,C#,concept,hyperia-forex,Hyperia Forex,,https://exercism.org/tracks/csharp/exercises/hyperia-forex
+csharp,C#,concept,hyperinflation-hits-hyperia,Hyperinflation Hits Hyperia,,https://exercism.org/tracks/csharp/exercises/hyperinflation-hits-hyperia
+csharp,C#,concept,building-telemetry,Building Telemetry,,https://exercism.org/tracks/csharp/exercises/building-telemetry
+csharp,C#,concept,weighing-machine,Weighing Machine,,https://exercism.org/tracks/csharp/exercises/weighing-machine
+csharp,C#,concept,roll-the-die,Roll the Die!,,https://exercism.org/tracks/csharp/exercises/roll-the-die
+csharp,C#,concept,parsing-log-files,Parsing Log Files,,https://exercism.org/tracks/csharp/exercises/parsing-log-files
+csharp,C#,concept,object-relational-mapping,Object Relational Mapping,,https://exercism.org/tracks/csharp/exercises/object-relational-mapping
+csharp,C#,concept,orm-in-one-go,Orm in One Go,,https://exercism.org/tracks/csharp/exercises/orm-in-one-go
+csharp,C#,concept,high-school-sweethearts,High School Sweethearts,,https://exercism.org/tracks/csharp/exercises/high-school-sweethearts
+csharp,C#,concept,log-levels,Log Levels,,https://exercism.org/tracks/csharp/exercises/log-levels
+csharp,C#,concept,land-grab-in-space,Land Grab in Space,,https://exercism.org/tracks/csharp/exercises/land-grab-in-space
+csharp,C#,concept,football-match-reports,Football Match Reports,,https://exercism.org/tracks/csharp/exercises/football-match-reports
+csharp,C#,concept,beauty-salon-goes-global,Beauty Salon Goes Global,,https://exercism.org/tracks/csharp/exercises/beauty-salon-goes-global
+csharp,C#,concept,phone-number-analysis,Phone Number Analysis,,https://exercism.org/tracks/csharp/exercises/phone-number-analysis
+csharp,C#,concept,instruments-of-texas,Instruments of Texas,,https://exercism.org/tracks/csharp/exercises/instruments-of-texas
+csharp,C#,concept,log-analysis,Log Analysis,,https://exercism.org/tracks/csharp/exercises/log-analysis
+fortran,Fortran,practice,acronym,Acronym,1,https://exercism.org/tracks/fortran/exercises/acronym
+fortran,Fortran,practice,armstrong-numbers,Armstrong Numbers,1,https://exercism.org/tracks/fortran/exercises/armstrong-numbers
+fortran,Fortran,practice,binary-search,Binary Search,1,https://exercism.org/tracks/fortran/exercises/binary-search
+fortran,Fortran,practice,bob,Bob,1,https://exercism.org/tracks/fortran/exercises/bob
+fortran,Fortran,practice,collatz-conjecture,Collatz Conjecture,1,https://exercism.org/tracks/fortran/exercises/collatz-conjecture
+fortran,Fortran,practice,darts,Darts,1,https://exercism.org/tracks/fortran/exercises/darts
+fortran,Fortran,practice,difference-of-squares,Difference of Squares,1,https://exercism.org/tracks/fortran/exercises/difference-of-squares
+fortran,Fortran,practice,eliuds-eggs,Eliuds-Eggs,1,https://exercism.org/tracks/fortran/exercises/eliuds-eggs
+fortran,Fortran,practice,grains,Grains,1,https://exercism.org/tracks/fortran/exercises/grains
+fortran,Fortran,practice,hamming,Hamming,1,https://exercism.org/tracks/fortran/exercises/hamming
+fortran,Fortran,practice,hello-world,Hello World,1,https://exercism.org/tracks/fortran/exercises/hello-world
+fortran,Fortran,practice,isbn-verifier,ISBN Verifier,1,https://exercism.org/tracks/fortran/exercises/isbn-verifier
+fortran,Fortran,practice,isogram,Isogram,1,https://exercism.org/tracks/fortran/exercises/isogram
+fortran,Fortran,practice,luhn,Luhn,1,https://exercism.org/tracks/fortran/exercises/luhn
+fortran,Fortran,practice,matrix,Matrix,1,https://exercism.org/tracks/fortran/exercises/matrix
+fortran,Fortran,practice,nth-prime,Nth Prime,1,https://exercism.org/tracks/fortran/exercises/nth-prime
+fortran,Fortran,practice,pangram,Pangram,1,https://exercism.org/tracks/fortran/exercises/pangram
+fortran,Fortran,practice,perfect-numbers,Perfect Numbers,1,https://exercism.org/tracks/fortran/exercises/perfect-numbers
+fortran,Fortran,practice,queen-attack,Queen Attack,1,https://exercism.org/tracks/fortran/exercises/queen-attack
+fortran,Fortran,practice,raindrops,Raindrops,1,https://exercism.org/tracks/fortran/exercises/raindrops
+fortran,Fortran,practice,rna-transcription,RNA Transcription,1,https://exercism.org/tracks/fortran/exercises/rna-transcription
+fortran,Fortran,practice,roman-numerals,Roman Numerals,1,https://exercism.org/tracks/fortran/exercises/roman-numerals
+fortran,Fortran,practice,saddle-points,Saddle Points,1,https://exercism.org/tracks/fortran/exercises/saddle-points
+fortran,Fortran,practice,sieve,Sieve,1,https://exercism.org/tracks/fortran/exercises/sieve
+fortran,Fortran,practice,space-age,Space Age,1,https://exercism.org/tracks/fortran/exercises/space-age
+fortran,Fortran,practice,sum-of-multiples,Sum of Multiples,1,https://exercism.org/tracks/fortran/exercises/sum-of-multiples
+fortran,Fortran,practice,triangle,Triangle,1,https://exercism.org/tracks/fortran/exercises/triangle
+fortran,Fortran,practice,two-fer,Two-Fer,1,https://exercism.org/tracks/fortran/exercises/two-fer
+fortran,Fortran,practice,yacht,Yacht,1,https://exercism.org/tracks/fortran/exercises/yacht
+fortran,Fortran,practice,leap,Leap,2,https://exercism.org/tracks/fortran/exercises/leap
+fortran,Fortran,practice,reverse-string,Reverse String,2,https://exercism.org/tracks/fortran/exercises/reverse-string
+fortran,Fortran,practice,allergies,Allergies,3,https://exercism.org/tracks/fortran/exercises/allergies
+fortran,Fortran,practice,high-scores,High Scores,3,https://exercism.org/tracks/fortran/exercises/high-scores
+fortran,Fortran,practice,largest-series-product,Largest-Series-Product,3,https://exercism.org/tracks/fortran/exercises/largest-series-product
+fortran,Fortran,practice,line-up,Line-Up,3,https://exercism.org/tracks/fortran/exercises/line-up
+fortran,Fortran,practice,prime-factors,Prime Factors,3,https://exercism.org/tracks/fortran/exercises/prime-factors
+fortran,Fortran,practice,rational-numbers,Rational Numbers,3,https://exercism.org/tracks/fortran/exercises/rational-numbers
+fortran,Fortran,practice,secret-handshake,Secret-Handshake,3,https://exercism.org/tracks/fortran/exercises/secret-handshake
+fortran,Fortran,practice,all-your-base,All Your Base,4,https://exercism.org/tracks/fortran/exercises/all-your-base
+fortran,Fortran,practice,game-of-life,Conway's Game of Life,4,https://exercism.org/tracks/fortran/exercises/game-of-life
+fortran,Fortran,practice,anagram,Anagram,5,https://exercism.org/tracks/fortran/exercises/anagram
+fortran,Fortran,practice,flower-field,Flower Field,5,https://exercism.org/tracks/fortran/exercises/flower-field
+fortran,Fortran,practice,protein-translation,Protein Translation,5,https://exercism.org/tracks/fortran/exercises/protein-translation
+fortran,Fortran,practice,two-bucket,Two Bucket,6,https://exercism.org/tracks/fortran/exercises/two-bucket
+fortran,Fortran,practice,linked-list,Linked List,8,https://exercism.org/tracks/fortran/exercises/linked-list
+go,Go,practice,hello-world,Hello World,1,https://exercism.org/tracks/go/exercises/hello-world
+go,Go,practice,raindrops,Raindrops,1,https://exercism.org/tracks/go/exercises/raindrops
+go,Go,practice,two-fer,Two Fer,1,https://exercism.org/tracks/go/exercises/two-fer
+go,Go,practice,collatz-conjecture,Collatz Conjecture,2,https://exercism.org/tracks/go/exercises/collatz-conjecture
+go,Go,practice,darts,Darts,2,https://exercism.org/tracks/go/exercises/darts
+go,Go,practice,difference-of-squares,Difference of Squares,2,https://exercism.org/tracks/go/exercises/difference-of-squares
+go,Go,practice,hamming,Hamming,2,https://exercism.org/tracks/go/exercises/hamming
+go,Go,practice,isogram,Isogram,2,https://exercism.org/tracks/go/exercises/isogram
+go,Go,practice,leap,Leap,2,https://exercism.org/tracks/go/exercises/leap
+go,Go,practice,luhn,Luhn,2,https://exercism.org/tracks/go/exercises/luhn
+go,Go,practice,micro-blog,Micro Blog,2,https://exercism.org/tracks/go/exercises/micro-blog
+go,Go,practice,nucleotide-count,Nucleotide Count,2,https://exercism.org/tracks/go/exercises/nucleotide-count
+go,Go,practice,pangram,Pangram,2,https://exercism.org/tracks/go/exercises/pangram
+go,Go,practice,resistor-color,Resistor Color,2,https://exercism.org/tracks/go/exercises/resistor-color
+go,Go,practice,reverse-string,Reverse String,2,https://exercism.org/tracks/go/exercises/reverse-string
+go,Go,practice,rna-transcription,RNA Transcription,2,https://exercism.org/tracks/go/exercises/rna-transcription
+go,Go,practice,scrabble-score,Scrabble Score,2,https://exercism.org/tracks/go/exercises/scrabble-score
+go,Go,practice,space-age,Space Age,2,https://exercism.org/tracks/go/exercises/space-age
+go,Go,practice,acronym,Acronym,3,https://exercism.org/tracks/go/exercises/acronym
+go,Go,practice,anagram,Anagram,3,https://exercism.org/tracks/go/exercises/anagram
+go,Go,practice,armstrong-numbers,Armstrong Numbers,3,https://exercism.org/tracks/go/exercises/armstrong-numbers
+go,Go,practice,atbash-cipher,Atbash Cipher,3,https://exercism.org/tracks/go/exercises/atbash-cipher
+go,Go,practice,bob,Bob,3,https://exercism.org/tracks/go/exercises/bob
+go,Go,practice,bottle-song,Bottle Song,3,https://exercism.org/tracks/go/exercises/bottle-song
+go,Go,practice,clock,Clock,3,https://exercism.org/tracks/go/exercises/clock
+go,Go,practice,complex-numbers,Complex Numbers,3,https://exercism.org/tracks/go/exercises/complex-numbers
+go,Go,practice,dnd-character,D&D Character,3,https://exercism.org/tracks/go/exercises/dnd-character
+go,Go,practice,eliuds-eggs,Eliud's Eggs,3,https://exercism.org/tracks/go/exercises/eliuds-eggs
+go,Go,practice,etl,ETL,3,https://exercism.org/tracks/go/exercises/etl
+go,Go,practice,gigasecond,Gigasecond,3,https://exercism.org/tracks/go/exercises/gigasecond
+go,Go,practice,grains,Grains,3,https://exercism.org/tracks/go/exercises/grains
+go,Go,practice,high-scores,High Scores,3,https://exercism.org/tracks/go/exercises/high-scores
+go,Go,practice,isbn-verifier,ISBN Verifier,3,https://exercism.org/tracks/go/exercises/isbn-verifier
+go,Go,practice,largest-series-product,Largest Series Product,3,https://exercism.org/tracks/go/exercises/largest-series-product
+go,Go,practice,line-up,Line Up,3,https://exercism.org/tracks/go/exercises/line-up
+go,Go,practice,list-ops,List Ops,3,https://exercism.org/tracks/go/exercises/list-ops
+go,Go,practice,nth-prime,Nth Prime,3,https://exercism.org/tracks/go/exercises/nth-prime
+go,Go,practice,phone-number,Phone Number,3,https://exercism.org/tracks/go/exercises/phone-number
+go,Go,practice,prime-factors,Prime Factors,3,https://exercism.org/tracks/go/exercises/prime-factors
+go,Go,practice,protein-translation,Protein Translation,3,https://exercism.org/tracks/go/exercises/protein-translation
+go,Go,practice,proverb,Proverb,3,https://exercism.org/tracks/go/exercises/proverb
+go,Go,practice,resistor-color-duo,Resistor Color Duo,3,https://exercism.org/tracks/go/exercises/resistor-color-duo
+go,Go,practice,roman-numerals,Roman Numerals,3,https://exercism.org/tracks/go/exercises/roman-numerals
+go,Go,practice,rotational-cipher,Rotational Cipher,3,https://exercism.org/tracks/go/exercises/rotational-cipher
+go,Go,practice,series,Series,3,https://exercism.org/tracks/go/exercises/series
+go,Go,practice,sieve,Sieve,3,https://exercism.org/tracks/go/exercises/sieve
+go,Go,practice,simple-cipher,Simple Cipher,3,https://exercism.org/tracks/go/exercises/simple-cipher
+go,Go,practice,square-root,Square Root,3,https://exercism.org/tracks/go/exercises/square-root
+go,Go,practice,sublist,Sublist,3,https://exercism.org/tracks/go/exercises/sublist
+go,Go,practice,sum-of-multiples,Sum of Multiples,3,https://exercism.org/tracks/go/exercises/sum-of-multiples
+go,Go,practice,triangle,Triangle,3,https://exercism.org/tracks/go/exercises/triangle
+go,Go,practice,twelve-days,Twelve Days,3,https://exercism.org/tracks/go/exercises/twelve-days
+go,Go,practice,word-count,Word Count,3,https://exercism.org/tracks/go/exercises/word-count
+go,Go,practice,affine-cipher,Affine Cipher,4,https://exercism.org/tracks/go/exercises/affine-cipher
+go,Go,practice,allergies,Allergies,4,https://exercism.org/tracks/go/exercises/allergies
+go,Go,practice,baffling-birthdays,Baffling Birthdays,4,https://exercism.org/tracks/go/exercises/baffling-birthdays
+go,Go,practice,binary-search,Binary Search,4,https://exercism.org/tracks/go/exercises/binary-search
+go,Go,practice,binary-search-tree,Binary Search Tree,4,https://exercism.org/tracks/go/exercises/binary-search-tree
+go,Go,practice,circular-buffer,Circular Buffer,4,https://exercism.org/tracks/go/exercises/circular-buffer
+go,Go,practice,crypto-square,Crypto Square,4,https://exercism.org/tracks/go/exercises/crypto-square
+go,Go,practice,custom-set,Custom Set,4,https://exercism.org/tracks/go/exercises/custom-set
+go,Go,practice,diamond,Diamond,4,https://exercism.org/tracks/go/exercises/diamond
+go,Go,practice,diffie-hellman,Diffie-Hellman,4,https://exercism.org/tracks/go/exercises/diffie-hellman
+go,Go,practice,error-handling,Error Handling,4,https://exercism.org/tracks/go/exercises/error-handling
+go,Go,practice,flatten-array,Flatten Array,4,https://exercism.org/tracks/go/exercises/flatten-array
+go,Go,practice,flower-field,Flower Field,4,https://exercism.org/tracks/go/exercises/flower-field
+go,Go,practice,food-chain,Food Chain,4,https://exercism.org/tracks/go/exercises/food-chain
+go,Go,practice,house,House,4,https://exercism.org/tracks/go/exercises/house
+go,Go,practice,kindergarten-garden,Kindergarten Garden,4,https://exercism.org/tracks/go/exercises/kindergarten-garden
+go,Go,practice,matching-brackets,Matching Brackets,4,https://exercism.org/tracks/go/exercises/matching-brackets
+go,Go,practice,matrix,Matrix,4,https://exercism.org/tracks/go/exercises/matrix
+go,Go,practice,meetup,Meetup,4,https://exercism.org/tracks/go/exercises/meetup
+go,Go,practice,parallel-letter-frequency,Parallel Letter Frequency,4,https://exercism.org/tracks/go/exercises/parallel-letter-frequency
+go,Go,practice,pascals-triangle,Pascal's Triangle,4,https://exercism.org/tracks/go/exercises/pascals-triangle
+go,Go,practice,queen-attack,Queen Attack,4,https://exercism.org/tracks/go/exercises/queen-attack
+go,Go,practice,rational-numbers,Rational Numbers,4,https://exercism.org/tracks/go/exercises/rational-numbers
+go,Go,practice,resistor-color-trio,Resistor Color Trio,4,https://exercism.org/tracks/go/exercises/resistor-color-trio
+go,Go,practice,robot-name,Robot Name,4,https://exercism.org/tracks/go/exercises/robot-name
+go,Go,practice,run-length-encoding,Run-Length Encoding,4,https://exercism.org/tracks/go/exercises/run-length-encoding
+go,Go,practice,saddle-points,Saddle Points,4,https://exercism.org/tracks/go/exercises/saddle-points
+go,Go,practice,save-the-cow,Save the Cow,4,https://exercism.org/tracks/go/exercises/save-the-cow
+go,Go,practice,secret-handshake,Secret Handshake,4,https://exercism.org/tracks/go/exercises/secret-handshake
+go,Go,practice,simple-linked-list,Simple Linked List,4,https://exercism.org/tracks/go/exercises/simple-linked-list
+go,Go,practice,strain,Strain,4,https://exercism.org/tracks/go/exercises/strain
+go,Go,practice,tournament,Tournament,4,https://exercism.org/tracks/go/exercises/tournament
+go,Go,practice,transpose,Transpose,4,https://exercism.org/tracks/go/exercises/transpose
+go,Go,practice,tree-building,Tree Building,4,https://exercism.org/tracks/go/exercises/tree-building
+go,Go,practice,all-your-base,All Your Base,5,https://exercism.org/tracks/go/exercises/all-your-base
+go,Go,practice,bank-account,Bank Account,5,https://exercism.org/tracks/go/exercises/bank-account
+go,Go,practice,game-of-life,Conway's Game of Life,5,https://exercism.org/tracks/go/exercises/game-of-life
+go,Go,practice,grade-school,Grade School,5,https://exercism.org/tracks/go/exercises/grade-school
+go,Go,practice,grep,Grep,5,https://exercism.org/tracks/go/exercises/grep
+go,Go,practice,ledger,Ledger,5,https://exercism.org/tracks/go/exercises/ledger
+go,Go,practice,linked-list,Linked List,5,https://exercism.org/tracks/go/exercises/linked-list
+go,Go,practice,markdown,Markdown,5,https://exercism.org/tracks/go/exercises/markdown
+go,Go,practice,perfect-numbers,Perfect Numbers,5,https://exercism.org/tracks/go/exercises/perfect-numbers
+go,Go,practice,pig-latin,Pig Latin,5,https://exercism.org/tracks/go/exercises/pig-latin
+go,Go,practice,prism,Prism,5,https://exercism.org/tracks/go/exercises/prism
+go,Go,practice,pythagorean-triplet,Pythagorean Triplet,5,https://exercism.org/tracks/go/exercises/pythagorean-triplet
+go,Go,practice,resistor-color-tolerance,Resistor Color Tolerance,5,https://exercism.org/tracks/go/exercises/resistor-color-tolerance
+go,Go,practice,rest-api,REST API,5,https://exercism.org/tracks/go/exercises/rest-api
+go,Go,practice,spiral-matrix,Spiral Matrix,5,https://exercism.org/tracks/go/exercises/spiral-matrix
+go,Go,practice,state-of-tic-tac-toe,State of Tic-Tac-Toe,5,https://exercism.org/tracks/go/exercises/state-of-tic-tac-toe
+go,Go,practice,variable-length-quantity,Variable Length Quantity,5,https://exercism.org/tracks/go/exercises/variable-length-quantity
+go,Go,practice,word-search,Word Search,5,https://exercism.org/tracks/go/exercises/word-search
+go,Go,practice,wordy,Wordy,5,https://exercism.org/tracks/go/exercises/wordy
+go,Go,practice,yacht,Yacht,5,https://exercism.org/tracks/go/exercises/yacht
+go,Go,practice,camicia,Camicia,6,https://exercism.org/tracks/go/exercises/camicia
+go,Go,practice,intergalactic-transmission,Intergalactic Transmission,6,https://exercism.org/tracks/go/exercises/intergalactic-transmission
+go,Go,practice,killer-sudoku-helper,Killer Sudoku Helper,6,https://exercism.org/tracks/go/exercises/killer-sudoku-helper
+go,Go,practice,ocr-numbers,OCR Numbers,6,https://exercism.org/tracks/go/exercises/ocr-numbers
+go,Go,practice,paasio,PaaS I/O,6,https://exercism.org/tracks/go/exercises/paasio
+go,Go,practice,piecing-it-together,Piecing It Together,6,https://exercism.org/tracks/go/exercises/piecing-it-together
+go,Go,practice,pov,POV,6,https://exercism.org/tracks/go/exercises/pov
+go,Go,practice,rail-fence-cipher,Rail Fence Cipher,6,https://exercism.org/tracks/go/exercises/rail-fence-cipher
+go,Go,practice,relative-distance,Relative Distance,6,https://exercism.org/tracks/go/exercises/relative-distance
+go,Go,practice,robot-simulator,Robot Simulator,6,https://exercism.org/tracks/go/exercises/robot-simulator
+go,Go,practice,satellite,Satellite,6,https://exercism.org/tracks/go/exercises/satellite
+go,Go,practice,sgf-parsing,SGF Parsing,6,https://exercism.org/tracks/go/exercises/sgf-parsing
+go,Go,practice,split-second-stopwatch,Split-Second Stopwatch,6,https://exercism.org/tracks/go/exercises/split-second-stopwatch
+go,Go,practice,zipper,Zipper,6,https://exercism.org/tracks/go/exercises/zipper
+go,Go,practice,bowling,Bowling,7,https://exercism.org/tracks/go/exercises/bowling
+go,Go,practice,dot-dsl,DOT DSL,7,https://exercism.org/tracks/go/exercises/dot-dsl
+go,Go,practice,go-counting,Go Counting,7,https://exercism.org/tracks/go/exercises/go-counting
+go,Go,practice,poker,Poker,7,https://exercism.org/tracks/go/exercises/poker
+go,Go,practice,rectangles,Rectangles,7,https://exercism.org/tracks/go/exercises/rectangles
+go,Go,practice,say,Say,7,https://exercism.org/tracks/go/exercises/say
+go,Go,practice,swift-scheduling,Swift Scheduling,7,https://exercism.org/tracks/go/exercises/swift-scheduling
+go,Go,practice,alphametics,Alphametics,8,https://exercism.org/tracks/go/exercises/alphametics
+go,Go,practice,connect,Connect,8,https://exercism.org/tracks/go/exercises/connect
+go,Go,practice,forth,Forth,8,https://exercism.org/tracks/go/exercises/forth
+go,Go,practice,palindrome-products,Palindrome Products,8,https://exercism.org/tracks/go/exercises/palindrome-products
+go,Go,practice,react,React,8,https://exercism.org/tracks/go/exercises/react
+go,Go,practice,two-bucket,Two Bucket,8,https://exercism.org/tracks/go/exercises/two-bucket
+go,Go,practice,book-store,Book Store,9,https://exercism.org/tracks/go/exercises/book-store
+go,Go,practice,change,Change,9,https://exercism.org/tracks/go/exercises/change
+go,Go,practice,dominoes,Dominoes,9,https://exercism.org/tracks/go/exercises/dominoes
+go,Go,practice,knapsack,Knapsack,9,https://exercism.org/tracks/go/exercises/knapsack
+go,Go,practice,zebra-puzzle,Zebra Puzzle,10,https://exercism.org/tracks/go/exercises/zebra-puzzle
+go,Go,concept,lasagna,Gopher's Gorgeous Lasagna,,https://exercism.org/tracks/go/exercises/lasagna
+go,Go,concept,annalyns-infiltration,Annalyn's Infiltration,,https://exercism.org/tracks/go/exercises/annalyns-infiltration
+go,Go,concept,party-robot,Party Robot,,https://exercism.org/tracks/go/exercises/party-robot
+go,Go,concept,weather-forecast,Weather Forecast,,https://exercism.org/tracks/go/exercises/weather-forecast
+go,Go,concept,blackjack,Blackjack,,https://exercism.org/tracks/go/exercises/blackjack
+go,Go,concept,booking-up-for-beauty,Booking up for Beauty,,https://exercism.org/tracks/go/exercises/booking-up-for-beauty
+go,Go,concept,cars-assemble,Cars Assemble,,https://exercism.org/tracks/go/exercises/cars-assemble
+go,Go,concept,vehicle-purchase,Vehicle Purchase,,https://exercism.org/tracks/go/exercises/vehicle-purchase
+go,Go,concept,gross-store,Gross Store,,https://exercism.org/tracks/go/exercises/gross-store
+go,Go,concept,lasagna-master,Lasagna Master,,https://exercism.org/tracks/go/exercises/lasagna-master
+go,Go,concept,need-for-speed,Need For Speed,,https://exercism.org/tracks/go/exercises/need-for-speed
+go,Go,concept,jedliks-toys,Jedlik's Toys,,https://exercism.org/tracks/go/exercises/jedliks-toys
+go,Go,concept,bird-watcher,Bird Watcher,,https://exercism.org/tracks/go/exercises/bird-watcher
+go,Go,concept,card-tricks,Card Tricks,,https://exercism.org/tracks/go/exercises/card-tricks
+go,Go,concept,logs-logs-logs,"Logs, Logs, Logs!",,https://exercism.org/tracks/go/exercises/logs-logs-logs
+go,Go,concept,sorting-room,Sorting Room,,https://exercism.org/tracks/go/exercises/sorting-room
+go,Go,concept,chessboard,Chessboard,,https://exercism.org/tracks/go/exercises/chessboard
+go,Go,concept,airport-robot,Airport Robot,,https://exercism.org/tracks/go/exercises/airport-robot
+go,Go,concept,the-farm,The Farm,,https://exercism.org/tracks/go/exercises/the-farm
+go,Go,concept,census,Census,,https://exercism.org/tracks/go/exercises/census
+go,Go,concept,welcome-to-tech-palace,Welcome To Tech Palace!,,https://exercism.org/tracks/go/exercises/welcome-to-tech-palace
+go,Go,concept,election-day,Election Day,,https://exercism.org/tracks/go/exercises/election-day
+go,Go,concept,interest-is-interesting,Interest is Interesting,,https://exercism.org/tracks/go/exercises/interest-is-interesting
+go,Go,concept,expenses,Expenses,,https://exercism.org/tracks/go/exercises/expenses
+go,Go,concept,animal-magic,Animal Magic,,https://exercism.org/tracks/go/exercises/animal-magic
+go,Go,concept,parsing-log-files,Parsing Log Files,,https://exercism.org/tracks/go/exercises/parsing-log-files
+go,Go,concept,meteorology,Meteorology,,https://exercism.org/tracks/go/exercises/meteorology
+go,Go,concept,sql-builder,SQL Builder,,https://exercism.org/tracks/go/exercises/sql-builder
+go,Go,concept,generic-set,Generic Set,,https://exercism.org/tracks/go/exercises/generic-set
+haskell,Haskell,practice,hello-world,Hello World,1,https://exercism.org/tracks/haskell/exercises/hello-world
+haskell,Haskell,practice,leap,Leap,1,https://exercism.org/tracks/haskell/exercises/leap
+haskell,Haskell,practice,reverse-string,Reverse String,1,https://exercism.org/tracks/haskell/exercises/reverse-string
+haskell,Haskell,practice,darts,Darts,1,https://exercism.org/tracks/haskell/exercises/darts
+haskell,Haskell,practice,space-age,Space Age,1,https://exercism.org/tracks/haskell/exercises/space-age
+haskell,Haskell,practice,pangram,Pangram,1,https://exercism.org/tracks/haskell/exercises/pangram
+haskell,Haskell,practice,bob,Bob,1,https://exercism.org/tracks/haskell/exercises/bob
+haskell,Haskell,practice,collatz-conjecture,Collatz Conjecture,1,https://exercism.org/tracks/haskell/exercises/collatz-conjecture
+haskell,Haskell,practice,rna-transcription,RNA Transcription,1,https://exercism.org/tracks/haskell/exercises/rna-transcription
+haskell,Haskell,practice,nucleotide-count,Nucleotide Count,2,https://exercism.org/tracks/haskell/exercises/nucleotide-count
+haskell,Haskell,practice,sum-of-multiples,Sum of Multiples,1,https://exercism.org/tracks/haskell/exercises/sum-of-multiples
+haskell,Haskell,practice,grains,Grains,2,https://exercism.org/tracks/haskell/exercises/grains
+haskell,Haskell,practice,acronym,Acronym,2,https://exercism.org/tracks/haskell/exercises/acronym
+haskell,Haskell,practice,strain,Strain,3,https://exercism.org/tracks/haskell/exercises/strain
+haskell,Haskell,practice,anagram,Anagram,4,https://exercism.org/tracks/haskell/exercises/anagram
+haskell,Haskell,practice,clock,Clock,4,https://exercism.org/tracks/haskell/exercises/clock
+haskell,Haskell,practice,crypto-square,Crypto Square,5,https://exercism.org/tracks/haskell/exercises/crypto-square
+haskell,Haskell,practice,luhn,Luhn,5,https://exercism.org/tracks/haskell/exercises/luhn
+haskell,Haskell,practice,nth-prime,Nth Prime,5,https://exercism.org/tracks/haskell/exercises/nth-prime
+haskell,Haskell,practice,flower-field,Flower Field,7,https://exercism.org/tracks/haskell/exercises/flower-field
+haskell,Haskell,practice,game-of-life,Game of Life,7,https://exercism.org/tracks/haskell/exercises/game-of-life
+haskell,Haskell,practice,perfect-numbers,Perfect Numbers,2,https://exercism.org/tracks/haskell/exercises/perfect-numbers
+haskell,Haskell,practice,phone-number,Phone Number,3,https://exercism.org/tracks/haskell/exercises/phone-number
+haskell,Haskell,practice,secret-handshake,Secret Handshake,3,https://exercism.org/tracks/haskell/exercises/secret-handshake
+haskell,Haskell,practice,pascals-triangle,Pascal's Triangle,4,https://exercism.org/tracks/haskell/exercises/pascals-triangle
+haskell,Haskell,practice,binary-search-tree,Binary Search Tree,5,https://exercism.org/tracks/haskell/exercises/binary-search-tree
+haskell,Haskell,practice,queen-attack,Queen Attack,5,https://exercism.org/tracks/haskell/exercises/queen-attack
+haskell,Haskell,practice,state-of-tic-tac-toe,State of Tic-Tac-Toe,4,https://exercism.org/tracks/haskell/exercises/state-of-tic-tac-toe
+haskell,Haskell,practice,word-count,Word Count,5,https://exercism.org/tracks/haskell/exercises/word-count
+haskell,Haskell,practice,word-search,Word Search,5,https://exercism.org/tracks/haskell/exercises/word-search
+haskell,Haskell,practice,wordy,Wordy,7,https://exercism.org/tracks/haskell/exercises/wordy
+haskell,Haskell,practice,hamming,Hamming,2,https://exercism.org/tracks/haskell/exercises/hamming
+haskell,Haskell,practice,robot-simulator,Robot Simulator,3,https://exercism.org/tracks/haskell/exercises/robot-simulator
+haskell,Haskell,practice,twelve-days,Twelve Days,3,https://exercism.org/tracks/haskell/exercises/twelve-days
+haskell,Haskell,practice,saddle-points,Saddle Points,4,https://exercism.org/tracks/haskell/exercises/saddle-points
+haskell,Haskell,practice,food-chain,Food Chain,5,https://exercism.org/tracks/haskell/exercises/food-chain
+haskell,Haskell,practice,ocr-numbers,OCR Numbers,5,https://exercism.org/tracks/haskell/exercises/ocr-numbers
+haskell,Haskell,practice,change,Change,7,https://exercism.org/tracks/haskell/exercises/change
+haskell,Haskell,practice,knapsack,Knapsack,7,https://exercism.org/tracks/haskell/exercises/knapsack
+haskell,Haskell,practice,satellite,Satellite,6,https://exercism.org/tracks/haskell/exercises/satellite
+haskell,Haskell,practice,go-counting,Go Counting,9,https://exercism.org/tracks/haskell/exercises/go-counting
+haskell,Haskell,practice,resistor-color-duo,Resistor Color Duo,2,https://exercism.org/tracks/haskell/exercises/resistor-color-duo
+haskell,Haskell,practice,dnd-character,D&D Character,3,https://exercism.org/tracks/haskell/exercises/dnd-character
+haskell,Haskell,practice,resistor-color-trio,Resistor Color Trio,3,https://exercism.org/tracks/haskell/exercises/resistor-color-trio
+haskell,Haskell,practice,run-length-encoding,Run-Length Encoding,3,https://exercism.org/tracks/haskell/exercises/run-length-encoding
+haskell,Haskell,practice,house,House,4,https://exercism.org/tracks/haskell/exercises/house
+haskell,Haskell,practice,proverb,Proverb,4,https://exercism.org/tracks/haskell/exercises/proverb
+haskell,Haskell,practice,simple-linked-list,Simple Linked List,4,https://exercism.org/tracks/haskell/exercises/simple-linked-list
+haskell,Haskell,practice,custom-set,Custom Set,5,https://exercism.org/tracks/haskell/exercises/custom-set
+haskell,Haskell,practice,bowling,Bowling,7,https://exercism.org/tracks/haskell/exercises/bowling
+haskell,Haskell,practice,isbn-verifier,ISBN Verifier,3,https://exercism.org/tracks/haskell/exercises/isbn-verifier
+haskell,Haskell,practice,protein-translation,Protein Translation,3,https://exercism.org/tracks/haskell/exercises/protein-translation
+haskell,Haskell,practice,yacht,Yacht,3,https://exercism.org/tracks/haskell/exercises/yacht
+haskell,Haskell,practice,pythagorean-triplet,Pythagorean Triplet,4,https://exercism.org/tracks/haskell/exercises/pythagorean-triplet
+haskell,Haskell,practice,rotational-cipher,Rotational Cipher,5,https://exercism.org/tracks/haskell/exercises/rotational-cipher
+haskell,Haskell,practice,spiral-matrix,Spiral Matrix,5,https://exercism.org/tracks/haskell/exercises/spiral-matrix
+haskell,Haskell,practice,affine-cipher,Affine Cipher,6,https://exercism.org/tracks/haskell/exercises/affine-cipher
+haskell,Haskell,practice,alphametics,Alphametics,7,https://exercism.org/tracks/haskell/exercises/alphametics
+haskell,Haskell,practice,beer-song,Beer Song,3,https://exercism.org/tracks/haskell/exercises/beer-song
+haskell,Haskell,practice,list-ops,List Ops,4,https://exercism.org/tracks/haskell/exercises/list-ops
+haskell,Haskell,practice,grid,Matrix,4,https://exercism.org/tracks/haskell/exercises/grid
+haskell,Haskell,practice,binary-chop,Binary Search,5,https://exercism.org/tracks/haskell/exercises/binary-chop
+haskell,Haskell,practice,parallel-letter-frequency,Parallel Letter Frequency,5,https://exercism.org/tracks/haskell/exercises/parallel-letter-frequency
+haskell,Haskell,practice,transpose,Transpose,5,https://exercism.org/tracks/haskell/exercises/transpose
+haskell,Haskell,practice,poker,Poker,7,https://exercism.org/tracks/haskell/exercises/poker
+haskell,Haskell,practice,lens-person,Lens Person,9,https://exercism.org/tracks/haskell/exercises/lens-person
+haskell,Haskell,practice,triangle,Triangle,3,https://exercism.org/tracks/haskell/exercises/triangle
+haskell,Haskell,practice,meetup,Meetup,4,https://exercism.org/tracks/haskell/exercises/meetup
+haskell,Haskell,practice,sieve,Sieve,4,https://exercism.org/tracks/haskell/exercises/sieve
+haskell,Haskell,practice,palindrome-products,Palindrome Products,6,https://exercism.org/tracks/haskell/exercises/palindrome-products
+haskell,Haskell,practice,simple-cipher,Simple Cipher,6,https://exercism.org/tracks/haskell/exercises/simple-cipher
+haskell,Haskell,practice,connect,Connect,8,https://exercism.org/tracks/haskell/exercises/connect
+haskell,Haskell,practice,book-store,Book Store,8,https://exercism.org/tracks/haskell/exercises/book-store
+haskell,Haskell,practice,pov,POV,10,https://exercism.org/tracks/haskell/exercises/pov
+haskell,Haskell,practice,difference-of-squares,Difference of Squares,1,https://exercism.org/tracks/haskell/exercises/difference-of-squares
+haskell,Haskell,practice,raindrops,Raindrops,2,https://exercism.org/tracks/haskell/exercises/raindrops
+haskell,Haskell,practice,kindergarten-garden,Kindergarten Garden,3,https://exercism.org/tracks/haskell/exercises/kindergarten-garden
+haskell,Haskell,practice,all-your-base,All Your Base,4,https://exercism.org/tracks/haskell/exercises/all-your-base
+haskell,Haskell,practice,allergies,Allergies,4,https://exercism.org/tracks/haskell/exercises/allergies
+haskell,Haskell,practice,series,Series,4,https://exercism.org/tracks/haskell/exercises/series
+haskell,Haskell,practice,bank-account,Bank Account,6,https://exercism.org/tracks/haskell/exercises/bank-account
+haskell,Haskell,practice,rail-fence-cipher,Rail Fence Cipher,6,https://exercism.org/tracks/haskell/exercises/rail-fence-cipher
+haskell,Haskell,practice,sublist,Sublist,6,https://exercism.org/tracks/haskell/exercises/sublist
+haskell,Haskell,practice,sgf-parsing,SGF Parsing,9,https://exercism.org/tracks/haskell/exercises/sgf-parsing
+haskell,Haskell,practice,zipper,Zipper,10,https://exercism.org/tracks/haskell/exercises/zipper
+haskell,Haskell,practice,armstrong-numbers,Armstrong Numbers,1,https://exercism.org/tracks/haskell/exercises/armstrong-numbers
+haskell,Haskell,practice,etl,ETL,2,https://exercism.org/tracks/haskell/exercises/etl
+haskell,Haskell,practice,scrabble-score,Scrabble Score,3,https://exercism.org/tracks/haskell/exercises/scrabble-score
+haskell,Haskell,practice,roman-numerals,Roman Numerals,4,https://exercism.org/tracks/haskell/exercises/roman-numerals
+haskell,Haskell,practice,atbash-cipher,Atbash Cipher,5,https://exercism.org/tracks/haskell/exercises/atbash-cipher
+haskell,Haskell,practice,pig-latin,Pig Latin,6,https://exercism.org/tracks/haskell/exercises/pig-latin
+haskell,Haskell,practice,robot-name,Robot Name,6,https://exercism.org/tracks/haskell/exercises/robot-name
+haskell,Haskell,practice,pronounce,Say,6,https://exercism.org/tracks/haskell/exercises/pronounce
+haskell,Haskell,practice,dominoes,Dominoes,8,https://exercism.org/tracks/haskell/exercises/dominoes
+haskell,Haskell,practice,accumulate,Accumulate,3,https://exercism.org/tracks/haskell/exercises/accumulate
+haskell,Haskell,practice,complex-numbers,Complex Numbers,3,https://exercism.org/tracks/haskell/exercises/complex-numbers
+haskell,Haskell,practice,rational-numbers,Rational Numbers,3,https://exercism.org/tracks/haskell/exercises/rational-numbers
+haskell,Haskell,practice,largest-series-product,Largest Series Product,4,https://exercism.org/tracks/haskell/exercises/largest-series-product
+haskell,Haskell,practice,prime-factors,Prime Factors,4,https://exercism.org/tracks/haskell/exercises/prime-factors
+haskell,Haskell,practice,matching-brackets,Matching Brackets,5,https://exercism.org/tracks/haskell/exercises/matching-brackets
+haskell,Haskell,practice,linked-list,Linked List,6,https://exercism.org/tracks/haskell/exercises/linked-list
+haskell,Haskell,practice,two-bucket,Two Bucket,7,https://exercism.org/tracks/haskell/exercises/two-bucket
+haskell,Haskell,practice,zebra-puzzle,Zebra Puzzle,7,https://exercism.org/tracks/haskell/exercises/zebra-puzzle
+haskell,Haskell,practice,forth,Forth,10,https://exercism.org/tracks/haskell/exercises/forth
+haskell,Haskell,practice,diamond,Diamond,2,https://exercism.org/tracks/haskell/exercises/diamond
+haskell,Haskell,practice,grade-school,Grade School,2,https://exercism.org/tracks/haskell/exercises/grade-school
+haskell,Haskell,practice,isogram,Isogram,2,https://exercism.org/tracks/haskell/exercises/isogram
+haskell,Haskell,practice,variable-length-quantity,Variable Length Quantity,4,https://exercism.org/tracks/haskell/exercises/variable-length-quantity
+haskell,Haskell,practice,tree-building,Tree Building,4,https://exercism.org/tracks/haskell/exercises/tree-building
+haskell,Haskell,practice,eliuds-eggs,Eliud's Eggs,1,https://exercism.org/tracks/haskell/exercises/eliuds-eggs
+java,Java,practice,hello-world,Hello World,1,https://exercism.org/tracks/java/exercises/hello-world
+java,Java,practice,leap,Leap,1,https://exercism.org/tracks/java/exercises/leap
+java,Java,practice,reverse-string,Reverse String,1,https://exercism.org/tracks/java/exercises/reverse-string
+java,Java,practice,two-fer,Two Fer,1,https://exercism.org/tracks/java/exercises/two-fer
+java,Java,practice,armstrong-numbers,Armstrong Numbers,2,https://exercism.org/tracks/java/exercises/armstrong-numbers
+java,Java,practice,darts,Darts,2,https://exercism.org/tracks/java/exercises/darts
+java,Java,practice,dnd-character,D&D Character,2,https://exercism.org/tracks/java/exercises/dnd-character
+java,Java,practice,dot-dsl,DOT DSL,2,https://exercism.org/tracks/java/exercises/dot-dsl
+java,Java,practice,grains,Grains,2,https://exercism.org/tracks/java/exercises/grains
+java,Java,practice,high-scores,High Scores,2,https://exercism.org/tracks/java/exercises/high-scores
+java,Java,practice,resistor-color,Resistor Color,2,https://exercism.org/tracks/java/exercises/resistor-color
+java,Java,practice,resistor-color-duo,Resistor Color Duo,2,https://exercism.org/tracks/java/exercises/resistor-color-duo
+java,Java,practice,resistor-color-trio,Resistor Color Trio,2,https://exercism.org/tracks/java/exercises/resistor-color-trio
+java,Java,practice,rna-transcription,RNA Transcription,2,https://exercism.org/tracks/java/exercises/rna-transcription
+java,Java,practice,acronym,Acronym,3,https://exercism.org/tracks/java/exercises/acronym
+java,Java,practice,difference-of-squares,Difference of Squares,3,https://exercism.org/tracks/java/exercises/difference-of-squares
+java,Java,practice,gigasecond,Gigasecond,3,https://exercism.org/tracks/java/exercises/gigasecond
+java,Java,practice,hamming,Hamming,3,https://exercism.org/tracks/java/exercises/hamming
+java,Java,practice,micro-blog,Micro Blog,3,https://exercism.org/tracks/java/exercises/micro-blog
+java,Java,practice,pangram,Pangram,3,https://exercism.org/tracks/java/exercises/pangram
+java,Java,practice,perfect-numbers,Perfect Numbers,3,https://exercism.org/tracks/java/exercises/perfect-numbers
+java,Java,practice,eliuds-eggs,Eliud's Eggs,3,https://exercism.org/tracks/java/exercises/eliuds-eggs
+java,Java,practice,protein-translation,Protein Translation,3,https://exercism.org/tracks/java/exercises/protein-translation
+java,Java,practice,raindrops,Raindrops,3,https://exercism.org/tracks/java/exercises/raindrops
+java,Java,practice,say,Say,3,https://exercism.org/tracks/java/exercises/say
+java,Java,practice,scrabble-score,Scrabble Score,3,https://exercism.org/tracks/java/exercises/scrabble-score
+java,Java,practice,secret-handshake,Secret Handshake,3,https://exercism.org/tracks/java/exercises/secret-handshake
+java,Java,practice,space-age,Space Age,3,https://exercism.org/tracks/java/exercises/space-age
+java,Java,practice,collatz-conjecture,Collatz Conjecture,4,https://exercism.org/tracks/java/exercises/collatz-conjecture
+java,Java,practice,diamond,Diamond,4,https://exercism.org/tracks/java/exercises/diamond
+java,Java,practice,error-handling,Error Handling,4,https://exercism.org/tracks/java/exercises/error-handling
+java,Java,practice,isbn-verifier,ISBN Verifier,4,https://exercism.org/tracks/java/exercises/isbn-verifier
+java,Java,practice,isogram,Isogram,4,https://exercism.org/tracks/java/exercises/isogram
+java,Java,practice,killer-sudoku-helper,Killer Sudoku Helper,4,https://exercism.org/tracks/java/exercises/killer-sudoku-helper
+java,Java,practice,kindergarten-garden,Kindergarten Garden,4,https://exercism.org/tracks/java/exercises/kindergarten-garden
+java,Java,practice,largest-series-product,Largest Series Product,4,https://exercism.org/tracks/java/exercises/largest-series-product
+java,Java,practice,luhn,Luhn,4,https://exercism.org/tracks/java/exercises/luhn
+java,Java,practice,matrix,Matrix,4,https://exercism.org/tracks/java/exercises/matrix
+java,Java,practice,nth-prime,Nth Prime,4,https://exercism.org/tracks/java/exercises/nth-prime
+java,Java,practice,prism,Prism,4,https://exercism.org/tracks/java/exercises/prism
+java,Java,practice,proverb,Proverb,4,https://exercism.org/tracks/java/exercises/proverb
+java,Java,practice,rate-limiter,Rate Limiter,4,https://exercism.org/tracks/java/exercises/rate-limiter
+java,Java,practice,rotational-cipher,Rotational Cipher,4,https://exercism.org/tracks/java/exercises/rotational-cipher
+java,Java,practice,saddle-points,Saddle Points,4,https://exercism.org/tracks/java/exercises/saddle-points
+java,Java,practice,sieve,Sieve,4,https://exercism.org/tracks/java/exercises/sieve
+java,Java,practice,split-second-stopwatch,Split-Second Stopwatch,4,https://exercism.org/tracks/java/exercises/split-second-stopwatch
+java,Java,practice,sum-of-multiples,Sum of Multiples,4,https://exercism.org/tracks/java/exercises/sum-of-multiples
+java,Java,practice,swift-scheduling,Swift Scheduling,4,https://exercism.org/tracks/java/exercises/swift-scheduling
+java,Java,practice,triangle,Triangle,4,https://exercism.org/tracks/java/exercises/triangle
+java,Java,practice,twelve-days,Twelve Days,4,https://exercism.org/tracks/java/exercises/twelve-days
+java,Java,practice,variable-length-quantity,Variable Length Quantity,4,https://exercism.org/tracks/java/exercises/variable-length-quantity
+java,Java,practice,yacht,Yacht,4,https://exercism.org/tracks/java/exercises/yacht
+java,Java,practice,allergies,Allergies,5,https://exercism.org/tracks/java/exercises/allergies
+java,Java,practice,atbash-cipher,Atbash Cipher,5,https://exercism.org/tracks/java/exercises/atbash-cipher
+java,Java,practice,bob,Bob,5,https://exercism.org/tracks/java/exercises/bob
+java,Java,practice,flatten-array,Flatten Array,5,https://exercism.org/tracks/java/exercises/flatten-array
+java,Java,practice,game-of-life,Conway's Game of Life,5,https://exercism.org/tracks/java/exercises/game-of-life
+java,Java,practice,grep,Grep,5,https://exercism.org/tracks/java/exercises/grep
+java,Java,practice,knapsack,Knapsack,5,https://exercism.org/tracks/java/exercises/knapsack
+java,Java,practice,ledger,Ledger,5,https://exercism.org/tracks/java/exercises/ledger
+java,Java,practice,matching-brackets,Matching Brackets,5,https://exercism.org/tracks/java/exercises/matching-brackets
+java,Java,practice,nucleotide-count,Nucleotide Count,5,https://exercism.org/tracks/java/exercises/nucleotide-count
+java,Java,practice,pascals-triangle,Pascal's Triangle,5,https://exercism.org/tracks/java/exercises/pascals-triangle
+java,Java,practice,phone-number,Phone Number,5,https://exercism.org/tracks/java/exercises/phone-number
+java,Java,practice,pig-latin,Pig Latin,5,https://exercism.org/tracks/java/exercises/pig-latin
+java,Java,practice,prime-factors,Prime Factors,5,https://exercism.org/tracks/java/exercises/prime-factors
+java,Java,practice,relative-distance,Relative Distance,5,https://exercism.org/tracks/java/exercises/relative-distance
+java,Java,practice,robot-name,Robot Name,5,https://exercism.org/tracks/java/exercises/robot-name
+java,Java,practice,run-length-encoding,Run-Length Encoding,5,https://exercism.org/tracks/java/exercises/run-length-encoding
+java,Java,practice,series,Series,5,https://exercism.org/tracks/java/exercises/series
+java,Java,practice,square-root,Square Root,5,https://exercism.org/tracks/java/exercises/square-root
+java,Java,practice,word-count,Word Count,5,https://exercism.org/tracks/java/exercises/word-count
+java,Java,practice,state-of-tic-tac-toe,State Of Tic Tac Toe,5,https://exercism.org/tracks/java/exercises/state-of-tic-tac-toe
+java,Java,practice,affine-cipher,Affine Cipher,6,https://exercism.org/tracks/java/exercises/affine-cipher
+java,Java,practice,all-your-base,All Your Base,6,https://exercism.org/tracks/java/exercises/all-your-base
+java,Java,practice,alphametics,Alphametics,6,https://exercism.org/tracks/java/exercises/alphametics
+java,Java,practice,baffling-birthdays,Baffling Birthdays,6,https://exercism.org/tracks/java/exercises/baffling-birthdays
+java,Java,practice,bank-account,Bank Account,6,https://exercism.org/tracks/java/exercises/bank-account
+java,Java,practice,binary-search,Binary Search,6,https://exercism.org/tracks/java/exercises/binary-search
+java,Java,practice,bottle-song,Bottle Song,6,https://exercism.org/tracks/java/exercises/bottle-song
+java,Java,practice,bowling,Bowling,6,https://exercism.org/tracks/java/exercises/bowling
+java,Java,practice,camicia,Camicia,6,https://exercism.org/tracks/java/exercises/camicia
+java,Java,practice,etl,ETL,6,https://exercism.org/tracks/java/exercises/etl
+java,Java,practice,flower-field,Flower Field,6,https://exercism.org/tracks/java/exercises/flower-field
+java,Java,practice,food-chain,Food Chain,6,https://exercism.org/tracks/java/exercises/food-chain
+java,Java,practice,grade-school,Grade School,6,https://exercism.org/tracks/java/exercises/grade-school
+java,Java,practice,house,House,6,https://exercism.org/tracks/java/exercises/house
+java,Java,practice,intergalactic-transmission,Intergalactic Transmission,6,https://exercism.org/tracks/java/exercises/intergalactic-transmission
+java,Java,practice,linked-list,Linked List,6,https://exercism.org/tracks/java/exercises/linked-list
+java,Java,practice,parallel-letter-frequency,Parallel Letter Frequency,6,https://exercism.org/tracks/java/exercises/parallel-letter-frequency
+java,Java,practice,piecing-it-together,Piecing It Together,6,https://exercism.org/tracks/java/exercises/piecing-it-together
+java,Java,practice,queen-attack,Queen Attack,6,https://exercism.org/tracks/java/exercises/queen-attack
+java,Java,practice,rail-fence-cipher,Rail Fence Cipher,6,https://exercism.org/tracks/java/exercises/rail-fence-cipher
+java,Java,practice,rest-api,REST API,6,https://exercism.org/tracks/java/exercises/rest-api
+java,Java,practice,robot-simulator,Robot Simulator,6,https://exercism.org/tracks/java/exercises/robot-simulator
+java,Java,practice,roman-numerals,Roman Numerals,6,https://exercism.org/tracks/java/exercises/roman-numerals
+java,Java,practice,spiral-matrix,Spiral Matrix,6,https://exercism.org/tracks/java/exercises/spiral-matrix
+java,Java,practice,tournament,Tournament,6,https://exercism.org/tracks/java/exercises/tournament
+java,Java,practice,transpose,Transpose,6,https://exercism.org/tracks/java/exercises/transpose
+java,Java,practice,wordy,Wordy,6,https://exercism.org/tracks/java/exercises/wordy
+java,Java,practice,anagram,Anagram,7,https://exercism.org/tracks/java/exercises/anagram
+java,Java,practice,binary-search-tree,Binary Search Tree,7,https://exercism.org/tracks/java/exercises/binary-search-tree
+java,Java,practice,clock,Clock,7,https://exercism.org/tracks/java/exercises/clock
+java,Java,practice,crypto-square,Crypto Square,7,https://exercism.org/tracks/java/exercises/crypto-square
+java,Java,practice,dominoes,Dominoes,7,https://exercism.org/tracks/java/exercises/dominoes
+java,Java,practice,go-counting,Go Counting,7,https://exercism.org/tracks/java/exercises/go-counting
+java,Java,practice,markdown,Markdown,7,https://exercism.org/tracks/java/exercises/markdown
+java,Java,practice,meetup,Meetup,7,https://exercism.org/tracks/java/exercises/meetup
+java,Java,practice,poker,Poker,7,https://exercism.org/tracks/java/exercises/poker
+java,Java,practice,sgf-parsing,SGF Parsing,7,https://exercism.org/tracks/java/exercises/sgf-parsing
+java,Java,practice,simple-linked-list,Simple Linked List,7,https://exercism.org/tracks/java/exercises/simple-linked-list
+java,Java,practice,sublist,Sublist,7,https://exercism.org/tracks/java/exercises/sublist
+java,Java,practice,tree-building,Tree Building,7,https://exercism.org/tracks/java/exercises/tree-building
+java,Java,practice,two-bucket,Two Bucket,7,https://exercism.org/tracks/java/exercises/two-bucket
+java,Java,practice,word-search,Word Search,7,https://exercism.org/tracks/java/exercises/word-search
+java,Java,practice,zebra-puzzle,Zebra Puzzle,7,https://exercism.org/tracks/java/exercises/zebra-puzzle
+java,Java,practice,zipper,Zipper,7,https://exercism.org/tracks/java/exercises/zipper
+java,Java,practice,book-store,Book Store,8,https://exercism.org/tracks/java/exercises/book-store
+java,Java,practice,change,Change,8,https://exercism.org/tracks/java/exercises/change
+java,Java,practice,circular-buffer,Circular Buffer,8,https://exercism.org/tracks/java/exercises/circular-buffer
+java,Java,practice,complex-numbers,Complex Numbers,8,https://exercism.org/tracks/java/exercises/complex-numbers
+java,Java,practice,connect,Connect,8,https://exercism.org/tracks/java/exercises/connect
+java,Java,practice,hangman,Hangman,8,https://exercism.org/tracks/java/exercises/hangman
+java,Java,practice,list-ops,List Ops,8,https://exercism.org/tracks/java/exercises/list-ops
+java,Java,practice,ocr-numbers,OCR Numbers,8,https://exercism.org/tracks/java/exercises/ocr-numbers
+java,Java,practice,palindrome-products,Palindrome Products,8,https://exercism.org/tracks/java/exercises/palindrome-products
+java,Java,practice,pov,POV,8,https://exercism.org/tracks/java/exercises/pov
+java,Java,practice,rational-numbers,Rational Numbers,8,https://exercism.org/tracks/java/exercises/rational-numbers
+java,Java,practice,react,React,8,https://exercism.org/tracks/java/exercises/react
+java,Java,practice,rectangles,Rectangles,8,https://exercism.org/tracks/java/exercises/rectangles
+java,Java,practice,simple-cipher,Simple Cipher,8,https://exercism.org/tracks/java/exercises/simple-cipher
+java,Java,practice,forth,Forth,9,https://exercism.org/tracks/java/exercises/forth
+java,Java,practice,pythagorean-triplet,Pythagorean Triplet,9,https://exercism.org/tracks/java/exercises/pythagorean-triplet
+java,Java,practice,custom-set,Custom Set,10,https://exercism.org/tracks/java/exercises/custom-set
+java,Java,practice,satellite,Satellite,10,https://exercism.org/tracks/java/exercises/satellite
+java,Java,concept,lasagna,Cook Your Lasagna,,https://exercism.org/tracks/java/exercises/lasagna
+java,Java,concept,annalyns-infiltration,Annalyn's Infiltration,,https://exercism.org/tracks/java/exercises/annalyns-infiltration
+java,Java,concept,bird-watcher,Bird Watcher,,https://exercism.org/tracks/java/exercises/bird-watcher
+java,Java,concept,karls-languages,Karl's Languages,,https://exercism.org/tracks/java/exercises/karls-languages
+java,Java,concept,calculator-conundrum,Calculator Conundrum,,https://exercism.org/tracks/java/exercises/calculator-conundrum
+java,Java,concept,squeaky-clean,Squeaky Clean,,https://exercism.org/tracks/java/exercises/squeaky-clean
+java,Java,concept,jedliks-toy-car,Jedlik's Toy Car,,https://exercism.org/tracks/java/exercises/jedliks-toy-car
+java,Java,concept,need-for-speed,Need for Speed,,https://exercism.org/tracks/java/exercises/need-for-speed
+java,Java,concept,remote-control-competition,Remote Control Competition,,https://exercism.org/tracks/java/exercises/remote-control-competition
+java,Java,concept,cars-assemble,"Cars, Assemble!",,https://exercism.org/tracks/java/exercises/cars-assemble
+java,Java,concept,log-levels,Log Levels,,https://exercism.org/tracks/java/exercises/log-levels
+java,Java,concept,salary-calculator,Salary Calculator,,https://exercism.org/tracks/java/exercises/salary-calculator
+java,Java,concept,football-match-reports,Football Match Reports,,https://exercism.org/tracks/java/exercises/football-match-reports
+java,Java,concept,wizards-and-warriors,Wizards and Warriors,,https://exercism.org/tracks/java/exercises/wizards-and-warriors
+java,Java,concept,logs-logs-logs,"Logs, Logs, Logs!",,https://exercism.org/tracks/java/exercises/logs-logs-logs
+java,Java,concept,tim-from-marketing,Tim from Marketing,,https://exercism.org/tracks/java/exercises/tim-from-marketing
+java,Java,concept,captains-log,Captain's Log,,https://exercism.org/tracks/java/exercises/captains-log
+java,Java,concept,booking-up-for-beauty,Booking Up For Beauty,,https://exercism.org/tracks/java/exercises/booking-up-for-beauty
+java,Java,concept,wizards-and-warriors-2,Wizards and Warriors 2,,https://exercism.org/tracks/java/exercises/wizards-and-warriors-2
+java,Java,concept,secrets,Secrets,,https://exercism.org/tracks/java/exercises/secrets
+java,Java,concept,gotta-snatch-em-all,Gotta Snatch 'Em All,,https://exercism.org/tracks/java/exercises/gotta-snatch-em-all
+java,Java,concept,international-calling-connoisseur,International Calling Connoisseur,,https://exercism.org/tracks/java/exercises/international-calling-connoisseur
+java,Java,concept,beauty-salon-regulars,Beauty Salon Regulars,,https://exercism.org/tracks/java/exercises/beauty-salon-regulars
+java,Java,concept,gym-front-desk,Gym Front Desk,,https://exercism.org/tracks/java/exercises/gym-front-desk
+javascript,JavaScript,practice,hello-world,Hello World,1,https://exercism.org/tracks/javascript/exercises/hello-world
+javascript,JavaScript,practice,two-fer,Two Fer,1,https://exercism.org/tracks/javascript/exercises/two-fer
+javascript,JavaScript,practice,resistor-color,Resistor Color,1,https://exercism.org/tracks/javascript/exercises/resistor-color
+javascript,JavaScript,practice,resistor-color-duo,Resistor Color Duo,2,https://exercism.org/tracks/javascript/exercises/resistor-color-duo
+javascript,JavaScript,practice,gigasecond,Gigasecond,1,https://exercism.org/tracks/javascript/exercises/gigasecond
+javascript,JavaScript,practice,line-up,Line Up,1,https://exercism.org/tracks/javascript/exercises/line-up
+javascript,JavaScript,practice,rna-transcription,RNA Transcription,2,https://exercism.org/tracks/javascript/exercises/rna-transcription
+javascript,JavaScript,practice,space-age,Space Age,2,https://exercism.org/tracks/javascript/exercises/space-age
+javascript,JavaScript,practice,pangram,Pangram,2,https://exercism.org/tracks/javascript/exercises/pangram
+javascript,JavaScript,practice,matrix,Matrix,3,https://exercism.org/tracks/javascript/exercises/matrix
+javascript,JavaScript,practice,bob,Bob,4,https://exercism.org/tracks/javascript/exercises/bob
+javascript,JavaScript,practice,book-store,Book Store,5,https://exercism.org/tracks/javascript/exercises/book-store
+javascript,JavaScript,practice,pascals-triangle,Pascal's Triangle,4,https://exercism.org/tracks/javascript/exercises/pascals-triangle
+javascript,JavaScript,practice,split-second-stopwatch,Split Second Stopwatch,4,https://exercism.org/tracks/javascript/exercises/split-second-stopwatch
+javascript,JavaScript,practice,linked-list,Linked List,5,https://exercism.org/tracks/javascript/exercises/linked-list
+javascript,JavaScript,practice,grade-school,Grade School,5,https://exercism.org/tracks/javascript/exercises/grade-school
+javascript,JavaScript,practice,list-ops,List Ops,6,https://exercism.org/tracks/javascript/exercises/list-ops
+javascript,JavaScript,practice,robot-name,Robot Name,6,https://exercism.org/tracks/javascript/exercises/robot-name
+javascript,JavaScript,practice,simple-cipher,Simple Cipher,6,https://exercism.org/tracks/javascript/exercises/simple-cipher
+javascript,JavaScript,practice,wordy,Wordy,7,https://exercism.org/tracks/javascript/exercises/wordy
+javascript,JavaScript,practice,secret-handshake,Secret Handshake,6,https://exercism.org/tracks/javascript/exercises/secret-handshake
+javascript,JavaScript,practice,leap,Leap,1,https://exercism.org/tracks/javascript/exercises/leap
+javascript,JavaScript,practice,reverse-string,Reverse String,2,https://exercism.org/tracks/javascript/exercises/reverse-string
+javascript,JavaScript,practice,collatz-conjecture,Collatz Conjecture,3,https://exercism.org/tracks/javascript/exercises/collatz-conjecture
+javascript,JavaScript,practice,triangle,Triangle,3,https://exercism.org/tracks/javascript/exercises/triangle
+javascript,JavaScript,practice,camicia,Camicia,5,https://exercism.org/tracks/javascript/exercises/camicia
+javascript,JavaScript,practice,clock,Clock,5,https://exercism.org/tracks/javascript/exercises/clock
+javascript,JavaScript,practice,meetup,Meetup,7,https://exercism.org/tracks/javascript/exercises/meetup
+javascript,JavaScript,practice,etl,ETL,2,https://exercism.org/tracks/javascript/exercises/etl
+javascript,JavaScript,practice,hamming,Hamming,2,https://exercism.org/tracks/javascript/exercises/hamming
+javascript,JavaScript,practice,raindrops,Raindrops,2,https://exercism.org/tracks/javascript/exercises/raindrops
+javascript,JavaScript,practice,nucleotide-count,Nucleotide Count,4,https://exercism.org/tracks/javascript/exercises/nucleotide-count
+javascript,JavaScript,practice,scrabble-score,Scrabble Score,5,https://exercism.org/tracks/javascript/exercises/scrabble-score
+javascript,JavaScript,practice,allergies,Allergies,6,https://exercism.org/tracks/javascript/exercises/allergies
+javascript,JavaScript,practice,word-count,Word Count,4,https://exercism.org/tracks/javascript/exercises/word-count
+javascript,JavaScript,practice,bank-account,Bank Account,3,https://exercism.org/tracks/javascript/exercises/bank-account
+javascript,JavaScript,practice,difference-of-squares,Difference of Squares,3,https://exercism.org/tracks/javascript/exercises/difference-of-squares
+javascript,JavaScript,practice,perfect-numbers,Perfect Numbers,3,https://exercism.org/tracks/javascript/exercises/perfect-numbers
+javascript,JavaScript,practice,complex-numbers,Complex Numbers,4,https://exercism.org/tracks/javascript/exercises/complex-numbers
+javascript,JavaScript,practice,luhn,Luhn,4,https://exercism.org/tracks/javascript/exercises/luhn
+javascript,JavaScript,practice,prime-factors,Prime Factors,4,https://exercism.org/tracks/javascript/exercises/prime-factors
+javascript,JavaScript,practice,grains,Grains,5,https://exercism.org/tracks/javascript/exercises/grains
+javascript,JavaScript,practice,pythagorean-triplet,Pythagorean Triplet,5,https://exercism.org/tracks/javascript/exercises/pythagorean-triplet
+javascript,JavaScript,practice,palindrome-products,Palindrome Products,7,https://exercism.org/tracks/javascript/exercises/palindrome-products
+javascript,JavaScript,practice,anagram,Anagram,1,https://exercism.org/tracks/javascript/exercises/anagram
+javascript,JavaScript,practice,acronym,Acronym,2,https://exercism.org/tracks/javascript/exercises/acronym
+javascript,JavaScript,practice,high-scores,High Scores,2,https://exercism.org/tracks/javascript/exercises/high-scores
+javascript,JavaScript,practice,isogram,Isogram,2,https://exercism.org/tracks/javascript/exercises/isogram
+javascript,JavaScript,practice,matching-brackets,Matching Brackets,3,https://exercism.org/tracks/javascript/exercises/matching-brackets
+javascript,JavaScript,practice,phone-number,Phone Number,3,https://exercism.org/tracks/javascript/exercises/phone-number
+javascript,JavaScript,practice,series,Series,3,https://exercism.org/tracks/javascript/exercises/series
+javascript,JavaScript,practice,largest-series-product,Largest Series Product,7,https://exercism.org/tracks/javascript/exercises/largest-series-product
+javascript,JavaScript,practice,transpose,Transpose,3,https://exercism.org/tracks/javascript/exercises/transpose
+javascript,JavaScript,practice,grep,Grep,4,https://exercism.org/tracks/javascript/exercises/grep
+javascript,JavaScript,practice,rectangles,Rectangles,4,https://exercism.org/tracks/javascript/exercises/rectangles
+javascript,JavaScript,practice,spiral-matrix,Spiral Matrix,4,https://exercism.org/tracks/javascript/exercises/spiral-matrix
+javascript,JavaScript,practice,ocr-numbers,OCR Numbers,5,https://exercism.org/tracks/javascript/exercises/ocr-numbers
+javascript,JavaScript,practice,relative-distance,Relative Distance,5,https://exercism.org/tracks/javascript/exercises/relative-distance
+javascript,JavaScript,practice,saddle-points,Saddle Points,6,https://exercism.org/tracks/javascript/exercises/saddle-points
+javascript,JavaScript,practice,forth,Forth,8,https://exercism.org/tracks/javascript/exercises/forth
+javascript,JavaScript,practice,food-chain,Food Chain,4,https://exercism.org/tracks/javascript/exercises/food-chain
+javascript,JavaScript,practice,house,House,4,https://exercism.org/tracks/javascript/exercises/house
+javascript,JavaScript,practice,isbn-verifier,ISBN Verifier,4,https://exercism.org/tracks/javascript/exercises/isbn-verifier
+javascript,JavaScript,practice,pig-latin,Pig Latin,4,https://exercism.org/tracks/javascript/exercises/pig-latin
+javascript,JavaScript,practice,proverb,Proverb,4,https://exercism.org/tracks/javascript/exercises/proverb
+javascript,JavaScript,practice,twelve-days,Twelve Days,4,https://exercism.org/tracks/javascript/exercises/twelve-days
+javascript,JavaScript,practice,promises,Promises,6,https://exercism.org/tracks/javascript/exercises/promises
+javascript,JavaScript,practice,yacht,Yacht,4,https://exercism.org/tracks/javascript/exercises/yacht
+javascript,JavaScript,practice,resistor-color-trio,Resistor Color Trio,5,https://exercism.org/tracks/javascript/exercises/resistor-color-trio
+javascript,JavaScript,practice,dominoes,Dominoes,6,https://exercism.org/tracks/javascript/exercises/dominoes
+javascript,JavaScript,practice,say,Say,6,https://exercism.org/tracks/javascript/exercises/say
+javascript,JavaScript,practice,sgf-parsing,SGF Parsing,7,https://exercism.org/tracks/javascript/exercises/sgf-parsing
+javascript,JavaScript,practice,diamond,Diamond,5,https://exercism.org/tracks/javascript/exercises/diamond
+javascript,JavaScript,practice,rational-numbers,Rational Numbers,5,https://exercism.org/tracks/javascript/exercises/rational-numbers
+javascript,JavaScript,practice,sublist,Sublist,4,https://exercism.org/tracks/javascript/exercises/sublist
+javascript,JavaScript,practice,binary-search-tree,Binary Search Tree,6,https://exercism.org/tracks/javascript/exercises/binary-search-tree
+javascript,JavaScript,practice,custom-set,Custom Set,6,https://exercism.org/tracks/javascript/exercises/custom-set
+javascript,JavaScript,practice,binary-search,Binary Search,7,https://exercism.org/tracks/javascript/exercises/binary-search
+javascript,JavaScript,practice,circular-buffer,Circular Buffer,8,https://exercism.org/tracks/javascript/exercises/circular-buffer
+javascript,JavaScript,practice,simple-linked-list,Simple Linked List,8,https://exercism.org/tracks/javascript/exercises/simple-linked-list
+javascript,JavaScript,practice,word-search,Word Search,8,https://exercism.org/tracks/javascript/exercises/word-search
+javascript,JavaScript,practice,variable-length-quantity,Variable Length Quantity,5,https://exercism.org/tracks/javascript/exercises/variable-length-quantity
+javascript,JavaScript,practice,two-bucket,Two Bucket,6,https://exercism.org/tracks/javascript/exercises/two-bucket
+javascript,JavaScript,practice,alphametics,Alphametics,7,https://exercism.org/tracks/javascript/exercises/alphametics
+javascript,JavaScript,practice,connect,Connect,7,https://exercism.org/tracks/javascript/exercises/connect
+javascript,JavaScript,practice,bowling,Bowling,8,https://exercism.org/tracks/javascript/exercises/bowling
+javascript,JavaScript,practice,strain,Strain,4,https://exercism.org/tracks/javascript/exercises/strain
+javascript,JavaScript,practice,flatten-array,Flatten Array,5,https://exercism.org/tracks/javascript/exercises/flatten-array
+javascript,JavaScript,practice,nth-prime,Nth Prime,5,https://exercism.org/tracks/javascript/exercises/nth-prime
+javascript,JavaScript,practice,sieve,Sieve,5,https://exercism.org/tracks/javascript/exercises/sieve
+javascript,JavaScript,practice,rotational-cipher,Rotational Cipher,2,https://exercism.org/tracks/javascript/exercises/rotational-cipher
+javascript,JavaScript,practice,diffie-hellman,Diffie-Hellman,3,https://exercism.org/tracks/javascript/exercises/diffie-hellman
+javascript,JavaScript,practice,affine-cipher,Affine Cipher,4,https://exercism.org/tracks/javascript/exercises/affine-cipher
+javascript,JavaScript,practice,atbash-cipher,Atbash Cipher,7,https://exercism.org/tracks/javascript/exercises/atbash-cipher
+javascript,JavaScript,practice,crypto-square,Crypto Square,9,https://exercism.org/tracks/javascript/exercises/crypto-square
+javascript,JavaScript,practice,robot-simulator,Robot Simulator,5,https://exercism.org/tracks/javascript/exercises/robot-simulator
+javascript,JavaScript,practice,kindergarten-garden,Kindergarten Garden,7,https://exercism.org/tracks/javascript/exercises/kindergarten-garden
+javascript,JavaScript,practice,sum-of-multiples,Sum of Multiples,5,https://exercism.org/tracks/javascript/exercises/sum-of-multiples
+javascript,JavaScript,practice,change,Change,8,https://exercism.org/tracks/javascript/exercises/change
+javascript,JavaScript,practice,protein-translation,Protein Translation,1,https://exercism.org/tracks/javascript/exercises/protein-translation
+javascript,JavaScript,practice,armstrong-numbers,Armstrong Numbers,2,https://exercism.org/tracks/javascript/exercises/armstrong-numbers
+javascript,JavaScript,practice,dnd-character,D&D Character,2,https://exercism.org/tracks/javascript/exercises/dnd-character
+javascript,JavaScript,practice,run-length-encoding,Run-Length Encoding,2,https://exercism.org/tracks/javascript/exercises/run-length-encoding
+javascript,JavaScript,practice,darts,Darts,3,https://exercism.org/tracks/javascript/exercises/darts
+javascript,JavaScript,practice,roman-numerals,Roman Numerals,3,https://exercism.org/tracks/javascript/exercises/roman-numerals
+javascript,JavaScript,practice,square-root,Square Root,4,https://exercism.org/tracks/javascript/exercises/square-root
+javascript,JavaScript,practice,all-your-base,All Your Base,5,https://exercism.org/tracks/javascript/exercises/all-your-base
+javascript,JavaScript,practice,flower-field,Flower Field,7,https://exercism.org/tracks/javascript/exercises/flower-field
+javascript,JavaScript,practice,queen-attack,Queen Attack,4,https://exercism.org/tracks/javascript/exercises/queen-attack
+javascript,JavaScript,practice,react,React,8,https://exercism.org/tracks/javascript/exercises/react
+javascript,JavaScript,practice,zipper,Zipper,8,https://exercism.org/tracks/javascript/exercises/zipper
+javascript,JavaScript,practice,zebra-puzzle,Zebra Puzzle,7,https://exercism.org/tracks/javascript/exercises/zebra-puzzle
+javascript,JavaScript,practice,tournament,Tournament,3,https://exercism.org/tracks/javascript/exercises/tournament
+javascript,JavaScript,practice,rail-fence-cipher,Rail Fence Cipher,3,https://exercism.org/tracks/javascript/exercises/rail-fence-cipher
+javascript,JavaScript,practice,rest-api,REST API,6,https://exercism.org/tracks/javascript/exercises/rest-api
+javascript,JavaScript,practice,go-counting,Go Counting,5,https://exercism.org/tracks/javascript/exercises/go-counting
+javascript,JavaScript,practice,knapsack,Knapsack,5,https://exercism.org/tracks/javascript/exercises/knapsack
+javascript,JavaScript,practice,prism,Prism,5,https://exercism.org/tracks/javascript/exercises/prism
+javascript,JavaScript,practice,satellite,Satellite,6,https://exercism.org/tracks/javascript/exercises/satellite
+javascript,JavaScript,practice,poker,Poker,7,https://exercism.org/tracks/javascript/exercises/poker
+javascript,JavaScript,practice,eliuds-eggs,Eliud's Eggs,2,https://exercism.org/tracks/javascript/exercises/eliuds-eggs
+javascript,JavaScript,practice,parallel-letter-frequency,Parallel Letter Frequency,7,https://exercism.org/tracks/javascript/exercises/parallel-letter-frequency
+javascript,JavaScript,practice,bottle-song,Bottle Song,5,https://exercism.org/tracks/javascript/exercises/bottle-song
+javascript,JavaScript,practice,markdown,Markdown,5,https://exercism.org/tracks/javascript/exercises/markdown
+javascript,JavaScript,practice,micro-blog,Micro Blog,2,https://exercism.org/tracks/javascript/exercises/micro-blog
+javascript,JavaScript,practice,ledger,Ledger,5,https://exercism.org/tracks/javascript/exercises/ledger
+javascript,JavaScript,practice,state-of-tic-tac-toe,State of Tic-Tac-Toe,5,https://exercism.org/tracks/javascript/exercises/state-of-tic-tac-toe
+javascript,JavaScript,practice,lens-person,Lens Person,7,https://exercism.org/tracks/javascript/exercises/lens-person
+javascript,JavaScript,practice,killer-sudoku-helper,Killer Sudoku Helper,5,https://exercism.org/tracks/javascript/exercises/killer-sudoku-helper
+javascript,JavaScript,practice,game-of-life,Conway's Game of Life,2,https://exercism.org/tracks/javascript/exercises/game-of-life
+javascript,JavaScript,practice,error-handling,Error Handling,4,https://exercism.org/tracks/javascript/exercises/error-handling
+javascript,JavaScript,concept,lasagna,Lucian's Luscious Lasagna,,https://exercism.org/tracks/javascript/exercises/lasagna
+javascript,JavaScript,concept,captains-log,Captain's Log,,https://exercism.org/tracks/javascript/exercises/captains-log
+javascript,JavaScript,concept,recycling-robot,Recycling Robot,,https://exercism.org/tracks/javascript/exercises/recycling-robot
+julia,Julia,practice,hello-world,Hello World,1,https://exercism.org/tracks/julia/exercises/hello-world
+julia,Julia,practice,leap,Leap,1,https://exercism.org/tracks/julia/exercises/leap
+julia,Julia,practice,nucleotide-count,Nucleotide Count,1,https://exercism.org/tracks/julia/exercises/nucleotide-count
+julia,Julia,practice,pangram,Pangram,1,https://exercism.org/tracks/julia/exercises/pangram
+julia,Julia,practice,difference-of-squares,Difference of Squares,1,https://exercism.org/tracks/julia/exercises/difference-of-squares
+julia,Julia,practice,raindrops,Raindrops,1,https://exercism.org/tracks/julia/exercises/raindrops
+julia,Julia,practice,darts,Darts,1,https://exercism.org/tracks/julia/exercises/darts
+julia,Julia,practice,hamming,Hamming,1,https://exercism.org/tracks/julia/exercises/hamming
+julia,Julia,practice,rna-transcription,RNA Transcription,1,https://exercism.org/tracks/julia/exercises/rna-transcription
+julia,Julia,practice,run-length-encoding,Run-Length Encoding,1,https://exercism.org/tracks/julia/exercises/run-length-encoding
+julia,Julia,practice,scrabble-score,Scrabble Score,1,https://exercism.org/tracks/julia/exercises/scrabble-score
+julia,Julia,practice,word-count,Word Count,1,https://exercism.org/tracks/julia/exercises/word-count
+julia,Julia,practice,allergies,Allergies,1,https://exercism.org/tracks/julia/exercises/allergies
+julia,Julia,practice,isogram,Isogram,1,https://exercism.org/tracks/julia/exercises/isogram
+julia,Julia,practice,atbash-cipher,Atbash Cipher,1,https://exercism.org/tracks/julia/exercises/atbash-cipher
+julia,Julia,practice,grains,Grains,1,https://exercism.org/tracks/julia/exercises/grains
+julia,Julia,practice,pascals-triangle,Pascal's Triangle,1,https://exercism.org/tracks/julia/exercises/pascals-triangle
+julia,Julia,practice,luhn,Luhn,1,https://exercism.org/tracks/julia/exercises/luhn
+julia,Julia,practice,roman-numerals,Roman Numerals,1,https://exercism.org/tracks/julia/exercises/roman-numerals
+julia,Julia,practice,acronym,Acronym,1,https://exercism.org/tracks/julia/exercises/acronym
+julia,Julia,practice,armstrong-numbers,Armstrong Numbers,1,https://exercism.org/tracks/julia/exercises/armstrong-numbers
+julia,Julia,practice,gigasecond,Gigasecond,1,https://exercism.org/tracks/julia/exercises/gigasecond
+julia,Julia,practice,phone-number,Phone Number,1,https://exercism.org/tracks/julia/exercises/phone-number
+julia,Julia,practice,prime-factors,Prime Factors,1,https://exercism.org/tracks/julia/exercises/prime-factors
+julia,Julia,practice,triangle,Triangle,1,https://exercism.org/tracks/julia/exercises/triangle
+julia,Julia,practice,sum-of-multiples,Sum of Multiples,1,https://exercism.org/tracks/julia/exercises/sum-of-multiples
+julia,Julia,practice,resistor-color,Resistor Color,1,https://exercism.org/tracks/julia/exercises/resistor-color
+julia,Julia,practice,eliuds-eggs,Eliud's Eggs,1,https://exercism.org/tracks/julia/exercises/eliuds-eggs
+julia,Julia,practice,two-fer,Two-Fer,1,https://exercism.org/tracks/julia/exercises/two-fer
+julia,Julia,practice,line-up,Line Up,1,https://exercism.org/tracks/julia/exercises/line-up
+julia,Julia,practice,pig-latin,Pig Latin,2,https://exercism.org/tracks/julia/exercises/pig-latin
+julia,Julia,practice,rotational-cipher,Rotational Cipher,2,https://exercism.org/tracks/julia/exercises/rotational-cipher
+julia,Julia,practice,secret-handshake,Secret Handshake,2,https://exercism.org/tracks/julia/exercises/secret-handshake
+julia,Julia,practice,etl,ETL,2,https://exercism.org/tracks/julia/exercises/etl
+julia,Julia,practice,anagram,Anagram,2,https://exercism.org/tracks/julia/exercises/anagram
+julia,Julia,practice,flower-field,Flower Field,2,https://exercism.org/tracks/julia/exercises/flower-field
+julia,Julia,practice,collatz-conjecture,Collatz Conjecture,2,https://exercism.org/tracks/julia/exercises/collatz-conjecture
+julia,Julia,practice,sieve,Sieve,2,https://exercism.org/tracks/julia/exercises/sieve
+julia,Julia,practice,strain,Strain,2,https://exercism.org/tracks/julia/exercises/strain
+julia,Julia,practice,protein-translation,Protein Translation,2,https://exercism.org/tracks/julia/exercises/protein-translation
+julia,Julia,practice,proverb,Proverb,2,https://exercism.org/tracks/julia/exercises/proverb
+julia,Julia,practice,bob,Bob,2,https://exercism.org/tracks/julia/exercises/bob
+julia,Julia,practice,resistor-color-duo,Resistor Color Duo,2,https://exercism.org/tracks/julia/exercises/resistor-color-duo
+julia,Julia,practice,resistor-color-trio,Resistor Color Trio,2,https://exercism.org/tracks/julia/exercises/resistor-color-trio
+julia,Julia,practice,square-root,Square Root,2,https://exercism.org/tracks/julia/exercises/square-root
+julia,Julia,practice,space-age,Space Age,2,https://exercism.org/tracks/julia/exercises/space-age
+julia,Julia,practice,matrix,Matrix,2,https://exercism.org/tracks/julia/exercises/matrix
+julia,Julia,practice,queen-attack,Queen Attack,2,https://exercism.org/tracks/julia/exercises/queen-attack
+julia,Julia,practice,reverse-string,Reverse String,3,https://exercism.org/tracks/julia/exercises/reverse-string
+julia,Julia,practice,binary-search,Binary Search,3,https://exercism.org/tracks/julia/exercises/binary-search
+julia,Julia,practice,yacht,Yacht,3,https://exercism.org/tracks/julia/exercises/yacht
+julia,Julia,practice,perfect-numbers,Perfect Numbers,3,https://exercism.org/tracks/julia/exercises/perfect-numbers
+julia,Julia,practice,spiral-matrix,Spiral Matrix,3,https://exercism.org/tracks/julia/exercises/spiral-matrix
+julia,Julia,practice,game-of-life,Conway's Game of Life,3,https://exercism.org/tracks/julia/exercises/game-of-life
+julia,Julia,practice,wordy,Wordy,3,https://exercism.org/tracks/julia/exercises/wordy
+julia,Julia,practice,grade-school,Grade School,3,https://exercism.org/tracks/julia/exercises/grade-school
+julia,Julia,practice,diamond,Diamond,3,https://exercism.org/tracks/julia/exercises/diamond
+julia,Julia,practice,kindergarten-garden,Kindergarten Garden,3,https://exercism.org/tracks/julia/exercises/kindergarten-garden
+julia,Julia,practice,nth-prime,Nth Prime,3,https://exercism.org/tracks/julia/exercises/nth-prime
+julia,Julia,practice,series,Series,3,https://exercism.org/tracks/julia/exercises/series
+julia,Julia,practice,simple-cipher,Simple Cipher,3,https://exercism.org/tracks/julia/exercises/simple-cipher
+julia,Julia,practice,crypto-square,Crypto Square,3,https://exercism.org/tracks/julia/exercises/crypto-square
+julia,Julia,practice,all-your-base,All Your Base,4,https://exercism.org/tracks/julia/exercises/all-your-base
+julia,Julia,practice,largest-series-product,Largest Series Product,4,https://exercism.org/tracks/julia/exercises/largest-series-product
+julia,Julia,practice,saddle-points,Saddle Points,4,https://exercism.org/tracks/julia/exercises/saddle-points
+julia,Julia,practice,meetup,Meetup,4,https://exercism.org/tracks/julia/exercises/meetup
+julia,Julia,practice,palindrome-products,Palindrome Products,4,https://exercism.org/tracks/julia/exercises/palindrome-products
+julia,Julia,practice,food-chain,Food Chain,4,https://exercism.org/tracks/julia/exercises/food-chain
+julia,Julia,practice,save-the-cow,Save the Cow,4,https://exercism.org/tracks/julia/exercises/save-the-cow
+julia,Julia,practice,swift-scheduling,Swift Scheduling,4,https://exercism.org/tracks/julia/exercises/swift-scheduling
+julia,Julia,practice,affine-cipher,Affine Cipher,4,https://exercism.org/tracks/julia/exercises/affine-cipher
+julia,Julia,practice,bank-account,Bank Account,5,https://exercism.org/tracks/julia/exercises/bank-account
+julia,Julia,practice,rectangles,Rectangles,5,https://exercism.org/tracks/julia/exercises/rectangles
+julia,Julia,practice,killer-sudoku-helper,Killer Sudoku Helper,5,https://exercism.org/tracks/julia/exercises/killer-sudoku-helper
+julia,Julia,practice,clock,Clock,5,https://exercism.org/tracks/julia/exercises/clock
+julia,Julia,practice,robot-name,Robot Name,5,https://exercism.org/tracks/julia/exercises/robot-name
+julia,Julia,practice,isbn-verifier,ISBN Verifier,5,https://exercism.org/tracks/julia/exercises/isbn-verifier
+julia,Julia,practice,parallel-letter-frequency,Parallel Letter Frequency,5,https://exercism.org/tracks/julia/exercises/parallel-letter-frequency
+julia,Julia,practice,matching-brackets,Matching Brackets,5,https://exercism.org/tracks/julia/exercises/matching-brackets
+julia,Julia,practice,connect,Connect,5,https://exercism.org/tracks/julia/exercises/connect
+julia,Julia,practice,dominoes,Dominoes,5,https://exercism.org/tracks/julia/exercises/dominoes
+julia,Julia,practice,change,Change,5,https://exercism.org/tracks/julia/exercises/change
+julia,Julia,practice,knapsack,Knapsack,5,https://exercism.org/tracks/julia/exercises/knapsack
+julia,Julia,practice,state-of-tic-tac-toe,State of Tic-Tac-Toe,5,https://exercism.org/tracks/julia/exercises/state-of-tic-tac-toe
+julia,Julia,practice,forth,Forth,6,https://exercism.org/tracks/julia/exercises/forth
+julia,Julia,practice,robot-simulator,Robot Simulator,6,https://exercism.org/tracks/julia/exercises/robot-simulator
+julia,Julia,practice,binary-search-tree,Binary Search Tree,6,https://exercism.org/tracks/julia/exercises/binary-search-tree
+julia,Julia,practice,two-bucket,Two Bucket,6,https://exercism.org/tracks/julia/exercises/two-bucket
+julia,Julia,practice,fft,FFT,6,https://exercism.org/tracks/julia/exercises/fft
+julia,Julia,practice,intergalactic-transmission,Intergalactic Transmission,6,https://exercism.org/tracks/julia/exercises/intergalactic-transmission
+julia,Julia,practice,baffling-birthdays,Baffling Birthdays,6,https://exercism.org/tracks/julia/exercises/baffling-birthdays
+julia,Julia,practice,pythagorean-triplet,Pythagorean Triplet,7,https://exercism.org/tracks/julia/exercises/pythagorean-triplet
+julia,Julia,practice,rail-fence-cipher,Rail Fence Cipher,7,https://exercism.org/tracks/julia/exercises/rail-fence-cipher
+julia,Julia,practice,satellite,Satellite,7,https://exercism.org/tracks/julia/exercises/satellite
+julia,Julia,practice,custom-set,Custom Set,8,https://exercism.org/tracks/julia/exercises/custom-set
+julia,Julia,practice,rational-numbers,Rational Numbers,8,https://exercism.org/tracks/julia/exercises/rational-numbers
+julia,Julia,practice,circular-buffer,Circular Buffer,8,https://exercism.org/tracks/julia/exercises/circular-buffer
+julia,Julia,practice,zebra-puzzle,Zebra Puzzle,8,https://exercism.org/tracks/julia/exercises/zebra-puzzle
+julia,Julia,practice,complex-numbers,Complex Numbers,10,https://exercism.org/tracks/julia/exercises/complex-numbers
+julia,Julia,practice,alphametics,Alphametics,10,https://exercism.org/tracks/julia/exercises/alphametics
+lua,Lua,practice,hello-world,Hello World,1,https://exercism.org/tracks/lua/exercises/hello-world
+lua,Lua,practice,leap,Leap,1,https://exercism.org/tracks/lua/exercises/leap
+lua,Lua,practice,raindrops,Raindrops,1,https://exercism.org/tracks/lua/exercises/raindrops
+lua,Lua,practice,resistor-color,Resistor Color,1,https://exercism.org/tracks/lua/exercises/resistor-color
+lua,Lua,practice,resistor-color-duo,Resistor Color Duo,1,https://exercism.org/tracks/lua/exercises/resistor-color-duo
+lua,Lua,practice,resistor-color-trio,Resistor Color Trio,1,https://exercism.org/tracks/lua/exercises/resistor-color-trio
+lua,Lua,practice,armstrong-numbers,Armstrong Numbers,2,https://exercism.org/tracks/lua/exercises/armstrong-numbers
+lua,Lua,practice,darts,Darts,2,https://exercism.org/tracks/lua/exercises/darts
+lua,Lua,practice,difference-of-squares,Difference of Squares,2,https://exercism.org/tracks/lua/exercises/difference-of-squares
+lua,Lua,practice,eliuds-eggs,Eliud's Eggs,2,https://exercism.org/tracks/lua/exercises/eliuds-eggs
+lua,Lua,practice,gigasecond,Gigasecond,2,https://exercism.org/tracks/lua/exercises/gigasecond
+lua,Lua,practice,grains,Grains,2,https://exercism.org/tracks/lua/exercises/grains
+lua,Lua,practice,hamming,Hamming,2,https://exercism.org/tracks/lua/exercises/hamming
+lua,Lua,practice,isogram,Isogram,2,https://exercism.org/tracks/lua/exercises/isogram
+lua,Lua,practice,rotational-cipher,Rotational Cipher,2,https://exercism.org/tracks/lua/exercises/rotational-cipher
+lua,Lua,practice,space-age,Space Age,2,https://exercism.org/tracks/lua/exercises/space-age
+lua,Lua,practice,square-root,Square Root,2,https://exercism.org/tracks/lua/exercises/square-root
+lua,Lua,practice,sum-of-multiples,Sum of Multiples,2,https://exercism.org/tracks/lua/exercises/sum-of-multiples
+lua,Lua,practice,two-fer,Two-Fer,2,https://exercism.org/tracks/lua/exercises/two-fer
+lua,Lua,practice,atbash-cipher,Atbash Cipher,3,https://exercism.org/tracks/lua/exercises/atbash-cipher
+lua,Lua,practice,bank-account,Bank Account,3,https://exercism.org/tracks/lua/exercises/bank-account
+lua,Lua,practice,bob,Bob,3,https://exercism.org/tracks/lua/exercises/bob
+lua,Lua,practice,bottle-song,Bottle Song,3,https://exercism.org/tracks/lua/exercises/bottle-song
+lua,Lua,practice,clock,Clock,3,https://exercism.org/tracks/lua/exercises/clock
+lua,Lua,practice,collatz-conjecture,Collatz Conjecture,3,https://exercism.org/tracks/lua/exercises/collatz-conjecture
+lua,Lua,practice,dnd-character,D&D Character,3,https://exercism.org/tracks/lua/exercises/dnd-character
+lua,Lua,practice,etl,ETL,3,https://exercism.org/tracks/lua/exercises/etl
+lua,Lua,practice,food-chain,Food Chain,3,https://exercism.org/tracks/lua/exercises/food-chain
+lua,Lua,practice,house,House,3,https://exercism.org/tracks/lua/exercises/house
+lua,Lua,practice,isbn-verifier,ISBN Verifier,3,https://exercism.org/tracks/lua/exercises/isbn-verifier
+lua,Lua,practice,line-up,Line Up,3,https://exercism.org/tracks/lua/exercises/line-up
+lua,Lua,practice,matrix,Matrix,3,https://exercism.org/tracks/lua/exercises/matrix
+lua,Lua,practice,nucleotide-count,Nucleotide Count,3,https://exercism.org/tracks/lua/exercises/nucleotide-count
+lua,Lua,practice,pangram,Pangram,3,https://exercism.org/tracks/lua/exercises/pangram
+lua,Lua,practice,perfect-numbers,Perfect Numbers,3,https://exercism.org/tracks/lua/exercises/perfect-numbers
+lua,Lua,practice,phone-number,Phone Number,3,https://exercism.org/tracks/lua/exercises/phone-number
+lua,Lua,practice,protein-translation,Protein Translation,3,https://exercism.org/tracks/lua/exercises/protein-translation
+lua,Lua,practice,proverb,Proverb,3,https://exercism.org/tracks/lua/exercises/proverb
+lua,Lua,practice,pythagorean-triplet,Pythagorean Triplet,3,https://exercism.org/tracks/lua/exercises/pythagorean-triplet
+lua,Lua,practice,queen-attack,Queen Attack,3,https://exercism.org/tracks/lua/exercises/queen-attack
+lua,Lua,practice,reverse-string,Reverse String,3,https://exercism.org/tracks/lua/exercises/reverse-string
+lua,Lua,practice,rna-transcription,RNA Transcription,3,https://exercism.org/tracks/lua/exercises/rna-transcription
+lua,Lua,practice,robot-simulator,Robot Simulator,3,https://exercism.org/tracks/lua/exercises/robot-simulator
+lua,Lua,practice,saddle-points,Saddle Points,3,https://exercism.org/tracks/lua/exercises/saddle-points
+lua,Lua,practice,scrabble-score,Scrabble Score,3,https://exercism.org/tracks/lua/exercises/scrabble-score
+lua,Lua,practice,secret-handshake,Secret Handshake,3,https://exercism.org/tracks/lua/exercises/secret-handshake
+lua,Lua,practice,triangle,Triangle,3,https://exercism.org/tracks/lua/exercises/triangle
+lua,Lua,practice,twelve-days,Twelve Days,3,https://exercism.org/tracks/lua/exercises/twelve-days
+lua,Lua,practice,word-count,Word Count,3,https://exercism.org/tracks/lua/exercises/word-count
+lua,Lua,practice,baffling-birthdays,Baffling Birthdays,3,https://exercism.org/tracks/lua/exercises/baffling-birthdays
+lua,Lua,practice,split-second-stopwatch,Split-Second Stopwatch,3,https://exercism.org/tracks/lua/exercises/split-second-stopwatch
+lua,Lua,practice,acronym,Acronym,4,https://exercism.org/tracks/lua/exercises/acronym
+lua,Lua,practice,all-your-base,All Your Base,4,https://exercism.org/tracks/lua/exercises/all-your-base
+lua,Lua,practice,allergies,Allergies,4,https://exercism.org/tracks/lua/exercises/allergies
+lua,Lua,practice,binary-search,Binary Search,4,https://exercism.org/tracks/lua/exercises/binary-search
+lua,Lua,practice,bowling,Bowling,4,https://exercism.org/tracks/lua/exercises/bowling
+lua,Lua,practice,change,Change,4,https://exercism.org/tracks/lua/exercises/change
+lua,Lua,practice,circular-buffer,Circular Buffer,4,https://exercism.org/tracks/lua/exercises/circular-buffer
+lua,Lua,practice,diamond,Diamond,4,https://exercism.org/tracks/lua/exercises/diamond
+lua,Lua,practice,dominoes,Dominoes,4,https://exercism.org/tracks/lua/exercises/dominoes
+lua,Lua,practice,grade-school,Grade School,4,https://exercism.org/tracks/lua/exercises/grade-school
+lua,Lua,practice,high-scores,High Scores,4,https://exercism.org/tracks/lua/exercises/high-scores
+lua,Lua,practice,killer-sudoku-helper,Killer Sudoku Helper,4,https://exercism.org/tracks/lua/exercises/killer-sudoku-helper
+lua,Lua,practice,linked-list,Linked List,4,https://exercism.org/tracks/lua/exercises/linked-list
+lua,Lua,practice,list-ops,List Ops,4,https://exercism.org/tracks/lua/exercises/list-ops
+lua,Lua,practice,luhn,Luhn,4,https://exercism.org/tracks/lua/exercises/luhn
+lua,Lua,practice,nth-prime,Nth Prime,4,https://exercism.org/tracks/lua/exercises/nth-prime
+lua,Lua,practice,prime-factors,Prime Factors,4,https://exercism.org/tracks/lua/exercises/prime-factors
+lua,Lua,practice,prism,Prism,4,https://exercism.org/tracks/lua/exercises/prism
+lua,Lua,practice,robot-name,Robot Name,4,https://exercism.org/tracks/lua/exercises/robot-name
+lua,Lua,practice,roman-numerals,Roman Numerals,4,https://exercism.org/tracks/lua/exercises/roman-numerals
+lua,Lua,practice,series,Series,4,https://exercism.org/tracks/lua/exercises/series
+lua,Lua,practice,sieve,Sieve,4,https://exercism.org/tracks/lua/exercises/sieve
+lua,Lua,practice,spiral-matrix,Spiral Matrix,4,https://exercism.org/tracks/lua/exercises/spiral-matrix
+lua,Lua,practice,strain,Strain,4,https://exercism.org/tracks/lua/exercises/strain
+lua,Lua,practice,sublist,Sublist,4,https://exercism.org/tracks/lua/exercises/sublist
+lua,Lua,practice,wordy,Wordy,4,https://exercism.org/tracks/lua/exercises/wordy
+lua,Lua,practice,yacht,Yacht,4,https://exercism.org/tracks/lua/exercises/yacht
+lua,Lua,practice,affine-cipher,Affine Cipher,5,https://exercism.org/tracks/lua/exercises/affine-cipher
+lua,Lua,practice,binary-search-tree,Binary Search Tree,5,https://exercism.org/tracks/lua/exercises/binary-search-tree
+lua,Lua,practice,camicia,Camicia,5,https://exercism.org/tracks/lua/exercises/camicia
+lua,Lua,practice,connect,Connect,5,https://exercism.org/tracks/lua/exercises/connect
+lua,Lua,practice,game-of-life,Conway's Game of Life,5,https://exercism.org/tracks/lua/exercises/game-of-life
+lua,Lua,practice,crypto-square,Crypto Square,5,https://exercism.org/tracks/lua/exercises/crypto-square
+lua,Lua,practice,flatten-array,Flatten Array,5,https://exercism.org/tracks/lua/exercises/flatten-array
+lua,Lua,practice,grep,Grep,5,https://exercism.org/tracks/lua/exercises/grep
+lua,Lua,practice,kindergarten-garden,Kindergarten Garden,5,https://exercism.org/tracks/lua/exercises/kindergarten-garden
+lua,Lua,practice,largest-series-product,Largest Series Product,5,https://exercism.org/tracks/lua/exercises/largest-series-product
+lua,Lua,practice,matching-brackets,Matching Brackets,5,https://exercism.org/tracks/lua/exercises/matching-brackets
+lua,Lua,practice,palindrome-products,Palindrome Products,5,https://exercism.org/tracks/lua/exercises/palindrome-products
+lua,Lua,practice,pascals-triangle,Pascal's Triangle,5,https://exercism.org/tracks/lua/exercises/pascals-triangle
+lua,Lua,practice,pig-latin,Pig Latin,5,https://exercism.org/tracks/lua/exercises/pig-latin
+lua,Lua,practice,rational-numbers,Rational Numbers,5,https://exercism.org/tracks/lua/exercises/rational-numbers
+lua,Lua,practice,run-length-encoding,Run-Length Encoding,5,https://exercism.org/tracks/lua/exercises/run-length-encoding
+lua,Lua,practice,state-of-tic-tac-toe,State of Tic-Tac-Toe,5,https://exercism.org/tracks/lua/exercises/state-of-tic-tac-toe
+lua,Lua,practice,tournament,Tournament,5,https://exercism.org/tracks/lua/exercises/tournament
+lua,Lua,practice,anagram,Anagram,6,https://exercism.org/tracks/lua/exercises/anagram
+lua,Lua,practice,book-store,Book Store,6,https://exercism.org/tracks/lua/exercises/book-store
+lua,Lua,practice,complex-numbers,Complex Numbers,6,https://exercism.org/tracks/lua/exercises/complex-numbers
+lua,Lua,practice,custom-set,Custom Set,6,https://exercism.org/tracks/lua/exercises/custom-set
+lua,Lua,practice,forth,Forth,6,https://exercism.org/tracks/lua/exercises/forth
+lua,Lua,practice,knapsack,Knapsack,6,https://exercism.org/tracks/lua/exercises/knapsack
+lua,Lua,practice,meetup,Meetup,6,https://exercism.org/tracks/lua/exercises/meetup
+lua,Lua,practice,two-bucket,Two Bucket,6,https://exercism.org/tracks/lua/exercises/two-bucket
+lua,Lua,practice,variable-length-quantity,Variable Length Quantity,6,https://exercism.org/tracks/lua/exercises/variable-length-quantity
+lua,Lua,practice,intergalactic-transmission,Intergalactic Transmission,6,https://exercism.org/tracks/lua/exercises/intergalactic-transmission
+lua,Lua,practice,flower-field,Flower Field,7,https://exercism.org/tracks/lua/exercises/flower-field
+lua,Lua,practice,ocr-numbers,OCR Numbers,7,https://exercism.org/tracks/lua/exercises/ocr-numbers
+lua,Lua,practice,rail-fence-cipher,Rail Fence Cipher,7,https://exercism.org/tracks/lua/exercises/rail-fence-cipher
+lua,Lua,practice,say-numbers,Say,7,https://exercism.org/tracks/lua/exercises/say-numbers
+lua,Lua,practice,transpose,Transpose,7,https://exercism.org/tracks/lua/exercises/transpose
+lua,Lua,practice,word-search,Word Search,7,https://exercism.org/tracks/lua/exercises/word-search
+lua,Lua,practice,alphametics,Alphametics,8,https://exercism.org/tracks/lua/exercises/alphametics
+lua,Lua,practice,react,React,8,https://exercism.org/tracks/lua/exercises/react
+lua,Lua,practice,rectangles,Rectangles,8,https://exercism.org/tracks/lua/exercises/rectangles
+lua,Lua,practice,zebra-puzzle,Zebra Puzzle,8,https://exercism.org/tracks/lua/exercises/zebra-puzzle
+lua,Lua,practice,pov,POV,9,https://exercism.org/tracks/lua/exercises/pov
+ocaml,OCaml,practice,hello-world,Hello World,1,https://exercism.org/tracks/ocaml/exercises/hello-world
+ocaml,OCaml,practice,leap,Leap,1,https://exercism.org/tracks/ocaml/exercises/leap
+ocaml,OCaml,practice,armstrong-numbers,Armstrong Numbers,2,https://exercism.org/tracks/ocaml/exercises/armstrong-numbers
+ocaml,OCaml,practice,darts,Darts,2,https://exercism.org/tracks/ocaml/exercises/darts
+ocaml,OCaml,practice,difference-of-squares,Difference of Squares,2,https://exercism.org/tracks/ocaml/exercises/difference-of-squares
+ocaml,OCaml,practice,eliuds-eggs,Eliud's Eggs,2,https://exercism.org/tracks/ocaml/exercises/eliuds-eggs
+ocaml,OCaml,practice,hamming,Hamming,2,https://exercism.org/tracks/ocaml/exercises/hamming
+ocaml,OCaml,practice,nucleotide-count,Nucleotide Count,2,https://exercism.org/tracks/ocaml/exercises/nucleotide-count
+ocaml,OCaml,practice,raindrops,Raindrops,2,https://exercism.org/tracks/ocaml/exercises/raindrops
+ocaml,OCaml,practice,reverse-string,Reverse String,2,https://exercism.org/tracks/ocaml/exercises/reverse-string
+ocaml,OCaml,practice,rna-transcription,RNA Transcription,2,https://exercism.org/tracks/ocaml/exercises/rna-transcription
+ocaml,OCaml,practice,sieve,Sieve,2,https://exercism.org/tracks/ocaml/exercises/sieve
+ocaml,OCaml,practice,two-fer,Two-Fer,2,https://exercism.org/tracks/ocaml/exercises/two-fer
+ocaml,OCaml,practice,acronym,Acronym,3,https://exercism.org/tracks/ocaml/exercises/acronym
+ocaml,OCaml,practice,allergies,Allergies,3,https://exercism.org/tracks/ocaml/exercises/allergies
+ocaml,OCaml,practice,anagram,Anagram,3,https://exercism.org/tracks/ocaml/exercises/anagram
+ocaml,OCaml,practice,binary-search-tree,Binary Search Tree,3,https://exercism.org/tracks/ocaml/exercises/binary-search-tree
+ocaml,OCaml,practice,bob,Bob,3,https://exercism.org/tracks/ocaml/exercises/bob
+ocaml,OCaml,practice,collatz-conjecture,Collatz Conjecture,3,https://exercism.org/tracks/ocaml/exercises/collatz-conjecture
+ocaml,OCaml,practice,etl,ETL,3,https://exercism.org/tracks/ocaml/exercises/etl
+ocaml,OCaml,practice,grade-school,Grade School,3,https://exercism.org/tracks/ocaml/exercises/grade-school
+ocaml,OCaml,practice,isbn-verifier,ISBN Verifier,3,https://exercism.org/tracks/ocaml/exercises/isbn-verifier
+ocaml,OCaml,practice,isogram,Isogram,3,https://exercism.org/tracks/ocaml/exercises/isogram
+ocaml,OCaml,practice,pangram,Pangram,3,https://exercism.org/tracks/ocaml/exercises/pangram
+ocaml,OCaml,practice,space-age,Space Age,3,https://exercism.org/tracks/ocaml/exercises/space-age
+ocaml,OCaml,practice,square-root,Square Root,3,https://exercism.org/tracks/ocaml/exercises/square-root
+ocaml,OCaml,practice,scrabble-score,Scrabble Score,3,https://exercism.org/tracks/ocaml/exercises/scrabble-score
+ocaml,OCaml,practice,triangle,Triangle,3,https://exercism.org/tracks/ocaml/exercises/triangle
+ocaml,OCaml,practice,all-your-base,All Your Base,4,https://exercism.org/tracks/ocaml/exercises/all-your-base
+ocaml,OCaml,practice,beer-song,Beer Song,4,https://exercism.org/tracks/ocaml/exercises/beer-song
+ocaml,OCaml,practice,binary-search,Binary Search,4,https://exercism.org/tracks/ocaml/exercises/binary-search
+ocaml,OCaml,practice,knapsack,Knapsack,4,https://exercism.org/tracks/ocaml/exercises/knapsack
+ocaml,OCaml,practice,luhn,Luhn,4,https://exercism.org/tracks/ocaml/exercises/luhn
+ocaml,OCaml,practice,matching-brackets,Matching Brackets,4,https://exercism.org/tracks/ocaml/exercises/matching-brackets
+ocaml,OCaml,practice,perfect-numbers,Perfect Numbers,4,https://exercism.org/tracks/ocaml/exercises/perfect-numbers
+ocaml,OCaml,practice,phone-number,Phone Number,4,https://exercism.org/tracks/ocaml/exercises/phone-number
+ocaml,OCaml,practice,sum-of-multiples,Sum of Multiples,4,https://exercism.org/tracks/ocaml/exercises/sum-of-multiples
+ocaml,OCaml,practice,word-count,Word Count,4,https://exercism.org/tracks/ocaml/exercises/word-count
+ocaml,OCaml,practice,dnd-character,D&D Character,5,https://exercism.org/tracks/ocaml/exercises/dnd-character
+ocaml,OCaml,practice,nth-prime,Nth Prime,5,https://exercism.org/tracks/ocaml/exercises/nth-prime
+ocaml,OCaml,practice,prime-factors,Prime Factors,5,https://exercism.org/tracks/ocaml/exercises/prime-factors
+ocaml,OCaml,practice,roman-numerals,Roman Numerals,5,https://exercism.org/tracks/ocaml/exercises/roman-numerals
+ocaml,OCaml,practice,run-length-encoding,Run-Length Encoding,5,https://exercism.org/tracks/ocaml/exercises/run-length-encoding
+ocaml,OCaml,practice,say,Say,5,https://exercism.org/tracks/ocaml/exercises/say
+ocaml,OCaml,practice,change,Change,6,https://exercism.org/tracks/ocaml/exercises/change
+ocaml,OCaml,practice,list-ops,List Ops,6,https://exercism.org/tracks/ocaml/exercises/list-ops
+ocaml,OCaml,practice,palindrome-products,Palindrome Products,6,https://exercism.org/tracks/ocaml/exercises/palindrome-products
+ocaml,OCaml,practice,rectangles,Rectangles,6,https://exercism.org/tracks/ocaml/exercises/rectangles
+ocaml,OCaml,practice,robot-name,Robot Name,6,https://exercism.org/tracks/ocaml/exercises/robot-name
+ocaml,OCaml,practice,atbash-cipher,Atbash Cipher,7,https://exercism.org/tracks/ocaml/exercises/atbash-cipher
+ocaml,OCaml,practice,bowling,Bowling,7,https://exercism.org/tracks/ocaml/exercises/bowling
+ocaml,OCaml,practice,dominoes,Dominoes,7,https://exercism.org/tracks/ocaml/exercises/dominoes
+ocaml,OCaml,practice,flower-field,Flower Field,7,https://exercism.org/tracks/ocaml/exercises/flower-field
+ocaml,OCaml,practice,connect,Connect,8,https://exercism.org/tracks/ocaml/exercises/connect
+ocaml,OCaml,practice,custom-set,Custom Set,8,https://exercism.org/tracks/ocaml/exercises/custom-set
+ocaml,OCaml,practice,forth,Forth,9,https://exercism.org/tracks/ocaml/exercises/forth
+ocaml,OCaml,practice,meetup,Meetup,9,https://exercism.org/tracks/ocaml/exercises/meetup
+ocaml,OCaml,practice,hangman,Hangman,10,https://exercism.org/tracks/ocaml/exercises/hangman
+ocaml,OCaml,practice,react,React,10,https://exercism.org/tracks/ocaml/exercises/react
+ocaml,OCaml,practice,zipper,Zipper,10,https://exercism.org/tracks/ocaml/exercises/zipper
+prolog,Prolog,practice,hello-world,Hello World,1,https://exercism.org/tracks/prolog/exercises/hello-world
+prolog,Prolog,practice,resistor-color,Resistor Color,1,https://exercism.org/tracks/prolog/exercises/resistor-color
+prolog,Prolog,practice,reverse-string,Reverse String,1,https://exercism.org/tracks/prolog/exercises/reverse-string
+prolog,Prolog,practice,wedding-woes,Wedding Woes,1,https://exercism.org/tracks/prolog/exercises/wedding-woes
+prolog,Prolog,practice,difference-of-squares,Difference of Squares,2,https://exercism.org/tracks/prolog/exercises/difference-of-squares
+prolog,Prolog,practice,gigasecond,Gigasecond,2,https://exercism.org/tracks/prolog/exercises/gigasecond
+prolog,Prolog,practice,leap,Leap,2,https://exercism.org/tracks/prolog/exercises/leap
+prolog,Prolog,practice,resistor-color-duo,Resistor Color Duo,2,https://exercism.org/tracks/prolog/exercises/resistor-color-duo
+prolog,Prolog,practice,rna-transcription,RNA Transcription,2,https://exercism.org/tracks/prolog/exercises/rna-transcription
+prolog,Prolog,practice,scrabble-score,Scrabble Score,2,https://exercism.org/tracks/prolog/exercises/scrabble-score
+prolog,Prolog,practice,darts,Darts,3,https://exercism.org/tracks/prolog/exercises/darts
+prolog,Prolog,practice,grains,Grains,3,https://exercism.org/tracks/prolog/exercises/grains
+prolog,Prolog,practice,hamming,Hamming,3,https://exercism.org/tracks/prolog/exercises/hamming
+prolog,Prolog,practice,high-scores,High Scores,3,https://exercism.org/tracks/prolog/exercises/high-scores
+prolog,Prolog,practice,pangram,Pangram,3,https://exercism.org/tracks/prolog/exercises/pangram
+prolog,Prolog,practice,space-age,Space Age,3,https://exercism.org/tracks/prolog/exercises/space-age
+prolog,Prolog,practice,square-root,Square Root,3,https://exercism.org/tracks/prolog/exercises/square-root
+prolog,Prolog,practice,triangle,Triangle,3,https://exercism.org/tracks/prolog/exercises/triangle
+prolog,Prolog,practice,two-fer,Two-Fer,3,https://exercism.org/tracks/prolog/exercises/two-fer
+prolog,Prolog,practice,allergies,Allergies,4,https://exercism.org/tracks/prolog/exercises/allergies
+prolog,Prolog,practice,anagram,Anagram,4,https://exercism.org/tracks/prolog/exercises/anagram
+prolog,Prolog,practice,armstrong-numbers,Armstrong Numbers,4,https://exercism.org/tracks/prolog/exercises/armstrong-numbers
+prolog,Prolog,practice,bank-account,Bank Account,4,https://exercism.org/tracks/prolog/exercises/bank-account
+prolog,Prolog,practice,binary,Binary,4,https://exercism.org/tracks/prolog/exercises/binary
+prolog,Prolog,practice,binary-search,Binary Search,4,https://exercism.org/tracks/prolog/exercises/binary-search
+prolog,Prolog,practice,collatz-conjecture,Collatz Conjecture,4,https://exercism.org/tracks/prolog/exercises/collatz-conjecture
+prolog,Prolog,practice,custom-set,Custom Set,4,https://exercism.org/tracks/prolog/exercises/custom-set
+prolog,Prolog,practice,eliuds-eggs,Eliud's Eggs,4,https://exercism.org/tracks/prolog/exercises/eliuds-eggs
+prolog,Prolog,practice,etl,ETL,4,https://exercism.org/tracks/prolog/exercises/etl
+prolog,Prolog,practice,flatten-array,Flatten Array,4,https://exercism.org/tracks/prolog/exercises/flatten-array
+prolog,Prolog,practice,global-positioning-system,Global Positioning System,4,https://exercism.org/tracks/prolog/exercises/global-positioning-system
+prolog,Prolog,practice,grade-school,Grade School,4,https://exercism.org/tracks/prolog/exercises/grade-school
+prolog,Prolog,practice,isogram,Isogram,4,https://exercism.org/tracks/prolog/exercises/isogram
+prolog,Prolog,practice,matrix,Matrix,4,https://exercism.org/tracks/prolog/exercises/matrix
+prolog,Prolog,practice,nucleotide-count,Nucleotide Count,4,https://exercism.org/tracks/prolog/exercises/nucleotide-count
+prolog,Prolog,practice,perfect-numbers,Perfect Numbers,4,https://exercism.org/tracks/prolog/exercises/perfect-numbers
+prolog,Prolog,practice,proverb,Proverb,4,https://exercism.org/tracks/prolog/exercises/proverb
+prolog,Prolog,practice,raindrops,Raindrops,4,https://exercism.org/tracks/prolog/exercises/raindrops
+prolog,Prolog,practice,roman-numerals,Roman Numerals,4,https://exercism.org/tracks/prolog/exercises/roman-numerals
+prolog,Prolog,practice,rotational-cipher,Rotational Cipher,4,https://exercism.org/tracks/prolog/exercises/rotational-cipher
+prolog,Prolog,practice,series,Series,4,https://exercism.org/tracks/prolog/exercises/series
+prolog,Prolog,practice,strain,Strain,4,https://exercism.org/tracks/prolog/exercises/strain
+prolog,Prolog,practice,sublist,Sublist,4,https://exercism.org/tracks/prolog/exercises/sublist
+prolog,Prolog,practice,sum-of-multiples,Sum of Multiples,4,https://exercism.org/tracks/prolog/exercises/sum-of-multiples
+prolog,Prolog,practice,acronym,Acronym,5,https://exercism.org/tracks/prolog/exercises/acronym
+prolog,Prolog,practice,binary-search-tree,Binary Search Tree,5,https://exercism.org/tracks/prolog/exercises/binary-search-tree
+prolog,Prolog,practice,bob,Bob,5,https://exercism.org/tracks/prolog/exercises/bob
+prolog,Prolog,practice,bottle-song,Bottle Song,5,https://exercism.org/tracks/prolog/exercises/bottle-song
+prolog,Prolog,practice,clock,Clock,5,https://exercism.org/tracks/prolog/exercises/clock
+prolog,Prolog,practice,complex-numbers,Complex Numbers,5,https://exercism.org/tracks/prolog/exercises/complex-numbers
+prolog,Prolog,practice,dnd-character,D&D Character,5,https://exercism.org/tracks/prolog/exercises/dnd-character
+prolog,Prolog,practice,house,House,5,https://exercism.org/tracks/prolog/exercises/house
+prolog,Prolog,practice,isbn-verifier,ISBN Verifier,5,https://exercism.org/tracks/prolog/exercises/isbn-verifier
+prolog,Prolog,practice,kindergarten-garden,Kindergarten Garden,5,https://exercism.org/tracks/prolog/exercises/kindergarten-garden
+prolog,Prolog,practice,largest-series-product,Largest Series Product,5,https://exercism.org/tracks/prolog/exercises/largest-series-product
+prolog,Prolog,practice,list-ops,List Ops,5,https://exercism.org/tracks/prolog/exercises/list-ops
+prolog,Prolog,practice,luhn,Luhn,5,https://exercism.org/tracks/prolog/exercises/luhn
+prolog,Prolog,practice,phone-number,Phone Number,5,https://exercism.org/tracks/prolog/exercises/phone-number
+prolog,Prolog,practice,prime-factors,Prime Factors,5,https://exercism.org/tracks/prolog/exercises/prime-factors
+prolog,Prolog,practice,protein-translation,Protein Translation,5,https://exercism.org/tracks/prolog/exercises/protein-translation
+prolog,Prolog,practice,queen-attack,Queen Attack,5,https://exercism.org/tracks/prolog/exercises/queen-attack
+prolog,Prolog,practice,rational-numbers,Rational Numbers,5,https://exercism.org/tracks/prolog/exercises/rational-numbers
+prolog,Prolog,practice,robot-name,Robot Name,5,https://exercism.org/tracks/prolog/exercises/robot-name
+prolog,Prolog,practice,robot-simulator,Robot Simulator,5,https://exercism.org/tracks/prolog/exercises/robot-simulator
+prolog,Prolog,practice,secret-handshake,Secret Handshake,5,https://exercism.org/tracks/prolog/exercises/secret-handshake
+prolog,Prolog,practice,sieve,Sieve,5,https://exercism.org/tracks/prolog/exercises/sieve
+prolog,Prolog,practice,simple-cipher,Simple Cipher,5,https://exercism.org/tracks/prolog/exercises/simple-cipher
+prolog,Prolog,practice,state-of-tic-tac-toe,State of Tic-Tac-Toe,5,https://exercism.org/tracks/prolog/exercises/state-of-tic-tac-toe
+prolog,Prolog,practice,twelve-days,Twelve Days,5,https://exercism.org/tracks/prolog/exercises/twelve-days
+prolog,Prolog,practice,yacht,Yacht,5,https://exercism.org/tracks/prolog/exercises/yacht
+prolog,Prolog,practice,all-your-base,All Your Base,6,https://exercism.org/tracks/prolog/exercises/all-your-base
+prolog,Prolog,practice,atbash-cipher,Atbash Cipher,6,https://exercism.org/tracks/prolog/exercises/atbash-cipher
+prolog,Prolog,practice,game-of-life,Conway's Game of Life,6,https://exercism.org/tracks/prolog/exercises/game-of-life
+prolog,Prolog,practice,dominoes,Dominoes,6,https://exercism.org/tracks/prolog/exercises/dominoes
+prolog,Prolog,practice,floored,Floored,6,https://exercism.org/tracks/prolog/exercises/floored
+prolog,Prolog,practice,food-chain,Food Chain,6,https://exercism.org/tracks/prolog/exercises/food-chain
+prolog,Prolog,practice,killer-sudoku-helper,Killer Sudoku Helper,6,https://exercism.org/tracks/prolog/exercises/killer-sudoku-helper
+prolog,Prolog,practice,magic-square,Magic Square,6,https://exercism.org/tracks/prolog/exercises/magic-square
+prolog,Prolog,practice,matching-brackets,Matching Brackets,6,https://exercism.org/tracks/prolog/exercises/matching-brackets
+prolog,Prolog,practice,meetup,Meetup,6,https://exercism.org/tracks/prolog/exercises/meetup
+prolog,Prolog,practice,nth-prime,Nth Prime,6,https://exercism.org/tracks/prolog/exercises/nth-prime
+prolog,Prolog,practice,ocr-numbers,OCR Numbers,6,https://exercism.org/tracks/prolog/exercises/ocr-numbers
+prolog,Prolog,practice,palindrome-products,Palindrome Products,6,https://exercism.org/tracks/prolog/exercises/palindrome-products
+prolog,Prolog,practice,parallel-letter-frequency,Parallel Letter Frequency,6,https://exercism.org/tracks/prolog/exercises/parallel-letter-frequency
+prolog,Prolog,practice,pascals-triangle,Pascal's Triangle,6,https://exercism.org/tracks/prolog/exercises/pascals-triangle
+prolog,Prolog,practice,pythagorean-triplet,Pythagorean Triplet,6,https://exercism.org/tracks/prolog/exercises/pythagorean-triplet
+prolog,Prolog,practice,resistor-color-trio,Resistor Color Trio,6,https://exercism.org/tracks/prolog/exercises/resistor-color-trio
+prolog,Prolog,practice,saddle-points,Saddle Points,6,https://exercism.org/tracks/prolog/exercises/saddle-points
+prolog,Prolog,practice,affine-cipher,Affine Cipher,7,https://exercism.org/tracks/prolog/exercises/affine-cipher
+prolog,Prolog,practice,binary-puzzle,Binary Puzzle,7,https://exercism.org/tracks/prolog/exercises/binary-puzzle
+prolog,Prolog,practice,cheryls-birthday,Cheryl's Birthday,7,https://exercism.org/tracks/prolog/exercises/cheryls-birthday
+prolog,Prolog,practice,crypto-square,Crypto Square,7,https://exercism.org/tracks/prolog/exercises/crypto-square
+prolog,Prolog,practice,diamond,Diamond,7,https://exercism.org/tracks/prolog/exercises/diamond
+prolog,Prolog,practice,flower-field,Flower Field,7,https://exercism.org/tracks/prolog/exercises/flower-field
+prolog,Prolog,practice,garden-party,Garden Party,7,https://exercism.org/tracks/prolog/exercises/garden-party
+prolog,Prolog,practice,knapsack,Knapsack,7,https://exercism.org/tracks/prolog/exercises/knapsack
+prolog,Prolog,practice,satellite,Satellite,7,https://exercism.org/tracks/prolog/exercises/satellite
+prolog,Prolog,practice,word-count,Word Count,7,https://exercism.org/tracks/prolog/exercises/word-count
+prolog,Prolog,practice,wordy,Wordy,7,https://exercism.org/tracks/prolog/exercises/wordy
+prolog,Prolog,practice,book-store,Book Store,8,https://exercism.org/tracks/prolog/exercises/book-store
+prolog,Prolog,practice,change,Change,8,https://exercism.org/tracks/prolog/exercises/change
+prolog,Prolog,practice,pig-latin,Pig Latin,8,https://exercism.org/tracks/prolog/exercises/pig-latin
+prolog,Prolog,practice,run-length-encoding,Run-Length Encoding,8,https://exercism.org/tracks/prolog/exercises/run-length-encoding
+prolog,Prolog,practice,say,Say,8,https://exercism.org/tracks/prolog/exercises/say
+prolog,Prolog,practice,sgf-parsing,SGF Parsing,8,https://exercism.org/tracks/prolog/exercises/sgf-parsing
+prolog,Prolog,practice,spiral-matrix,Spiral Matrix,8,https://exercism.org/tracks/prolog/exercises/spiral-matrix
+prolog,Prolog,practice,two-bucket,Two Bucket,8,https://exercism.org/tracks/prolog/exercises/two-bucket
+prolog,Prolog,practice,zebra-puzzle,Zebra Puzzle,8,https://exercism.org/tracks/prolog/exercises/zebra-puzzle
+prolog,Prolog,practice,alphametics,Alphametics,9,https://exercism.org/tracks/prolog/exercises/alphametics
+python,Python,practice,hello-world,Hello World,1,https://exercism.org/tracks/python/exercises/hello-world
+python,Python,practice,leap,Leap,1,https://exercism.org/tracks/python/exercises/leap
+python,Python,practice,triangle,Triangle,1,https://exercism.org/tracks/python/exercises/triangle
+python,Python,practice,grains,Grains,1,https://exercism.org/tracks/python/exercises/grains
+python,Python,practice,armstrong-numbers,Armstrong Numbers,1,https://exercism.org/tracks/python/exercises/armstrong-numbers
+python,Python,practice,collatz-conjecture,Collatz Conjecture,1,https://exercism.org/tracks/python/exercises/collatz-conjecture
+python,Python,practice,bob,Bob,1,https://exercism.org/tracks/python/exercises/bob
+python,Python,practice,raindrops,Raindrops,1,https://exercism.org/tracks/python/exercises/raindrops
+python,Python,practice,darts,Darts,1,https://exercism.org/tracks/python/exercises/darts
+python,Python,practice,perfect-numbers,Perfect Numbers,1,https://exercism.org/tracks/python/exercises/perfect-numbers
+python,Python,practice,reverse-string,Reverse String,1,https://exercism.org/tracks/python/exercises/reverse-string
+python,Python,practice,pangram,Pangram,1,https://exercism.org/tracks/python/exercises/pangram
+python,Python,practice,isogram,Isogram,1,https://exercism.org/tracks/python/exercises/isogram
+python,Python,practice,isbn-verifier,ISBN Verifier,1,https://exercism.org/tracks/python/exercises/isbn-verifier
+python,Python,practice,rotational-cipher,Rotational Cipher,1,https://exercism.org/tracks/python/exercises/rotational-cipher
+python,Python,practice,rna-transcription,RNA Transcription,1,https://exercism.org/tracks/python/exercises/rna-transcription
+python,Python,practice,resistor-color,Resistor Color,1,https://exercism.org/tracks/python/exercises/resistor-color
+python,Python,practice,resistor-color-duo,Resistor Color Duo,1,https://exercism.org/tracks/python/exercises/resistor-color-duo
+python,Python,practice,resistor-color-trio,Resistor Color Trio,1,https://exercism.org/tracks/python/exercises/resistor-color-trio
+python,Python,practice,resistor-color-expert,Resistor Color Expert,1,https://exercism.org/tracks/python/exercises/resistor-color-expert
+python,Python,practice,secret-handshake,Secret Handshake,1,https://exercism.org/tracks/python/exercises/secret-handshake
+python,Python,practice,anagram,Anagram,1,https://exercism.org/tracks/python/exercises/anagram
+python,Python,practice,house,House,1,https://exercism.org/tracks/python/exercises/house
+python,Python,practice,binary-search,Binary Search,1,https://exercism.org/tracks/python/exercises/binary-search
+python,Python,practice,hamming,Hamming,1,https://exercism.org/tracks/python/exercises/hamming
+python,Python,practice,flatten-array,Flatten Array,1,https://exercism.org/tracks/python/exercises/flatten-array
+python,Python,practice,line-up,Line Up,1,https://exercism.org/tracks/python/exercises/line-up
+python,Python,practice,difference-of-squares,Difference of Squares,1,https://exercism.org/tracks/python/exercises/difference-of-squares
+python,Python,practice,list-ops,List Ops,1,https://exercism.org/tracks/python/exercises/list-ops
+python,Python,practice,etl,ETL,1,https://exercism.org/tracks/python/exercises/etl
+python,Python,practice,space-age,Space Age,1,https://exercism.org/tracks/python/exercises/space-age
+python,Python,practice,sum-of-multiples,Sum of Multiples,1,https://exercism.org/tracks/python/exercises/sum-of-multiples
+python,Python,practice,gigasecond,Gigasecond,1,https://exercism.org/tracks/python/exercises/gigasecond
+python,Python,practice,two-fer,Two Fer,1,https://exercism.org/tracks/python/exercises/two-fer
+python,Python,practice,square-root,Square Root,2,https://exercism.org/tracks/python/exercises/square-root
+python,Python,practice,pig-latin,Pig Latin,2,https://exercism.org/tracks/python/exercises/pig-latin
+python,Python,practice,matching-brackets,Matching Brackets,2,https://exercism.org/tracks/python/exercises/matching-brackets
+python,Python,practice,sublist,Sublist,2,https://exercism.org/tracks/python/exercises/sublist
+python,Python,practice,atbash-cipher,Atbash Cipher,2,https://exercism.org/tracks/python/exercises/atbash-cipher
+python,Python,practice,diamond,Diamond,2,https://exercism.org/tracks/python/exercises/diamond
+python,Python,practice,eliuds-eggs,Eliud's Eggs,2,https://exercism.org/tracks/python/exercises/eliuds-eggs
+python,Python,practice,protein-translation,Protein Translation,2,https://exercism.org/tracks/python/exercises/protein-translation
+python,Python,practice,prime-factors,Prime Factors,2,https://exercism.org/tracks/python/exercises/prime-factors
+python,Python,practice,say,Say,2,https://exercism.org/tracks/python/exercises/say
+python,Python,practice,acronym,Acronym,2,https://exercism.org/tracks/python/exercises/acronym
+python,Python,practice,series,Series,2,https://exercism.org/tracks/python/exercises/series
+python,Python,practice,run-length-encoding,Run-Length Encoding,2,https://exercism.org/tracks/python/exercises/run-length-encoding
+python,Python,practice,nth-prime,Nth Prime,2,https://exercism.org/tracks/python/exercises/nth-prime
+python,Python,practice,twelve-days,Twelve Days,2,https://exercism.org/tracks/python/exercises/twelve-days
+python,Python,practice,roman-numerals,Roman Numerals,2,https://exercism.org/tracks/python/exercises/roman-numerals
+python,Python,practice,word-count,Word Count,2,https://exercism.org/tracks/python/exercises/word-count
+python,Python,practice,scrabble-score,Scrabble Score,2,https://exercism.org/tracks/python/exercises/scrabble-score
+python,Python,practice,proverb,Proverb,2,https://exercism.org/tracks/python/exercises/proverb
+python,Python,practice,luhn,Luhn,2,https://exercism.org/tracks/python/exercises/luhn
+python,Python,practice,dnd-character,D&D Character,2,https://exercism.org/tracks/python/exercises/dnd-character
+python,Python,practice,robot-name,Robot Name,2,https://exercism.org/tracks/python/exercises/robot-name
+python,Python,practice,phone-number,Phone Number,2,https://exercism.org/tracks/python/exercises/phone-number
+python,Python,practice,queen-attack,Queen Attack,2,https://exercism.org/tracks/python/exercises/queen-attack
+python,Python,practice,transpose,Transpose,2,https://exercism.org/tracks/python/exercises/transpose
+python,Python,practice,yacht,Yacht,2,https://exercism.org/tracks/python/exercises/yacht
+python,Python,practice,game-of-life,Conway's Game of Life,3,https://exercism.org/tracks/python/exercises/game-of-life
+python,Python,practice,state-of-tic-tac-toe,State of Tic-Tac-Toe,3,https://exercism.org/tracks/python/exercises/state-of-tic-tac-toe
+python,Python,practice,saddle-points,Saddle Points,3,https://exercism.org/tracks/python/exercises/saddle-points
+python,Python,practice,ocr-numbers,OCR Numbers,3,https://exercism.org/tracks/python/exercises/ocr-numbers
+python,Python,practice,robot-simulator,Robot Simulator,3,https://exercism.org/tracks/python/exercises/robot-simulator
+python,Python,practice,grade-school,Grade School,3,https://exercism.org/tracks/python/exercises/grade-school
+python,Python,practice,sieve,Sieve,3,https://exercism.org/tracks/python/exercises/sieve
+python,Python,practice,pythagorean-triplet,Pythagorean Triplet,3,https://exercism.org/tracks/python/exercises/pythagorean-triplet
+python,Python,practice,circular-buffer,Circular Buffer,3,https://exercism.org/tracks/python/exercises/circular-buffer
+python,Python,practice,matrix,Matrix,3,https://exercism.org/tracks/python/exercises/matrix
+python,Python,practice,high-scores,High Scores,3,https://exercism.org/tracks/python/exercises/high-scores
+python,Python,practice,kindergarten-garden,Kindergarten Garden,3,https://exercism.org/tracks/python/exercises/kindergarten-garden
+python,Python,practice,bottle-song,Bottle Song,3,https://exercism.org/tracks/python/exercises/bottle-song
+python,Python,practice,allergies,Allergies,3,https://exercism.org/tracks/python/exercises/allergies
+python,Python,practice,simple-cipher,Simple Cipher,3,https://exercism.org/tracks/python/exercises/simple-cipher
+python,Python,practice,poker,Poker,3,https://exercism.org/tracks/python/exercises/poker
+python,Python,practice,wordy,Wordy,3,https://exercism.org/tracks/python/exercises/wordy
+python,Python,practice,crypto-square,Crypto Square,3,https://exercism.org/tracks/python/exercises/crypto-square
+python,Python,practice,clock,Clock,3,https://exercism.org/tracks/python/exercises/clock
+python,Python,practice,rectangles,Rectangles,3,https://exercism.org/tracks/python/exercises/rectangles
+python,Python,practice,simple-linked-list,Simple Linked List,3,https://exercism.org/tracks/python/exercises/simple-linked-list
+python,Python,practice,tree-building,Tree Building,3,https://exercism.org/tracks/python/exercises/tree-building
+python,Python,practice,connect,Connect,3,https://exercism.org/tracks/python/exercises/connect
+python,Python,practice,all-your-base,All Your Base,4,https://exercism.org/tracks/python/exercises/all-your-base
+python,Python,practice,swift-scheduling,Swift Scheduling,4,https://exercism.org/tracks/python/exercises/swift-scheduling
+python,Python,practice,spiral-matrix,Spiral Matrix,4,https://exercism.org/tracks/python/exercises/spiral-matrix
+python,Python,practice,variable-length-quantity,Variable Length Quantity,4,https://exercism.org/tracks/python/exercises/variable-length-quantity
+python,Python,practice,change,Change,4,https://exercism.org/tracks/python/exercises/change
+python,Python,practice,killer-sudoku-helper,Killer Sudoku Helper,4,https://exercism.org/tracks/python/exercises/killer-sudoku-helper
+python,Python,practice,flower-field,Flower Field,4,https://exercism.org/tracks/python/exercises/flower-field
+python,Python,practice,rail-fence-cipher,Rail Fence Cipher,4,https://exercism.org/tracks/python/exercises/rail-fence-cipher
+python,Python,practice,palindrome-products,Palindrome Products,4,https://exercism.org/tracks/python/exercises/palindrome-products
+python,Python,practice,tournament,Tournament,4,https://exercism.org/tracks/python/exercises/tournament
+python,Python,practice,food-chain,Food Chain,4,https://exercism.org/tracks/python/exercises/food-chain
+python,Python,practice,scale-generator,Scale Generator,4,https://exercism.org/tracks/python/exercises/scale-generator
+python,Python,practice,largest-series-product,Largest Series Product,4,https://exercism.org/tracks/python/exercises/largest-series-product
+python,Python,practice,markdown,Markdown,4,https://exercism.org/tracks/python/exercises/markdown
+python,Python,practice,meetup,Meetup,4,https://exercism.org/tracks/python/exercises/meetup
+python,Python,practice,pascals-triangle,Pascal's Triangle,4,https://exercism.org/tracks/python/exercises/pascals-triangle
+python,Python,practice,grep,Grep,4,https://exercism.org/tracks/python/exercises/grep
+python,Python,practice,linked-list,Linked List,4,https://exercism.org/tracks/python/exercises/linked-list
+python,Python,practice,complex-numbers,Complex Numbers,4,https://exercism.org/tracks/python/exercises/complex-numbers
+python,Python,practice,ledger,Ledger,4,https://exercism.org/tracks/python/exercises/ledger
+python,Python,practice,go-counting,Go Counting,4,https://exercism.org/tracks/python/exercises/go-counting
+python,Python,practice,micro-blog,Microblog,4,https://exercism.org/tracks/python/exercises/micro-blog
+python,Python,practice,forth,Forth,5,https://exercism.org/tracks/python/exercises/forth
+python,Python,practice,binary-search-tree,Binary Search Tree,5,https://exercism.org/tracks/python/exercises/binary-search-tree
+python,Python,practice,camicia,Camicia,5,https://exercism.org/tracks/python/exercises/camicia
+python,Python,practice,rational-numbers,Rational Numbers,5,https://exercism.org/tracks/python/exercises/rational-numbers
+python,Python,practice,bowling,Bowling,5,https://exercism.org/tracks/python/exercises/bowling
+python,Python,practice,knapsack,Knapsack,5,https://exercism.org/tracks/python/exercises/knapsack
+python,Python,practice,relative-distance,Relative Distance,5,https://exercism.org/tracks/python/exercises/relative-distance
+python,Python,practice,dot-dsl,DOT DSL,5,https://exercism.org/tracks/python/exercises/dot-dsl
+python,Python,practice,custom-set,Custom Set,5,https://exercism.org/tracks/python/exercises/custom-set
+python,Python,practice,zebra-puzzle,Zebra Puzzle,5,https://exercism.org/tracks/python/exercises/zebra-puzzle
+python,Python,practice,affine-cipher,Affine Cipher,6,https://exercism.org/tracks/python/exercises/affine-cipher
+python,Python,practice,word-search,Word Search,6,https://exercism.org/tracks/python/exercises/word-search
+python,Python,practice,alphametics,Alphametics,6,https://exercism.org/tracks/python/exercises/alphametics
+python,Python,practice,bank-account,Bank Account,6,https://exercism.org/tracks/python/exercises/bank-account
+python,Python,practice,react,React,6,https://exercism.org/tracks/python/exercises/react
+python,Python,practice,zipper,Zipper,6,https://exercism.org/tracks/python/exercises/zipper
+python,Python,practice,two-bucket,Two Bucket,6,https://exercism.org/tracks/python/exercises/two-bucket
+python,Python,practice,dominoes,Dominoes,7,https://exercism.org/tracks/python/exercises/dominoes
+python,Python,practice,satellite,Satellite,7,https://exercism.org/tracks/python/exercises/satellite
+python,Python,practice,book-store,Book Store,7,https://exercism.org/tracks/python/exercises/book-store
+python,Python,practice,sgf-parsing,SGF Parsing,7,https://exercism.org/tracks/python/exercises/sgf-parsing
+python,Python,practice,paasio,PaaS I/O,7,https://exercism.org/tracks/python/exercises/paasio
+python,Python,practice,rest-api,REST API,8,https://exercism.org/tracks/python/exercises/rest-api
+python,Python,practice,pov,POV,9,https://exercism.org/tracks/python/exercises/pov
+python,Python,practice,save-the-cow,Save the Cow,1,https://exercism.org/tracks/python/exercises/save-the-cow
+r,R,practice,hello-world,Hello World,1,https://exercism.org/tracks/r/exercises/hello-world
+r,R,practice,two-fer,Two Fer,1,https://exercism.org/tracks/r/exercises/two-fer
+r,R,practice,leap,Leap,1,https://exercism.org/tracks/r/exercises/leap
+r,R,practice,darts,Darts,1,https://exercism.org/tracks/r/exercises/darts
+r,R,practice,raindrops,Raindrops,1,https://exercism.org/tracks/r/exercises/raindrops
+r,R,practice,hamming,Hamming,1,https://exercism.org/tracks/r/exercises/hamming
+r,R,practice,difference-of-squares,Difference of Squares,1,https://exercism.org/tracks/r/exercises/difference-of-squares
+r,R,practice,grains,Grains,1,https://exercism.org/tracks/r/exercises/grains
+r,R,practice,space-age,Space Age,1,https://exercism.org/tracks/r/exercises/space-age
+r,R,practice,acronym,Acronym,1,https://exercism.org/tracks/r/exercises/acronym
+r,R,practice,rna-transcription,RNA Transcription,1,https://exercism.org/tracks/r/exercises/rna-transcription
+r,R,practice,queen-attack,Queen Attack,1,https://exercism.org/tracks/r/exercises/queen-attack
+r,R,practice,reverse-string,Reverse String,1,https://exercism.org/tracks/r/exercises/reverse-string
+r,R,practice,eliuds-eggs,Eliud's Eggs,1,https://exercism.org/tracks/r/exercises/eliuds-eggs
+r,R,practice,gigasecond,Gigasecond,1,https://exercism.org/tracks/r/exercises/gigasecond
+r,R,practice,square-root,Square Root,1,https://exercism.org/tracks/r/exercises/square-root
+r,R,practice,high-scores,High Scores,1,https://exercism.org/tracks/r/exercises/high-scores
+r,R,practice,flatten-array,Flatten Array,1,https://exercism.org/tracks/r/exercises/flatten-array
+r,R,practice,resistor-color,Resistor Color,1,https://exercism.org/tracks/r/exercises/resistor-color
+r,R,practice,resistor-color-duo,Resistor Color Duo,1,https://exercism.org/tracks/r/exercises/resistor-color-duo
+r,R,practice,strain,Strain,1,https://exercism.org/tracks/r/exercises/strain
+r,R,practice,line-up,Line Up,1,https://exercism.org/tracks/r/exercises/line-up
+r,R,practice,proverb,Proverb,2,https://exercism.org/tracks/r/exercises/proverb
+r,R,practice,protein-translation,Protein Translation,2,https://exercism.org/tracks/r/exercises/protein-translation
+r,R,practice,secret-handshake,Secret Handshake,2,https://exercism.org/tracks/r/exercises/secret-handshake
+r,R,practice,phone-number,Phone Number,2,https://exercism.org/tracks/r/exercises/phone-number
+r,R,practice,word-count,Word Count,2,https://exercism.org/tracks/r/exercises/word-count
+r,R,practice,collatz-conjecture,Collatz Conjecture,2,https://exercism.org/tracks/r/exercises/collatz-conjecture
+r,R,practice,perfect-numbers,Perfect Numbers,2,https://exercism.org/tracks/r/exercises/perfect-numbers
+r,R,practice,bob,Bob,2,https://exercism.org/tracks/r/exercises/bob
+r,R,practice,isogram,Isogram,2,https://exercism.org/tracks/r/exercises/isogram
+r,R,practice,pangram,Pangram,2,https://exercism.org/tracks/r/exercises/pangram
+r,R,practice,sum-of-multiples,Sum of Multiples,2,https://exercism.org/tracks/r/exercises/sum-of-multiples
+r,R,practice,nucleotide-count,Nucleotide Count,2,https://exercism.org/tracks/r/exercises/nucleotide-count
+r,R,practice,scrabble-score,Scrabble Score,2,https://exercism.org/tracks/r/exercises/scrabble-score
+r,R,practice,armstrong-numbers,Armstrong Numbers,2,https://exercism.org/tracks/r/exercises/armstrong-numbers
+r,R,practice,matrix,Matrix,2,https://exercism.org/tracks/r/exercises/matrix
+r,R,practice,twelve-days,Twelve Days,2,https://exercism.org/tracks/r/exercises/twelve-days
+r,R,practice,house,House,2,https://exercism.org/tracks/r/exercises/house
+r,R,practice,food-chain,Food Chain,2,https://exercism.org/tracks/r/exercises/food-chain
+r,R,practice,roman-numerals,Roman Numerals,2,https://exercism.org/tracks/r/exercises/roman-numerals
+r,R,practice,simple-cipher,Simple Cipher,3,https://exercism.org/tracks/r/exercises/simple-cipher
+r,R,practice,diamond,Diamond,3,https://exercism.org/tracks/r/exercises/diamond
+r,R,practice,largest-series-product,Largest Series Product,3,https://exercism.org/tracks/r/exercises/largest-series-product
+r,R,practice,pascals-triangle,Pascal's Triangle,3,https://exercism.org/tracks/r/exercises/pascals-triangle
+r,R,practice,prime-factors,Prime Factors,3,https://exercism.org/tracks/r/exercises/prime-factors
+r,R,practice,triangle,Triangle,3,https://exercism.org/tracks/r/exercises/triangle
+r,R,practice,sieve,Sieve,3,https://exercism.org/tracks/r/exercises/sieve
+r,R,practice,anagram,Anagram,3,https://exercism.org/tracks/r/exercises/anagram
+r,R,practice,rotational-cipher,Rotational Cipher,3,https://exercism.org/tracks/r/exercises/rotational-cipher
+r,R,practice,allergies,Allergies,3,https://exercism.org/tracks/r/exercises/allergies
+r,R,practice,luhn,Luhn,3,https://exercism.org/tracks/r/exercises/luhn
+r,R,practice,pythagorean-triplet,Pythagorean Triplet,3,https://exercism.org/tracks/r/exercises/pythagorean-triplet
+r,R,practice,series,Series,3,https://exercism.org/tracks/r/exercises/series
+r,R,practice,isbn-verifier,ISBN Verifier,3,https://exercism.org/tracks/r/exercises/isbn-verifier
+r,R,practice,kindergarten-garden,Kindergarten Garden,3,https://exercism.org/tracks/r/exercises/kindergarten-garden
+r,R,practice,atbash-cipher,Atbash Cipher,3,https://exercism.org/tracks/r/exercises/atbash-cipher
+r,R,practice,matching-brackets,Matching Brackets,3,https://exercism.org/tracks/r/exercises/matching-brackets
+r,R,practice,binary-search,Binary Search,3,https://exercism.org/tracks/r/exercises/binary-search
+r,R,practice,bottle-song,Bottle Song,3,https://exercism.org/tracks/r/exercises/bottle-song
+r,R,practice,robot-name,Robot Name,4,https://exercism.org/tracks/r/exercises/robot-name
+r,R,practice,game-of-life,Conway's Game of Life,4,https://exercism.org/tracks/r/exercises/game-of-life
+r,R,practice,tournament,Tournament,4,https://exercism.org/tracks/r/exercises/tournament
+r,R,practice,crypto-square,Crypto Square,4,https://exercism.org/tracks/r/exercises/crypto-square
+r,R,practice,all-your-base,All Your Base,4,https://exercism.org/tracks/r/exercises/all-your-base
+r,R,practice,run-length-encoding,Run-Length Encoding,4,https://exercism.org/tracks/r/exercises/run-length-encoding
+r,R,practice,dnd-character,D&D Character,4,https://exercism.org/tracks/r/exercises/dnd-character
+r,R,practice,clock,Clock,4,https://exercism.org/tracks/r/exercises/clock
+r,R,practice,resistor-color-trio,Resistor Color Trio,4,https://exercism.org/tracks/r/exercises/resistor-color-trio
+r,R,practice,variable-length-quantity,Variable Length Quantity,4,https://exercism.org/tracks/r/exercises/variable-length-quantity
+r,R,practice,swift-scheduling,Swift Scheduling,4,https://exercism.org/tracks/r/exercises/swift-scheduling
+r,R,practice,meetup,Meetup,4,https://exercism.org/tracks/r/exercises/meetup
+r,R,practice,flower-field,Flower Field,4,https://exercism.org/tracks/r/exercises/flower-field
+r,R,practice,affine-cipher,Affine Cipher,5,https://exercism.org/tracks/r/exercises/affine-cipher
+r,R,practice,say,Say,5,https://exercism.org/tracks/r/exercises/say
+r,R,practice,nth-prime,Nth Prime,5,https://exercism.org/tracks/r/exercises/nth-prime
+r,R,practice,killer-sudoku-helper,Killer Sudoku Helper,5,https://exercism.org/tracks/r/exercises/killer-sudoku-helper
+r,R,practice,complex-numbers,Complex Numbers,5,https://exercism.org/tracks/r/exercises/complex-numbers
+r,R,practice,knapsack,Knapsack,5,https://exercism.org/tracks/r/exercises/knapsack
+r,R,practice,rail-fence-cipher,Rail Fence Cipher,5,https://exercism.org/tracks/r/exercises/rail-fence-cipher
+r,R,practice,sublist,Sublist,5,https://exercism.org/tracks/r/exercises/sublist
+r,R,practice,list-ops,List Ops,5,https://exercism.org/tracks/r/exercises/list-ops
+r,R,practice,change,Change,6,https://exercism.org/tracks/r/exercises/change
+r,R,practice,pig-latin,Pig Latin,6,https://exercism.org/tracks/r/exercises/pig-latin
+r,R,practice,palindrome-products,Palindrome Products,6,https://exercism.org/tracks/r/exercises/palindrome-products
+r,R,practice,baffling-birthdays,Baffling Birthdays,6,https://exercism.org/tracks/r/exercises/baffling-birthdays
+r,R,practice,zebra-puzzle,Zebra Puzzle,8,https://exercism.org/tracks/r/exercises/zebra-puzzle
+racket,Racket,practice,acronym,Acronym,2,https://exercism.org/tracks/racket/exercises/acronym
+racket,Racket,practice,armstrong-numbers,Armstrong Numbers,2,https://exercism.org/tracks/racket/exercises/armstrong-numbers
+racket,Racket,practice,atbash-cipher,Atbash Cipher,2,https://exercism.org/tracks/racket/exercises/atbash-cipher
+racket,Racket,practice,binary-search,Binary Search,2,https://exercism.org/tracks/racket/exercises/binary-search
+racket,Racket,practice,bob,Bob,2,https://exercism.org/tracks/racket/exercises/bob
+racket,Racket,practice,clock,Clock,2,https://exercism.org/tracks/racket/exercises/clock
+racket,Racket,practice,collatz-conjecture,Collatz Conjecture,2,https://exercism.org/tracks/racket/exercises/collatz-conjecture
+racket,Racket,practice,dnd-character,D&D Character,2,https://exercism.org/tracks/racket/exercises/dnd-character
+racket,Racket,practice,darts,Darts,2,https://exercism.org/tracks/racket/exercises/darts
+racket,Racket,practice,difference-of-squares,Difference of Squares,2,https://exercism.org/tracks/racket/exercises/difference-of-squares
+racket,Racket,practice,eliuds-eggs,Eliud's Eggs,2,https://exercism.org/tracks/racket/exercises/eliuds-eggs
+racket,Racket,practice,etl,ETL,2,https://exercism.org/tracks/racket/exercises/etl
+racket,Racket,practice,gigasecond,Gigasecond,2,https://exercism.org/tracks/racket/exercises/gigasecond
+racket,Racket,practice,grains,Grains,2,https://exercism.org/tracks/racket/exercises/grains
+racket,Racket,practice,grep,Grep,2,https://exercism.org/tracks/racket/exercises/grep
+racket,Racket,practice,hamming,Hamming,2,https://exercism.org/tracks/racket/exercises/hamming
+racket,Racket,practice,hello-world,Hello World,2,https://exercism.org/tracks/racket/exercises/hello-world
+racket,Racket,practice,high-scores,High Scores,2,https://exercism.org/tracks/racket/exercises/high-scores
+racket,Racket,practice,isbn-verifier,ISBN Verifier,2,https://exercism.org/tracks/racket/exercises/isbn-verifier
+racket,Racket,practice,isogram,Isogram,2,https://exercism.org/tracks/racket/exercises/isogram
+racket,Racket,practice,leap,Leap,2,https://exercism.org/tracks/racket/exercises/leap
+racket,Racket,practice,line-up,Line Up,2,https://exercism.org/tracks/racket/exercises/line-up
+racket,Racket,practice,list-ops,List Ops,2,https://exercism.org/tracks/racket/exercises/list-ops
+racket,Racket,practice,matrix,Matrix,2,https://exercism.org/tracks/racket/exercises/matrix
+racket,Racket,practice,nth-prime,Nth Prime,2,https://exercism.org/tracks/racket/exercises/nth-prime
+racket,Racket,practice,nucleotide-count,Nucleotide Count,2,https://exercism.org/tracks/racket/exercises/nucleotide-count
+racket,Racket,practice,pangram,Pangram,2,https://exercism.org/tracks/racket/exercises/pangram
+racket,Racket,practice,protein-translation,Protein Translation,2,https://exercism.org/tracks/racket/exercises/protein-translation
+racket,Racket,practice,proverb,Proverb,2,https://exercism.org/tracks/racket/exercises/proverb
+racket,Racket,practice,queen-attack,Queen Attack,2,https://exercism.org/tracks/racket/exercises/queen-attack
+racket,Racket,practice,raindrops,Raindrops,2,https://exercism.org/tracks/racket/exercises/raindrops
+racket,Racket,practice,resistor-color,Resistor Color,2,https://exercism.org/tracks/racket/exercises/resistor-color
+racket,Racket,practice,resistor-color-duo,Resistor Color Duo,2,https://exercism.org/tracks/racket/exercises/resistor-color-duo
+racket,Racket,practice,resistor-color-trio,Resistor Color Trio,2,https://exercism.org/tracks/racket/exercises/resistor-color-trio
+racket,Racket,practice,reverse-string,Reverse String,2,https://exercism.org/tracks/racket/exercises/reverse-string
+racket,Racket,practice,rna-transcription,RNA Transcription,2,https://exercism.org/tracks/racket/exercises/rna-transcription
+racket,Racket,practice,roman-numerals,Roman Numerals,2,https://exercism.org/tracks/racket/exercises/roman-numerals
+racket,Racket,practice,scrabble-score,Scrabble Score,2,https://exercism.org/tracks/racket/exercises/scrabble-score
+racket,Racket,practice,series,Series,2,https://exercism.org/tracks/racket/exercises/series
+racket,Racket,practice,sieve,Sieve,2,https://exercism.org/tracks/racket/exercises/sieve
+racket,Racket,practice,space-age,Space Age,2,https://exercism.org/tracks/racket/exercises/space-age
+racket,Racket,practice,square-root,Square Root,2,https://exercism.org/tracks/racket/exercises/square-root
+racket,Racket,practice,strain,Strain,2,https://exercism.org/tracks/racket/exercises/strain
+racket,Racket,practice,triangle,Triangle,2,https://exercism.org/tracks/racket/exercises/triangle
+racket,Racket,practice,two-fer,Two Fer,2,https://exercism.org/tracks/racket/exercises/two-fer
+racket,Racket,practice,affine-cipher,Affine Cipher,5,https://exercism.org/tracks/racket/exercises/affine-cipher
+racket,Racket,practice,all-your-base,All Your Base,5,https://exercism.org/tracks/racket/exercises/all-your-base
+racket,Racket,practice,allergies,Allergies,5,https://exercism.org/tracks/racket/exercises/allergies
+racket,Racket,practice,alphametics,Alphametics,5,https://exercism.org/tracks/racket/exercises/alphametics
+racket,Racket,practice,anagram,Anagram,5,https://exercism.org/tracks/racket/exercises/anagram
+racket,Racket,practice,bowling,Bowling,6,https://exercism.org/tracks/racket/exercises/bowling
+racket,Racket,practice,circular-buffer,Circular Buffer,5,https://exercism.org/tracks/racket/exercises/circular-buffer
+racket,Racket,practice,diamond,Diamond,5,https://exercism.org/tracks/racket/exercises/diamond
+racket,Racket,practice,food-chain,Food Chain,5,https://exercism.org/tracks/racket/exercises/food-chain
+racket,Racket,practice,grade-school,Grade School,5,https://exercism.org/tracks/racket/exercises/grade-school
+racket,Racket,practice,house,House,5,https://exercism.org/tracks/racket/exercises/house
+racket,Racket,practice,kindergarten-garden,Kindergarten Garden,5,https://exercism.org/tracks/racket/exercises/kindergarten-garden
+racket,Racket,practice,knapsack,Knapsack,5,https://exercism.org/tracks/racket/exercises/knapsack
+racket,Racket,practice,largest-series-product,Largest Series Product,5,https://exercism.org/tracks/racket/exercises/largest-series-product
+racket,Racket,practice,matching-brackets,Matching Brackets,5,https://exercism.org/tracks/racket/exercises/matching-brackets
+racket,Racket,practice,meetup,Meetup,5,https://exercism.org/tracks/racket/exercises/meetup
+racket,Racket,practice,pascals-triangle,Pascal's Triangle,5,https://exercism.org/tracks/racket/exercises/pascals-triangle
+racket,Racket,practice,perfect-numbers,Perfect Numbers,5,https://exercism.org/tracks/racket/exercises/perfect-numbers
+racket,Racket,practice,phone-number,Phone Number,5,https://exercism.org/tracks/racket/exercises/phone-number
+racket,Racket,practice,pig-latin,Pig Latin,5,https://exercism.org/tracks/racket/exercises/pig-latin
+racket,Racket,practice,pythagorean-triplet,Pythagorean Triplet,4,https://exercism.org/tracks/racket/exercises/pythagorean-triplet
+racket,Racket,practice,robot-name,Robot Name,5,https://exercism.org/tracks/racket/exercises/robot-name
+racket,Racket,practice,robot-simulator,Robot Simulator,5,https://exercism.org/tracks/racket/exercises/robot-simulator
+racket,Racket,practice,rotational-cipher,Rotational Cipher,5,https://exercism.org/tracks/racket/exercises/rotational-cipher
+racket,Racket,practice,run-length-encoding,Run-Length Encoding,5,https://exercism.org/tracks/racket/exercises/run-length-encoding
+racket,Racket,practice,say,Say,5,https://exercism.org/tracks/racket/exercises/say
+racket,Racket,practice,secret-handshake,Secret Handshake,5,https://exercism.org/tracks/racket/exercises/secret-handshake
+racket,Racket,practice,spiral-matrix,Spiral Matrix,5,https://exercism.org/tracks/racket/exercises/spiral-matrix
+racket,Racket,practice,sublist,Sublist,5,https://exercism.org/tracks/racket/exercises/sublist
+racket,Racket,practice,twelve-days,Twelve Days,5,https://exercism.org/tracks/racket/exercises/twelve-days
+racket,Racket,practice,two-bucket,Two Bucket,5,https://exercism.org/tracks/racket/exercises/two-bucket
+racket,Racket,practice,word-count,Word Count,5,https://exercism.org/tracks/racket/exercises/word-count
+racket,Racket,practice,yacht,Yacht,5,https://exercism.org/tracks/racket/exercises/yacht
+racket,Racket,practice,zebra-puzzle,Zebra Puzzle,5,https://exercism.org/tracks/racket/exercises/zebra-puzzle
+racket,Racket,practice,bank-account,Bank Account,8,https://exercism.org/tracks/racket/exercises/bank-account
+racket,Racket,practice,flower-field,Flower Field,8,https://exercism.org/tracks/racket/exercises/flower-field
+racket,Racket,practice,luhn,Luhn,8,https://exercism.org/tracks/racket/exercises/luhn
+racket,Racket,practice,parallel-letter-frequency,Parallel Letter Frequency,8,https://exercism.org/tracks/racket/exercises/parallel-letter-frequency
+racket,Racket,practice,variable-length-quantity,Variable Length Quantity,8,https://exercism.org/tracks/racket/exercises/variable-length-quantity
+rust,Rust,practice,hello-world,Hello World,1,https://exercism.org/tracks/rust/exercises/hello-world
+rust,Rust,practice,reverse-string,Reverse String,1,https://exercism.org/tracks/rust/exercises/reverse-string
+rust,Rust,practice,gigasecond,Gigasecond,1,https://exercism.org/tracks/rust/exercises/gigasecond
+rust,Rust,practice,clock,Clock,4,https://exercism.org/tracks/rust/exercises/clock
+rust,Rust,practice,anagram,Anagram,4,https://exercism.org/tracks/rust/exercises/anagram
+rust,Rust,practice,space-age,Space Age,7,https://exercism.org/tracks/rust/exercises/space-age
+rust,Rust,practice,sublist,Sublist,7,https://exercism.org/tracks/rust/exercises/sublist
+rust,Rust,practice,flower-field,Flower Field,7,https://exercism.org/tracks/rust/exercises/flower-field
+rust,Rust,practice,luhn,Luhn,7,https://exercism.org/tracks/rust/exercises/luhn
+rust,Rust,practice,armstrong-numbers,Armstrong Numbers,1,https://exercism.org/tracks/rust/exercises/armstrong-numbers
+rust,Rust,practice,bottle-song,Bottle Song,1,https://exercism.org/tracks/rust/exercises/bottle-song
+rust,Rust,practice,difference-of-squares,Difference of Squares,1,https://exercism.org/tracks/rust/exercises/difference-of-squares
+rust,Rust,practice,grains,Grains,1,https://exercism.org/tracks/rust/exercises/grains
+rust,Rust,practice,leap,Leap,1,https://exercism.org/tracks/rust/exercises/leap
+rust,Rust,practice,nth-prime,Nth Prime,1,https://exercism.org/tracks/rust/exercises/nth-prime
+rust,Rust,practice,prime-factors,Prime Factors,1,https://exercism.org/tracks/rust/exercises/prime-factors
+rust,Rust,practice,proverb,Proverb,1,https://exercism.org/tracks/rust/exercises/proverb
+rust,Rust,practice,raindrops,Raindrops,1,https://exercism.org/tracks/rust/exercises/raindrops
+rust,Rust,practice,sum-of-multiples,Sum of Multiples,1,https://exercism.org/tracks/rust/exercises/sum-of-multiples
+rust,Rust,practice,bob,Bob,1,https://exercism.org/tracks/rust/exercises/bob
+rust,Rust,practice,high-scores,High Scores,1,https://exercism.org/tracks/rust/exercises/high-scores
+rust,Rust,practice,matching-brackets,Matching Brackets,1,https://exercism.org/tracks/rust/exercises/matching-brackets
+rust,Rust,practice,collatz-conjecture,Collatz Conjecture,1,https://exercism.org/tracks/rust/exercises/collatz-conjecture
+rust,Rust,practice,series,Series,1,https://exercism.org/tracks/rust/exercises/series
+rust,Rust,practice,kindergarten-garden,Kindergarten Garden,1,https://exercism.org/tracks/rust/exercises/kindergarten-garden
+rust,Rust,practice,eliuds-eggs,Eliud's Eggs,1,https://exercism.org/tracks/rust/exercises/eliuds-eggs
+rust,Rust,practice,acronym,Acronym,4,https://exercism.org/tracks/rust/exercises/acronym
+rust,Rust,practice,all-your-base,All Your Base,4,https://exercism.org/tracks/rust/exercises/all-your-base
+rust,Rust,practice,allergies,Allergies,4,https://exercism.org/tracks/rust/exercises/allergies
+rust,Rust,practice,alphametics,Alphametics,4,https://exercism.org/tracks/rust/exercises/alphametics
+rust,Rust,practice,binary-search,Binary Search,4,https://exercism.org/tracks/rust/exercises/binary-search
+rust,Rust,practice,bowling,Bowling,4,https://exercism.org/tracks/rust/exercises/bowling
+rust,Rust,practice,dot-dsl,DOT DSL,4,https://exercism.org/tracks/rust/exercises/dot-dsl
+rust,Rust,practice,etl,ETL,1,https://exercism.org/tracks/rust/exercises/etl
+rust,Rust,practice,grade-school,Grade School,4,https://exercism.org/tracks/rust/exercises/grade-school
+rust,Rust,practice,hamming,Hamming,4,https://exercism.org/tracks/rust/exercises/hamming
+rust,Rust,practice,isbn-verifier,ISBN Verifier,4,https://exercism.org/tracks/rust/exercises/isbn-verifier
+rust,Rust,practice,isogram,Isogram,4,https://exercism.org/tracks/rust/exercises/isogram
+rust,Rust,practice,nucleotide-count,Nucleotide Count,4,https://exercism.org/tracks/rust/exercises/nucleotide-count
+rust,Rust,practice,paasio,PaaS I/O,4,https://exercism.org/tracks/rust/exercises/paasio
+rust,Rust,practice,palindrome-products,Palindrome Products,4,https://exercism.org/tracks/rust/exercises/palindrome-products
+rust,Rust,practice,pangram,Pangram,4,https://exercism.org/tracks/rust/exercises/pangram
+rust,Rust,practice,pascals-triangle,Pascal's Triangle,4,https://exercism.org/tracks/rust/exercises/pascals-triangle
+rust,Rust,practice,perfect-numbers,Perfect Numbers,4,https://exercism.org/tracks/rust/exercises/perfect-numbers
+rust,Rust,practice,pig-latin,Pig Latin,4,https://exercism.org/tracks/rust/exercises/pig-latin
+rust,Rust,practice,queen-attack,Queen Attack,4,https://exercism.org/tracks/rust/exercises/queen-attack
+rust,Rust,practice,rna-transcription,RNA Transcription,4,https://exercism.org/tracks/rust/exercises/rna-transcription
+rust,Rust,practice,run-length-encoding,Run-Length Encoding,4,https://exercism.org/tracks/rust/exercises/run-length-encoding
+rust,Rust,practice,saddle-points,Saddle Points,4,https://exercism.org/tracks/rust/exercises/saddle-points
+rust,Rust,practice,say,Say,4,https://exercism.org/tracks/rust/exercises/say
+rust,Rust,practice,scrabble-score,Scrabble Score,4,https://exercism.org/tracks/rust/exercises/scrabble-score
+rust,Rust,practice,sieve,Sieve,4,https://exercism.org/tracks/rust/exercises/sieve
+rust,Rust,practice,simple-linked-list,Simple Linked List,4,https://exercism.org/tracks/rust/exercises/simple-linked-list
+rust,Rust,practice,spiral-matrix,Spiral Matrix,4,https://exercism.org/tracks/rust/exercises/spiral-matrix
+rust,Rust,practice,tournament,Tournament,4,https://exercism.org/tracks/rust/exercises/tournament
+rust,Rust,practice,triangle,Triangle,4,https://exercism.org/tracks/rust/exercises/triangle
+rust,Rust,practice,two-bucket,Two Bucket,4,https://exercism.org/tracks/rust/exercises/two-bucket
+rust,Rust,practice,variable-length-quantity,Variable Length Quantity,4,https://exercism.org/tracks/rust/exercises/variable-length-quantity
+rust,Rust,practice,robot-simulator,Robot Simulator,7,https://exercism.org/tracks/rust/exercises/robot-simulator
+rust,Rust,practice,robot-name,Robot Name,4,https://exercism.org/tracks/rust/exercises/robot-name
+rust,Rust,practice,protein-translation,Protein Translation,7,https://exercism.org/tracks/rust/exercises/protein-translation
+rust,Rust,practice,wordy,Wordy,4,https://exercism.org/tracks/rust/exercises/wordy
+rust,Rust,practice,custom-set,Custom Set,4,https://exercism.org/tracks/rust/exercises/custom-set
+rust,Rust,practice,accumulate,Accumulate,4,https://exercism.org/tracks/rust/exercises/accumulate
+rust,Rust,practice,affine-cipher,Affine Cipher,4,https://exercism.org/tracks/rust/exercises/affine-cipher
+rust,Rust,practice,atbash-cipher,Atbash Cipher,4,https://exercism.org/tracks/rust/exercises/atbash-cipher
+rust,Rust,practice,crypto-square,Crypto Square,4,https://exercism.org/tracks/rust/exercises/crypto-square
+rust,Rust,practice,diamond,Diamond,4,https://exercism.org/tracks/rust/exercises/diamond
+rust,Rust,practice,largest-series-product,Largest Series Product,4,https://exercism.org/tracks/rust/exercises/largest-series-product
+rust,Rust,practice,luhn-from,Luhn From,4,https://exercism.org/tracks/rust/exercises/luhn-from
+rust,Rust,practice,luhn-trait,Luhn Trait,4,https://exercism.org/tracks/rust/exercises/luhn-trait
+rust,Rust,practice,list-ops,List Ops,4,https://exercism.org/tracks/rust/exercises/list-ops
+rust,Rust,practice,phone-number,Phone Number,4,https://exercism.org/tracks/rust/exercises/phone-number
+rust,Rust,practice,rail-fence-cipher,Rail Fence Cipher,4,https://exercism.org/tracks/rust/exercises/rail-fence-cipher
+rust,Rust,practice,roman-numerals,Roman Numerals,4,https://exercism.org/tracks/rust/exercises/roman-numerals
+rust,Rust,practice,rotational-cipher,Rotational Cipher,4,https://exercism.org/tracks/rust/exercises/rotational-cipher
+rust,Rust,practice,simple-cipher,Simple Cipher,4,https://exercism.org/tracks/rust/exercises/simple-cipher
+rust,Rust,practice,word-count,Word Count,4,https://exercism.org/tracks/rust/exercises/word-count
+rust,Rust,practice,secret-handshake,Secret Handshake,4,https://exercism.org/tracks/rust/exercises/secret-handshake
+rust,Rust,practice,knapsack,Knapsack,4,https://exercism.org/tracks/rust/exercises/knapsack
+rust,Rust,practice,yacht,Yacht,4,https://exercism.org/tracks/rust/exercises/yacht
+rust,Rust,practice,matrix,Matrix,4,https://exercism.org/tracks/rust/exercises/matrix
+rust,Rust,practice,fizzy,Fizzy,7,https://exercism.org/tracks/rust/exercises/fizzy
+rust,Rust,practice,pythagorean-triplet,Pythagorean Triplet,7,https://exercism.org/tracks/rust/exercises/pythagorean-triplet
+rust,Rust,practice,parallel-letter-frequency,Parallel Letter Frequency,10,https://exercism.org/tracks/rust/exercises/parallel-letter-frequency
+rust,Rust,practice,macros,Macros,10,https://exercism.org/tracks/rust/exercises/macros
+rust,Rust,practice,pov,POV,10,https://exercism.org/tracks/rust/exercises/pov
+rust,Rust,practice,poker,Poker,10,https://exercism.org/tracks/rust/exercises/poker
+rust,Rust,practice,forth,Forth,10,https://exercism.org/tracks/rust/exercises/forth
+rust,Rust,practice,ocr-numbers,OCR Numbers,10,https://exercism.org/tracks/rust/exercises/ocr-numbers
+rust,Rust,practice,react,React,10,https://exercism.org/tracks/rust/exercises/react
+rust,Rust,practice,circular-buffer,Circular Buffer,10,https://exercism.org/tracks/rust/exercises/circular-buffer
+rust,Rust,practice,rectangles,Rectangles,10,https://exercism.org/tracks/rust/exercises/rectangles
+rust,Rust,practice,xorcism,Xorcism,10,https://exercism.org/tracks/rust/exercises/xorcism
+rust,Rust,practice,book-store,Book Store,7,https://exercism.org/tracks/rust/exercises/book-store
+rust,Rust,practice,decimal,Decimal,7,https://exercism.org/tracks/rust/exercises/decimal
+rust,Rust,practice,grep,Grep,7,https://exercism.org/tracks/rust/exercises/grep
+rust,Rust,practice,dominoes,Dominoes,10,https://exercism.org/tracks/rust/exercises/dominoes
+rust,Rust,practice,doubly-linked-list,Doubly Linked List,10,https://exercism.org/tracks/rust/exercises/doubly-linked-list
+rust,Rust,concept,lucians-luscious-lasagna,Lucian's Luscious Lasagna,1,https://exercism.org/tracks/rust/exercises/lucians-luscious-lasagna
+rust,Rust,concept,magazine-cutout,Magazine Cutout,1,https://exercism.org/tracks/rust/exercises/magazine-cutout
+rust,Rust,concept,assembly-line,Assembly Line,1,https://exercism.org/tracks/rust/exercises/assembly-line
+rust,Rust,concept,semi-structured-logs,Semi Structured Logs,1,https://exercism.org/tracks/rust/exercises/semi-structured-logs
+rust,Rust,concept,resistor-color,Resistor Color,1,https://exercism.org/tracks/rust/exercises/resistor-color
+rust,Rust,concept,health-statistics,Health Statistics,1,https://exercism.org/tracks/rust/exercises/health-statistics
+rust,Rust,concept,role-playing-game,Role-Playing Game,1,https://exercism.org/tracks/rust/exercises/role-playing-game
+rust,Rust,concept,low-power-embedded-game,Low-Power Embedded Game,1,https://exercism.org/tracks/rust/exercises/low-power-embedded-game
+rust,Rust,concept,short-fibonacci,A Short Fibonacci Sequence,1,https://exercism.org/tracks/rust/exercises/short-fibonacci
+rust,Rust,concept,rpn-calculator,RPN Calculator,4,https://exercism.org/tracks/rust/exercises/rpn-calculator
