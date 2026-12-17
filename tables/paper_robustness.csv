@@ -1,0 +1,7 @@
+contrast,n,positive,median_pp,supported
+raw,21,21,3.1962067,
+unique,21,21,1.7508079,
+matched,21,21,1.915485,21
+pass_minus_fail,21,20,1.5399354,12
+same_outcome_minus_mixed,21,21,1.3310828,21
+across_ID_pass_minus_fail,21,18,0.4742103,3

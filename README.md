@@ -48,3 +48,11 @@ The [statistical scripts](scripts/statistics) preserve the analysis routines for
 - **2.5** — Set `MODEL_KEY` and run `wording.py` with the P1 statistics under `results/cross_model_repeat_v1/<model>/statistics` and P2 through P4 under `results/multi_prompt_v1/<model>/<opening>/statistics`. This is the multi-model driver.
 
 Keep subsequent analysis snapshots in distinct commits so each version of the paper can reference the exact results it reports.
+
+## Paper tables and language heatmaps
+
+Run `python scripts/paper_tables.py` after installing requirements. The script reconstructs the ten paper summary CSVs and the two-panel figure below from repository inputs. It does not sample models or change upstream estimates. The [table guide](tables/README.md) defines the units and missing values.
+
+![Median same-problem advantage across programming languages](figures/language_pairs.png)
+
+The paired reference audit covers 368 implementations of 23 Exercism tasks. The broader index lists 5,299 candidate families with grading evidence. No model was evaluated on this separate index in this analysis.

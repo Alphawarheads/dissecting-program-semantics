@@ -1,0 +1,20 @@
+language,entries,families,families_with_local_evidence,rated_entries
+C,84,84,84,84
+C#,178,178,178,136
+C++,101,101,101,86
+Fortran,45,45,45,45
+Go,168,168,168,139
+Haskell,358,358,358,110
+Java,737,725,159,452
+JavaScript,134,134,134,131
+Julia,100,100,100,100
+Lua,117,117,117,117
+OCaml,60,60,60,60
+Prolog,109,109,109,109
+Python,538,536,130,202
+R,102,102,87,87
+Racket,84,84,84,84
+Rust,161,161,161,109
+SQL,20,20,0,0
+mixed,31,25,0,0
+standard I/O,3790,3790,0,0
