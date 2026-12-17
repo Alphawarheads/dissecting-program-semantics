@@ -39,6 +39,9 @@ def main():
     report('E2.1 CC minus EE', [r for r in read('E21_across_IDs') if int(r['n']) >= 20], 'gap', 'support_gap')
     for name in ['E22_cross_language', 'E23_category']:
         group = [r for r in read(name) if int(r['n']) >= 20 and r.get('eligible','True') == 'True']
+        if not group:
+            print(model,'insufficient common IDs')
+            continue
         for pair in ('CC', 'EE', 'CE'):
             report(name+' '+pair, group, 'delta_'+pair, 'support_'+pair)
     native = read('E24_native')
@@ -47,9 +50,17 @@ def main():
         tasks = [r for r in read('E24_contrasts') if r['policy'] == policy]
         assert len(tasks) == 1400
         report('E2.4 '+policy, [r for r in tasks if r['eligible'] == 'True'], 'delta', 'support')
-    wording = read('E25_interim')
+    wording = read('E25')
+    assert len(wording)==1260 and sum(int(r['n'])>=20 and r['cohort']=='common4' and r['support']=='True' for r in wording)==324
+    w,h=read('H5_within'),read('H5_cross')
+    assert len(w)==500 and len(h)==510 and len(read('H5_dense'))==26688
+    assert sum(int(z['support']) for z in w)==324
+    assert [sum(int(z['support']) for z in h if z['condition']==g) for g in ['CC','EE','gap']]==[170,167,0]
     for model in sorted(set(r['model'] for r in wording)):
         group = [r for r in wording if r['model']==model and r['cohort']=='common4' and int(r['n']) >= 20]
+        if not group:
+            print(model,'insufficient common IDs')
+            continue
         for pair in ('CC', 'EE', 'CE'):
             report('E2.5 '+model+' '+pair, [r for r in group if r['outcome']==pair], 'problem', 'support')
 

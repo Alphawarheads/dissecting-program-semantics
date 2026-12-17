@@ -1,7 +1,7 @@
 # Dissecting Program Semantics in Small Code Language Models
 ## A Neuron-Level Study Across Programming Languages and Tasks
 
-This repository accompanies the December 15, 2026 paper snapshot. We study recurrence of high-attribution modules in 532,000 T1 generations from five checkpoints, seven programming languages and 152 shared HumanEval problems. Head-level evidence is exploratory. Repeated module selection alone cannot establish a causal circuit.
+This repository accompanies the December 17, 2026 paper snapshot. We study recurrence of high-attribution modules in 532,000 T1 generations from five checkpoints, seven programming languages and 152 shared HumanEval problems. Head-level evidence is exploratory. Repeated module selection alone cannot establish a causal circuit.
 
 | Experiment | Measurement | Snapshot |
 |---|---|---|
@@ -10,7 +10,12 @@ This repository accompanies the December 15, 2026 paper snapshot. We study recur
 | 2.2 | Matched IDs across languages | 25/34 supported passing contrasts, 16/34 failing |
 | 2.3 | Related vs. unrelated problems | 3/18 supported passing contrasts, 2/18 failing |
 | 2.4 | Five tasks at a common attribution position | 0/897 supported under strict scoring. T2 had severe JSON formatting failures |
-| 2.5 | Four versions of the opening instruction | Interim results for Qwen2.5-Coder and Qwen3 only |
+| 2.5 | Four versions of the opening instruction | 324/324 supported ID gains across four eligible models. Gemma 3 had too few matched problems |
+| 2.6 | Matched hidden states | 170/170 pass and 167/170 fail alignments supported. No supported pass versus fail gap |
+
+![Hidden states by depth](figures/hidden_layers.png)
+
+[Layer grids](figures/hidden_grids.png) · [Methods and replication](scripts/hidden/README.md). Granite T1 is a separate replication. The five-model cohort is unchanged.
 
 ## Reproduce the paper summaries and plots
 
@@ -22,7 +27,7 @@ python -m pip install -r requirements.txt
 python scripts/figures.py
 ```
 
-See the [data dictionary](tables/README.md) for the 13 CSV tables, eligibility rules and scoring policies. The summary script recomputes aggregate counts and medians from the tables and reads their stored statistical support flags. It does not rerun the permutation tests.
+See the [data dictionary](tables/README.md) for the CSV tables, eligibility rules and scoring policies. The summary script recomputes aggregate counts and medians from the tables and reads their stored statistical support flags. It does not rerun the permutation tests.
 
 ![Module recurrence and matched head frequencies](figures/recurrence.png)
 
