@@ -43,7 +43,7 @@ granite-4.0-350m,go,10,Modules,2.7238981114837513,,,descriptive
 granite-4.0-350m,rust,16,Modules,3.0739267132969794,,,descriptive
 lfm2-350m,python,38,Modules,-0.031229814012878825,-1.287437519858698,1.25861596475638,False
 lfm2-350m,cpp,17,Modules,2.564351000051797,,,descriptive
-lfm2-350m,haskell,1,Modules,3.17460317460318,,,descriptive
+lfm2-350m,haskell,1,Modules,2.5267201933868613,,,descriptive
 lfm2-350m,javascript,16,Modules,3.1389646828248825,,,descriptive
 lfm2-350m,go,4,Modules,5.015469825629032,,,descriptive
 lfm2-350m,rust,9,Modules,2.1605383479604248,,,descriptive

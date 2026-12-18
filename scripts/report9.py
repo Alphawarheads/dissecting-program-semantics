@@ -13,7 +13,7 @@ ms=['Qwen2.5-Coder','Qwen2.5','Qwen3','LFM2-700M','Gemma 3','Granite','LFM2-350M
 ll=['python','cpp','java','haskell','javascript','go','rust']
 langs=['Python','C++','Java','Haskell','JavaScript','Go','Rust']
 g=[(m,l) for m in M for l in ll]
-def med(b,k):return round(np.median([float(r[k]) for r in b]).item(),5)
+def med(b,k):return np.median([float(r[k]) for r in b]).item()
 for m in M+[None]:
  b=[r for r in a if r['kind']=='MLP' and (not m or r['model']==m)]
  e=[r for r in b if int(r['n'])>=20]
@@ -72,7 +72,7 @@ for i,(ax,t,col) in enumerate(zip(axs,['Modules','MLP neurons','Attention heads'
   if not n:
    ax.text(3,y,'NA',color='#606878',size=8,va='center');continue
   if not i:
-   singleton={(M[4],'java'):-0.05069599151611329,(M[6],'haskell'):0.41904761904761906-0.38730158730158726}
+   singleton={(M[4],'java'):-0.05069599151611329,(M[6],'haskell'):0.27535612535612536-0.25008892342225675}
    v=singleton[k] if n==1 else float(r['correct_minus_error'])
    if good:lo,hi=json.loads(r['correct_error_ci']);ok=r['correct_error_assessment']=='correct_higher'
   else:
@@ -113,4 +113,32 @@ for (i,j),val in np.ndenumerate(matrix):
  ay.text(j,i,'—' if np.isnan(val) else f'{val:.3f}',ha='center',va='center',color='white' if im.norm(val)>.55 else '#193047',fontsize=9)
 fig.savefig('figures/geometry9.pdf',bbox_inches='tight')
 fig.savefig('figures/geometry9.png',dpi=160,bbox_inches='tight')
+
+t=[r for r in read('E22') if int(r['n'])>=20]
+fig,axs=plt.subplots(1,2,figsize=(9,4.6),layout='constrained')
+for ax,k,title in zip(axs,['CC','EE'],['Two passes','Two failures']):
+ mat=np.full((7,7),np.nan)
+ counts=np.zeros_like(mat,int)
+ for i,l in enumerate(ll):
+  for j,o in enumerate(ll):
+   rows=[r for r in t if {r['left'],r['right']}=={l,o}]
+   if rows:mat[i,j]=100*med(rows,'delta_'+k);counts[i,j]=len(rows)
+ print(k,counts[0],np.nanmin(mat),np.nanmax(mat),med(t,'delta_'+k),sum(float(r['q_length_'+k])<.05 for r in t))
+ ax.imshow(mat,cmap='BrBG',vmin=-1.2,vmax=1.2)
+ labels=['Py','C++','Java','Hs','JS','Go','Rust']
+ ax.set(xticks=range(7),xticklabels=labels,yticks=range(7),yticklabels=labels,title=title)
+ ax.set_facecolor('#edf0f2')
+ for (i,j),v in np.ndenumerate(mat):
+  if i!=j:ax.text(j,i,'NA' if np.isnan(v) else f'{v:+.2f}\n({counts[i,j]})',ha='center',va='center',size=9,color='white' if abs(v)>.73 else '#152635')
+fig.savefig('figures/language9.pdf',bbox_inches='tight')
+print('CE',med(t,'delta_CE'))
+for m in M:
+ rows=[r for r in read('E25') if r['model']==m and r['cohort']=='common4' and int(r['n'])>=20]
+ if rows:print(m,len(rows)//18,[round(100*med([r for r in rows if r['outcome']==o],k),3) for o,k in [('CC','problem'),('EE','problem'),('CE','problem'),('CC','problem_no_equal_code'),('CC','prompt')]])
+for policy in ['correct','normalized_correct']:
+ for j in range(2,6):
+  rows=[r for r in read('E24_outcomes') if r['policy']==policy and r['task']=='T'+str(j)]
+  print(policy,j,[sum(int(r[k]) for r in rows) for k in ['correct','incorrect','missing']])
+
+
 
