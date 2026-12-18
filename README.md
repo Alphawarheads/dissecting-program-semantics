@@ -1,6 +1,25 @@
 # Dissecting Program Semantics in Small Code Language Models
 ## A Neuron-Level Study Across Programming Languages and Tasks
 
+## December 18 update · Nine checkpoints
+
+[Full results and scope](tables/nine/README.md) · [Checkpoint summary](tables/nine/summary.csv) · [MLP and head results](tables/units5/comparison.csv) · [Verification script](scripts/check_nine.py)
+
+Across **957,600** T1/P1 attempts, all **38 of 38** eligible model–language groups showed stronger module overlap for the same problem. Only **16 of 38** showed significantly higher overlap for two passes than for two failures. Twenty-five groups had insufficient matched problems. The original five checkpoints have complete coverage across all experiment families.
+
+| Comparison | Supported / eligible |
+|---|---|
+| Pass advantage across different IDs in one language | 4/38 |
+| Same ID across languages, two passes or two failures | 31/64 and 16/64 |
+| Related problems, two passes or two failures | 3/35 and 2/35 |
+| Cross-task, strict or normalized scoring | 0/1,412 and 5/1,436 |
+| Same ID across wording changes on the common cohort | 342/342 |
+
+![Unit locations for the original five checkpoints](figures/unit_locations.png)
+
+## Original five-checkpoint study
+
+
 This repository accompanies the December 17, 2026 paper snapshot. We study recurrence of high-attribution modules in 532,000 T1 generations from five checkpoints, seven programming languages and 152 shared HumanEval problems. Head-level evidence is exploratory. Repeated module selection alone cannot establish a causal circuit.
 
 | Experiment | Measurement | Snapshot |
