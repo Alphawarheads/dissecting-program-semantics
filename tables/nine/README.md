@@ -12,9 +12,12 @@ Run `python scripts/check_nine.py` at repository root to validate the problem co
 | E21.csv | 63 same-language comparisons across different IDs. |
 | E22.csv | 189 language pairs within models. |
 | E23.csv | 63 semantic category comparisons. |
-| E24_outcomes.csv and E24_contrasts.csv | Eight checkpoints with complete task results. Granite was pending. Strict and normalized scoring are separate. |
-| E25.csv | Six checkpoints with complete instruction contrasts. The original five plus LFM2-350M. |
+| E24_outcomes.csv and E24_contrasts.csv | All nine checkpoints, 2,520 tests per policy. Strict and normalized scoring are separate. |
+| E25.csv | Seven checkpoints. Hunyuan and ERNIE have no complete wording contrasts. |
 
-**Full experiment coverage.** Qwen2.5-Coder-0.5B, Qwen2.5-0.5B, Qwen3-0.6B, LFM2-700M and Gemma 3-270M have all experiment families, including the [unit tables](../units5/) and the H5 geometry tables one directory up. Eligibility still applies to each test. Gemma has no eligible matched language. The original five-model estimates remain in the parent directory for direct comparisons with the main figures.
+## Fine-grained results
 
-**Reading the tables.** CC denotes two passes, EE two failures and CE a mixed pair. W and B are within-ID and between-ID Jaccard overlaps. Match distinct answers by length and truncation, require five pairs per problem and 20 problems per group. Missing estimates remain blank. E1 uses the original 21 tests per model. For E21–E23 we recompute BH across the included checkpoints, separately for each gap family and jointly for CC, EE and CE within an experiment. E22 also groups the two length checks. E24 uses one family per scoring policy. Missing p-values count as one. E25 retains within-checkpoint corrections. Count common4 rows with at least 20 shared IDs. These contrasts reuse problems and are not independent replications.
+- [Unit comparison](units/comparison.csv) has 124 rows. Each group has two unit types except LFM2-350M Java with zero retained problems. Cells and layers give problem and layer estimates. D = CC minus EE. S = (CC + EE)/2 minus CE. C denotes pass and E fail. Each correction uses 126 planned tests, including missing tests at p = 1. The 38 eligible groups contain 29,938 of 32,129 pairs.
+- [Figure 1](effects63.csv) uses percentage points. Single-ID estimates for Gemma Java and LFM2-350M Haskell use the archived module figure and the two matched off-diagonal means respectively.
+- [Coverage](hidden/coverage.csv) tracks 9,576 cells. PCA and pairs include descriptive cohorts. [Adjusted comparisons](hidden/H9_cross.csv) cover 83 intersections at ten depths. [Directions](hidden/H9_within.csv) include 880 block tests. [Layer grids](hidden/H9_dense.csv) include all block pairs.
+- Older five-checkpoint files outside this directory are historical.

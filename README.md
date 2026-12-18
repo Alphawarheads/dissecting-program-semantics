@@ -3,19 +3,27 @@
 
 ## December 18 update · Nine checkpoints
 
-[Full results and scope](tables/nine/README.md) · [Checkpoint summary](tables/nine/summary.csv) · [MLP and head results](tables/units5/comparison.csv) · [Verification script](scripts/check_nine.py)
+[Full results and scope](tables/nine/README.md) · [Checkpoint summary](tables/nine/summary.csv) · [MLP and head results](tables/nine/units/comparison.csv) · [Verification script](scripts/check_nine.py)
 
-Across **957,600** T1/P1 attempts, all **38 of 38** eligible model–language groups showed stronger module overlap for the same problem. Only **16 of 38** showed significantly higher overlap for two passes than for two failures. Twenty-five groups had insufficient matched problems. The original five checkpoints have complete coverage across all experiment families.
+Across **957,600** T1/P1 attempts, all **38 of 38** eligible model–language groups showed stronger module overlap for the same problem. Only **16 of 38** showed significantly higher overlap for two passes than for two failures. Twenty-five groups had insufficient matched problems. All nine have unit, hidden-state and task results. Seven have wording controls.
 
 | Comparison | Supported / eligible |
 |---|---|
 | Pass advantage across different IDs in one language | 4/38 |
 | Same ID across languages, two passes or two failures | 31/64 and 16/64 |
 | Related problems, two passes or two failures | 3/35 and 2/35 |
-| Cross-task, strict or normalized scoring | 0/1,412 and 5/1,436 |
-| Same ID across wording changes on the common cohort | 342/342 |
+| Cross-task, strict or normalized scoring | 0/1,597 and 0/1,621 |
+| Same ID across wording changes on the common cohort | 396/396 |
 
-![Unit locations for the original five checkpoints](figures/unit_locations.png)
+Passing programs shared more top-ranked MLP neurons than failing programs in **38/38** eligible groups (median difference 2.98 percentage points). Heads showed a supported advantage in **28/38** (1.39 points). Gemma has only descriptive estimates. LFM2-350M has no matched Java problem.
+
+![Pass minus fail overlap. Filled circles indicate support, open circles inconclusive estimates, triangles fewer than 20 problems.](figures/effects63.png)
+
+Across 83 eligible model-pair and language combinations, median adjusted CKA at 95% depth was .718 for passes and .726 for failures. None of 830 gaps met the adjusted criterion. The median within-model cosine of pass–fail directions was .060.
+
+![Alignment and pass–fail directions](figures/geometry9.png)
+
+Run `python scripts/report9.py` with NumPy and Matplotlib to verify matched counts and unit corrections and regenerate both figures. See [hidden states](tables/nine/hidden/), [units](tables/nine/units/) and [replay methods](scripts/replay9/README.md).
 
 ## Original five-checkpoint study
 
