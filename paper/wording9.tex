@@ -1,0 +1,46 @@
+\subsection{Does the opening instruction explain recurrence?}
+We varied only the T1 opening, keeping the specification, signature and
+output constraints fixed. Each of nine checkpoints supplied 100 completions
+per problem, language and opening, reusing P1. We required at least 20 IDs
+with matched passes and failures across all four openings. This left 33 of
+63 model--language groups, each with six opening pairs and three outcome
+comparisons.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Median same-ID gains in module overlap across openings in percentage
+points. CC compares two passes, EE two failures and CE a pass and a failure.
+For CC, Unique excludes identical code and Opening measures the gain from
+repeating the opening across different IDs. The final column counts supported
+contrasts among eligible tests.}
+\label{tab:wording}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Checkpoint & Lang. & CC & EE & CE & Unique & Opening & Supported\\
+\midrule
+Qwen2.5-Coder & 6 & 1.975 & 1.348 & 0.795 & 1.715 & 0.019 & 108/108\\
+Qwen2.5 & 6 & 2.900 & 1.570 & 1.012 & 2.589 & 0.033 & 108/108\\
+Qwen3 & 3 & 4.118 & 2.722 & 1.785 & 3.511 & 0.009 & 54/54\\
+LFM2-700M & 3 & 2.215 & 1.580 & 0.828 & 2.029 & 0.048 & 54/54\\
+LFM2-350M & 1 & 1.158 & 0.669 & 0.501 & 1.148 & 0.007 & 18/18\\
+Granite & 3 & 3.011 & 1.871 & 0.967 & 2.588 & 0.021 & 54/54\\
+Gemma 3 & 0 & \multicolumn{6}{l}{No language met the 20-ID threshold}\\
+Hunyuan & 6 & 0.976 & 0.528 & 0.389 & 0.937 & 0.040 & 108/108\\
+ERNIE & 5 & 0.755 & 0.617 & 0.423 & 0.741 & 0.033 & 88/90\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+In 592 of 594 eligible contrasts, the same-ID gain had both a positive lower
+bootstrap bound and $q<0.05$ (5,000 problem bootstrap draws, 9,999 permutations,
+Benjamini--Hochberg correction over 126 tests per checkpoint for this cohort).
+Two positive ERNIE estimates failed the interval criterion, JavaScript CE for
+P1/P4 ($n=52$) and Rust EE for P2/P4 ($n=22$). Contrasts reuse answers and
+are dependent.
+
+For all eight eligible checkpoints, the median CC gain after excluding
+identical code exceeded the effect of repeating the opening across different
+problems (Table~\ref{tab:wording}). The opening alone cannot explain the
+observed recurrence. Shared specifications and code structure may still
+contribute.

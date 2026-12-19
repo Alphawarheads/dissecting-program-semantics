@@ -1,11 +1,11 @@
 # Dissecting Program Semantics in Small Code Language Models
 ## A Neuron-Level Study Across Programming Languages and Tasks
 
-## December 18 update · Nine checkpoints
+## December 19 update · Nine checkpoints
 
 [Full results and scope](tables/nine/README.md) · [Checkpoint summary](tables/nine/summary.csv) · [MLP and head results](tables/nine/units/comparison.csv) · [Verification script](scripts/check_nine.py)
 
-Across **957,600** T1/P1 attempts, all **38 of 38** eligible model–language groups showed stronger module overlap for the same problem. Only **16 of 38** showed significantly higher overlap for two passes than for two failures. Twenty-five groups had insufficient matched problems. All nine have unit, hidden-state and task results. Seven have wording controls.
+Across **957,600** T1/P1 attempts, all **38 of 38** eligible model–language groups showed stronger module overlap for the same problem. Only **16 of 38** showed significantly higher overlap for two passes than for two failures. Twenty-five groups had insufficient matched problems. All nine have unit, hidden-state and task results. All nine have wording controls.
 
 | Comparison | Supported / eligible |
 |---|---|
@@ -13,7 +13,7 @@ Across **957,600** T1/P1 attempts, all **38 of 38** eligible model–language gr
 | Same ID across languages, two passes or two failures | 31/64 and 16/64 |
 | Related problems, two passes or two failures | 3/35 and 2/35 |
 | Cross-task, strict or normalized scoring | 0/1,597 and 0/1,621 |
-| Same ID across wording changes on the common cohort | 396/396 |
+| Same ID across wording changes on the common cohort | 592/594 |
 
 Passing programs shared more top-ranked MLP neurons than failing programs in **38/38** eligible groups (median difference 2.98 percentage points). Heads showed a supported advantage in **28/38** (1.39 points). Gemma has only descriptive estimates. LFM2-350M has no matched Java problem.
 
@@ -24,6 +24,12 @@ Across 83 eligible model-pair and language combinations, median adjusted CKA at 
 ![Alignment and pass–fail directions](figures/geometry9.png)
 
 Run `python scripts/report9.py` with NumPy and Matplotlib to verify matched counts and unit corrections and regenerate both figures. See [hidden states](tables/nine/hidden/), [units](tables/nine/units/) and [replay methods](scripts/replay9/README.md).
+
+## Wording controls and the transition to steering
+
+[Checkpoint results](tables/nine/E25_summary.csv) · [All contrasts](tables/nine/E25.csv) · [Paper section](paper/wording9.tex) · [Transition](paper/transition.tex)
+
+Run python scripts/wording9.py to check the 2,268 rows and regenerate the summary. Of 63 groups, 33 had at least 20 matched IDs across all openings. Hunyuan supported 108/108 comparisons and ERNIE 88/90. The two exceptions were ERNIE JavaScript P1/P4 (pass versus fail) and Rust P2/P4 (two failures). Shared specifications remain a possible explanation. These associations motivate paired tests of repairs and regressions.
 
 ## Original five-checkpoint study
 

@@ -1,4 +1,4 @@
-# December 18 results
+# December 19 results
 
 Each checkpoint contributes 106,400 fresh T1/P1 attempts across 152 HumanEval IDs and seven languages. All nine contribute to the module analysis. The nine-model dataset includes 124,021 passes. A pass means the supplied tests succeeded. One additional pilot checkpoint was excluded after evaluation because it produced no passing answers. Model selection therefore depends on observed outcomes.
 
@@ -13,7 +13,7 @@ Run `python scripts/check_nine.py` at repository root to validate the problem co
 | E22.csv | 189 language pairs within models. |
 | E23.csv | 63 semantic category comparisons. |
 | E24_outcomes.csv and E24_contrasts.csv | All nine checkpoints, 2,520 tests per policy. Strict and normalized scoring are separate. |
-| E25.csv | Seven checkpoints. Hunyuan and ERNIE have no complete wording contrasts. |
+| E25.csv | Nine checkpoints with two cohorts, six opening pairs and three outcomes per language. E25_summary.csv gives common-cohort medians in percentage points. CC_unique excludes identical code. CC_opening holds the opening fixed across different problems. |
 
 ## Fine-grained results
 
