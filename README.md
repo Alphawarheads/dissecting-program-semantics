@@ -1,6 +1,12 @@
 # Dissecting Program Semantics in Small Code Language Models
 ## A Neuron-Level Study Across Programming Languages and Tasks
 
+## Dynamic exploration across nine checkpoints
+
+[Paired results and bootstrap intervals](tables/exploration/paired_summary.csv) | [Method, data dictionary and replication](scripts/exploration/README.md) | [50 slots](tables/exploration/full114) | [100 slots](tables/exploration/budget100)
+
+We compared ordinary sampling, logit-only exploration and activation-guided exploration on the same 9,576 model/problem/language combinations. At 100 slots the three policies cover 4,197, 4,211 and 4,212 combinations. The full policy gains 73 and loses 58 relative to sampling. Its advantage over logit-only exploration is one combination (two gains, one loss). On the 32 reserved problem IDs, both exploration policies cover exactly the same 761 combinations, versus 766 for ordinary sampling. These data do not establish a transferable benefit from the attribution features.
+
 ## December 19 update · Nine checkpoints
 
 [Full results and scope](tables/nine/README.md) · [Checkpoint summary](tables/nine/summary.csv) · [MLP and head results](tables/nine/units/comparison.csv) · [Verification script](scripts/check_nine.py)

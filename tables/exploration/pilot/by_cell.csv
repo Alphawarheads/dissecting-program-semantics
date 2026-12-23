@@ -1,0 +1,1065 @@
+method,cell,question,language,public,visible_pass,compile_fail,used,changed,correct,compiled,wins,losses,coverage,new,lost,tokens,slots
+base,761,HumanEval/115,go,False,11,14,0,0,0,20,0,0,0,0,0,24185,
+low,761,HumanEval/115,go,False,11,14,0,0,0,20,0,0,0,0,0,24185,
+cross,761,HumanEval/115,go,False,11,14,3,3,0,22,0,0,0,0,0,24063,31 43 49
+all,761,HumanEval/115,go,False,11,14,3,3,0,22,0,0,0,0,0,24063,31 43 49
+neural,761,HumanEval/115,go,False,11,14,0,0,0,20,0,0,0,0,0,24185,
+neural_mean,761,HumanEval/115,go,False,11,14,0,0,0,20,0,0,0,0,0,24185,
+feedback,761,HumanEval/115,go,False,11,14,0,0,0,20,0,0,0,0,0,24185,
+feedback_gap,761,HumanEval/115,go,False,11,14,0,0,0,20,0,0,0,0,0,24185,
+feedback_random,761,HumanEval/115,go,False,11,14,0,0,0,20,0,0,0,0,0,24185,
+zero,761,HumanEval/115,go,False,11,14,0,0,0,20,0,0,0,0,0,24185,
+zero_gap,761,HumanEval/115,go,False,11,14,0,0,0,20,0,0,0,0,0,24185,
+zero_random,761,HumanEval/115,go,False,11,14,0,0,0,20,0,0,0,0,0,24185,
+compiler,761,HumanEval/115,go,False,11,14,0,0,0,20,0,0,0,0,0,24185,
+compiler_gap,761,HumanEval/115,go,False,11,14,0,0,0,20,0,0,0,0,0,24185,
+compiler_random,761,HumanEval/115,go,False,11,14,0,0,0,20,0,0,0,0,0,24185,
+rare,761,HumanEval/115,go,False,11,14,0,0,0,20,0,0,0,0,0,24185,
+rare_gap,761,HumanEval/115,go,False,11,14,0,0,0,20,0,0,0,0,0,24185,
+rare_random,761,HumanEval/115,go,False,11,14,0,0,0,20,0,0,0,0,0,24185,
+feedback_neural,761,HumanEval/115,go,False,11,14,0,0,0,20,0,0,0,0,0,24185,
+base,600,HumanEval/91,go,False,1,24,0,0,0,1,0,0,0,0,0,15948,
+low,600,HumanEval/91,go,False,1,24,1,1,0,1,0,0,0,0,0,15777,26
+cross,600,HumanEval/91,go,False,1,24,6,6,0,1,0,0,0,0,0,16018,25 26 35 43 44 47
+all,600,HumanEval/91,go,False,1,24,6,6,0,1,0,0,0,0,0,16018,25 26 35 43 44 47
+neural,600,HumanEval/91,go,False,1,24,1,1,0,1,0,0,0,0,0,15777,26
+neural_mean,600,HumanEval/91,go,False,1,24,1,1,0,1,0,0,0,0,0,15777,26
+feedback,600,HumanEval/91,go,False,1,24,6,6,0,1,0,0,0,0,0,16018,25 26 35 43 44 47
+feedback_gap,600,HumanEval/91,go,False,1,24,6,6,0,1,0,0,0,0,0,15870,25 26 35 43 44 49
+feedback_random,600,HumanEval/91,go,False,1,24,6,6,0,1,0,0,0,0,0,15404,26 35 38 39 41 43
+zero,600,HumanEval/91,go,False,1,24,1,1,0,1,0,0,0,0,0,15777,26
+zero_gap,600,HumanEval/91,go,False,1,24,1,1,0,1,0,0,0,0,0,15777,26
+zero_random,600,HumanEval/91,go,False,1,24,1,1,0,1,0,0,0,0,0,15777,26
+compiler,600,HumanEval/91,go,False,1,24,6,6,0,1,0,0,0,0,0,16018,25 26 35 43 44 47
+compiler_gap,600,HumanEval/91,go,False,1,24,6,6,0,1,0,0,0,0,0,15870,25 26 35 43 44 49
+compiler_random,600,HumanEval/91,go,False,1,24,6,6,0,1,0,0,0,0,0,15404,26 35 38 39 41 43
+rare,600,HumanEval/91,go,False,1,24,6,6,0,1,0,0,0,0,0,16018,25 26 35 43 44 47
+rare_gap,600,HumanEval/91,go,False,1,24,6,6,0,1,0,0,0,0,0,15870,25 26 35 43 44 49
+rare_random,600,HumanEval/91,go,False,1,24,6,6,0,1,0,0,0,0,0,15404,26 35 38 39 41 43
+feedback_neural,600,HumanEval/91,go,False,1,24,6,6,0,1,0,0,0,0,0,16018,25 26 35 43 44 47
+base,950,HumanEval/145,go,False,4,21,0,0,0,10,0,0,0,0,0,20631,
+low,950,HumanEval/145,go,False,4,21,9,8,0,8,0,0,0,0,0,21557,28 29 35 37 41 42 43 47 49
+cross,950,HumanEval/145,go,False,4,21,6,6,0,10,0,0,0,0,0,21648,29 35 41 43 47 49
+all,950,HumanEval/145,go,False,4,21,9,8,0,8,0,0,0,0,0,21557,28 29 35 37 41 42 43 47 49
+neural,950,HumanEval/145,go,False,4,21,9,8,0,8,0,0,0,0,0,21557,28 29 35 37 41 42 43 47 49
+neural_mean,950,HumanEval/145,go,False,4,21,9,8,0,8,0,0,0,0,0,21557,28 29 35 37 41 42 43 47 49
+feedback,950,HumanEval/145,go,False,4,21,9,8,0,8,0,0,0,0,0,21557,28 29 35 37 41 42 43 47 49
+feedback_gap,950,HumanEval/145,go,False,4,21,9,8,0,8,0,0,0,0,0,21557,28 29 35 37 41 42 43 47 49
+feedback_random,950,HumanEval/145,go,False,4,21,9,8,0,8,0,0,0,0,0,21557,28 29 35 37 41 42 43 47 49
+zero,950,HumanEval/145,go,False,4,21,9,8,0,8,0,0,0,0,0,21557,28 29 35 37 41 42 43 47 49
+zero_gap,950,HumanEval/145,go,False,4,21,9,8,0,8,0,0,0,0,0,21557,28 29 35 37 41 42 43 47 49
+zero_random,950,HumanEval/145,go,False,4,21,9,8,0,8,0,0,0,0,0,21557,28 29 35 37 41 42 43 47 49
+compiler,950,HumanEval/145,go,False,4,21,9,8,0,8,0,0,0,0,0,21557,28 29 35 37 41 42 43 47 49
+compiler_gap,950,HumanEval/145,go,False,4,21,9,8,0,8,0,0,0,0,0,21557,28 29 35 37 41 42 43 47 49
+compiler_random,950,HumanEval/145,go,False,4,21,9,8,0,8,0,0,0,0,0,21557,28 29 35 37 41 42 43 47 49
+rare,950,HumanEval/145,go,False,4,21,9,8,0,8,0,0,0,0,0,21557,28 29 35 37 41 42 43 47 49
+rare_gap,950,HumanEval/145,go,False,4,21,9,8,0,8,0,0,0,0,0,21557,28 29 35 37 41 42 43 47 49
+rare_random,950,HumanEval/145,go,False,4,21,9,8,0,8,0,0,0,0,0,21557,28 29 35 37 41 42 43 47 49
+feedback_neural,950,HumanEval/145,go,False,4,21,9,8,0,8,0,0,0,0,0,21557,28 29 35 37 41 42 43 47 49
+base,432,HumanEval/66,go,True,22,3,0,0,42,42,0,0,1,0,0,16409,
+low,432,HumanEval/66,go,True,22,3,0,0,42,42,0,0,1,0,0,16409,
+cross,432,HumanEval/66,go,True,22,3,6,6,41,41,0,1,1,0,0,16442,25 33 34 39 45 49
+all,432,HumanEval/66,go,True,22,3,6,6,41,41,0,1,1,0,0,16442,25 33 34 39 45 49
+neural,432,HumanEval/66,go,True,22,3,1,1,42,42,0,0,1,0,0,16416,33
+neural_mean,432,HumanEval/66,go,True,22,3,3,3,42,42,0,0,1,0,0,16588,33 39 45
+feedback,432,HumanEval/66,go,True,22,3,0,0,42,42,0,0,1,0,0,16409,
+feedback_gap,432,HumanEval/66,go,True,22,3,0,0,42,42,0,0,1,0,0,16409,
+feedback_random,432,HumanEval/66,go,True,22,3,0,0,42,42,0,0,1,0,0,16409,
+zero,432,HumanEval/66,go,True,22,3,0,0,42,42,0,0,1,0,0,16409,
+zero_gap,432,HumanEval/66,go,True,22,3,0,0,42,42,0,0,1,0,0,16409,
+zero_random,432,HumanEval/66,go,True,22,3,0,0,42,42,0,0,1,0,0,16409,
+compiler,432,HumanEval/66,go,True,22,3,0,0,42,42,0,0,1,0,0,16409,
+compiler_gap,432,HumanEval/66,go,True,22,3,0,0,42,42,0,0,1,0,0,16409,
+compiler_random,432,HumanEval/66,go,True,22,3,0,0,42,42,0,0,1,0,0,16409,
+rare,432,HumanEval/66,go,True,22,3,0,0,42,42,0,0,1,0,0,16409,
+rare_gap,432,HumanEval/66,go,True,22,3,0,0,42,42,0,0,1,0,0,16409,
+rare_random,432,HumanEval/66,go,True,22,3,0,0,42,42,0,0,1,0,0,16409,
+feedback_neural,432,HumanEval/66,go,True,22,3,1,1,42,42,0,0,1,0,0,16416,33
+base,278,HumanEval/43,go,True,11,0,0,0,24,50,0,0,1,0,0,17890,
+low,278,HumanEval/43,go,True,11,0,0,0,24,50,0,0,1,0,0,17890,
+cross,278,HumanEval/43,go,True,11,0,6,6,22,50,0,2,1,0,0,17687,27 30 31 36 41 47
+all,278,HumanEval/43,go,True,11,0,6,6,22,50,0,2,1,0,0,17687,27 30 31 36 41 47
+neural,278,HumanEval/43,go,True,11,0,4,4,23,50,0,1,1,0,0,17883,27 31 36 47
+neural_mean,278,HumanEval/43,go,True,11,0,6,6,22,50,0,2,1,0,0,17687,27 30 31 36 41 47
+feedback,278,HumanEval/43,go,True,11,0,0,0,24,50,0,0,1,0,0,17890,
+feedback_gap,278,HumanEval/43,go,True,11,0,0,0,24,50,0,0,1,0,0,17890,
+feedback_random,278,HumanEval/43,go,True,11,0,0,0,24,50,0,0,1,0,0,17890,
+zero,278,HumanEval/43,go,True,11,0,0,0,24,50,0,0,1,0,0,17890,
+zero_gap,278,HumanEval/43,go,True,11,0,0,0,24,50,0,0,1,0,0,17890,
+zero_random,278,HumanEval/43,go,True,11,0,0,0,24,50,0,0,1,0,0,17890,
+compiler,278,HumanEval/43,go,True,11,0,0,0,24,50,0,0,1,0,0,17890,
+compiler_gap,278,HumanEval/43,go,True,11,0,0,0,24,50,0,0,1,0,0,17890,
+compiler_random,278,HumanEval/43,go,True,11,0,0,0,24,50,0,0,1,0,0,17890,
+rare,278,HumanEval/43,go,True,11,0,0,0,24,50,0,0,1,0,0,17890,
+rare_gap,278,HumanEval/43,go,True,11,0,0,0,24,50,0,0,1,0,0,17890,
+rare_random,278,HumanEval/43,go,True,11,0,0,0,24,50,0,0,1,0,0,17890,
+feedback_neural,278,HumanEval/43,go,True,11,0,4,4,23,50,0,1,1,0,0,17883,27 31 36 47
+base,334,HumanEval/52,go,True,16,0,0,0,35,50,0,0,1,0,0,10136,
+low,334,HumanEval/52,go,True,16,0,0,0,35,50,0,0,1,0,0,10136,
+cross,334,HumanEval/52,go,True,16,0,6,6,32,50,0,3,1,0,0,10145,27 33 39 40 45 46
+all,334,HumanEval/52,go,True,16,0,6,6,32,50,0,3,1,0,0,10145,27 33 39 40 45 46
+neural,334,HumanEval/52,go,True,16,0,0,0,35,50,0,0,1,0,0,10136,
+neural_mean,334,HumanEval/52,go,True,16,0,2,2,35,50,0,0,1,0,0,10353,40 46
+feedback,334,HumanEval/52,go,True,16,0,0,0,35,50,0,0,1,0,0,10136,
+feedback_gap,334,HumanEval/52,go,True,16,0,0,0,35,50,0,0,1,0,0,10136,
+feedback_random,334,HumanEval/52,go,True,16,0,0,0,35,50,0,0,1,0,0,10136,
+zero,334,HumanEval/52,go,True,16,0,0,0,35,50,0,0,1,0,0,10136,
+zero_gap,334,HumanEval/52,go,True,16,0,0,0,35,50,0,0,1,0,0,10136,
+zero_random,334,HumanEval/52,go,True,16,0,0,0,35,50,0,0,1,0,0,10136,
+compiler,334,HumanEval/52,go,True,16,0,0,0,35,50,0,0,1,0,0,10136,
+compiler_gap,334,HumanEval/52,go,True,16,0,0,0,35,50,0,0,1,0,0,10136,
+compiler_random,334,HumanEval/52,go,True,16,0,0,0,35,50,0,0,1,0,0,10136,
+rare,334,HumanEval/52,go,True,16,0,0,0,35,50,0,0,1,0,0,10136,
+rare_gap,334,HumanEval/52,go,True,16,0,0,0,35,50,0,0,1,0,0,10136,
+rare_random,334,HumanEval/52,go,True,16,0,0,0,35,50,0,0,1,0,0,10136,
+feedback_neural,334,HumanEval/52,go,True,16,0,0,0,35,50,0,0,1,0,0,10136,
+base,957,HumanEval/146,go,True,5,7,0,0,16,39,0,0,1,0,0,18505,
+low,957,HumanEval/146,go,True,5,7,0,0,16,39,0,0,1,0,0,18505,
+cross,957,HumanEval/146,go,True,5,7,6,6,14,38,0,2,1,0,0,18092,28 34 40 41 46 49
+all,957,HumanEval/146,go,True,5,7,6,6,14,38,0,2,1,0,0,18092,28 34 40 41 46 49
+neural,957,HumanEval/146,go,True,5,7,2,2,16,39,0,0,1,0,0,18331,41 49
+neural_mean,957,HumanEval/146,go,True,5,7,2,2,16,39,0,0,1,0,0,18331,41 49
+feedback,957,HumanEval/146,go,True,5,7,0,0,16,39,0,0,1,0,0,18505,
+feedback_gap,957,HumanEval/146,go,True,5,7,0,0,16,39,0,0,1,0,0,18505,
+feedback_random,957,HumanEval/146,go,True,5,7,0,0,16,39,0,0,1,0,0,18505,
+zero,957,HumanEval/146,go,True,5,7,0,0,16,39,0,0,1,0,0,18505,
+zero_gap,957,HumanEval/146,go,True,5,7,0,0,16,39,0,0,1,0,0,18505,
+zero_random,957,HumanEval/146,go,True,5,7,0,0,16,39,0,0,1,0,0,18505,
+compiler,957,HumanEval/146,go,True,5,7,0,0,16,39,0,0,1,0,0,18505,
+compiler_gap,957,HumanEval/146,go,True,5,7,0,0,16,39,0,0,1,0,0,18505,
+compiler_random,957,HumanEval/146,go,True,5,7,0,0,16,39,0,0,1,0,0,18505,
+rare,957,HumanEval/146,go,True,5,7,0,0,16,39,0,0,1,0,0,18505,
+rare_gap,957,HumanEval/146,go,True,5,7,0,0,16,39,0,0,1,0,0,18505,
+rare_random,957,HumanEval/146,go,True,5,7,0,0,16,39,0,0,1,0,0,18505,
+feedback_neural,957,HumanEval/146,go,True,5,7,2,2,16,39,0,0,1,0,0,18331,41 49
+base,152,HumanEval/23,go,True,22,1,0,0,45,47,0,0,1,0,0,7569,
+low,152,HumanEval/23,go,True,22,1,0,0,45,47,0,0,1,0,0,7569,
+cross,152,HumanEval/23,go,True,22,1,6,6,45,47,1,1,1,0,0,7516,27 28 34 35 39 45
+all,152,HumanEval/23,go,True,22,1,6,6,45,47,1,1,1,0,0,7516,27 28 34 35 39 45
+neural,152,HumanEval/23,go,True,22,1,0,0,45,47,0,0,1,0,0,7569,
+neural_mean,152,HumanEval/23,go,True,22,1,0,0,45,47,0,0,1,0,0,7569,
+feedback,152,HumanEval/23,go,True,22,1,0,0,45,47,0,0,1,0,0,7569,
+feedback_gap,152,HumanEval/23,go,True,22,1,0,0,45,47,0,0,1,0,0,7569,
+feedback_random,152,HumanEval/23,go,True,22,1,0,0,45,47,0,0,1,0,0,7569,
+zero,152,HumanEval/23,go,True,22,1,0,0,45,47,0,0,1,0,0,7569,
+zero_gap,152,HumanEval/23,go,True,22,1,0,0,45,47,0,0,1,0,0,7569,
+zero_random,152,HumanEval/23,go,True,22,1,0,0,45,47,0,0,1,0,0,7569,
+compiler,152,HumanEval/23,go,True,22,1,0,0,45,47,0,0,1,0,0,7569,
+compiler_gap,152,HumanEval/23,go,True,22,1,0,0,45,47,0,0,1,0,0,7569,
+compiler_random,152,HumanEval/23,go,True,22,1,0,0,45,47,0,0,1,0,0,7569,
+rare,152,HumanEval/23,go,True,22,1,0,0,45,47,0,0,1,0,0,7569,
+rare_gap,152,HumanEval/23,go,True,22,1,0,0,45,47,0,0,1,0,0,7569,
+rare_random,152,HumanEval/23,go,True,22,1,0,0,45,47,0,0,1,0,0,7569,
+feedback_neural,152,HumanEval/23,go,True,22,1,0,0,45,47,0,0,1,0,0,7569,
+base,470,HumanEval/72,cpp,True,8,12,0,0,15,25,0,0,1,0,0,16730,
+low,470,HumanEval/72,cpp,True,8,12,7,7,15,26,1,1,1,0,0,16812,25 28 34 36 40 41 49
+cross,470,HumanEval/72,cpp,True,8,12,6,6,15,26,1,1,1,0,0,16903,25 28 34 36 41 49
+all,470,HumanEval/72,cpp,True,8,12,7,7,15,26,1,1,1,0,0,16812,25 28 34 36 40 41 49
+neural,470,HumanEval/72,cpp,True,8,12,7,7,15,26,1,1,1,0,0,16812,25 28 34 36 40 41 49
+neural_mean,470,HumanEval/72,cpp,True,8,12,7,7,15,26,1,1,1,0,0,16812,25 28 34 36 40 41 49
+feedback,470,HumanEval/72,cpp,True,8,12,7,7,15,26,1,1,1,0,0,16812,25 28 34 36 40 41 49
+feedback_gap,470,HumanEval/72,cpp,True,8,12,7,7,15,26,1,1,1,0,0,16812,25 28 34 36 40 41 49
+feedback_random,470,HumanEval/72,cpp,True,8,12,7,7,15,26,1,1,1,0,0,16812,25 28 34 36 40 41 49
+zero,470,HumanEval/72,cpp,True,8,12,7,7,15,26,1,1,1,0,0,16812,25 28 34 36 40 41 49
+zero_gap,470,HumanEval/72,cpp,True,8,12,7,7,15,26,1,1,1,0,0,16812,25 28 34 36 40 41 49
+zero_random,470,HumanEval/72,cpp,True,8,12,7,7,15,26,1,1,1,0,0,16812,25 28 34 36 40 41 49
+compiler,470,HumanEval/72,cpp,True,8,12,7,7,15,26,1,1,1,0,0,16812,25 28 34 36 40 41 49
+compiler_gap,470,HumanEval/72,cpp,True,8,12,7,7,15,26,1,1,1,0,0,16812,25 28 34 36 40 41 49
+compiler_random,470,HumanEval/72,cpp,True,8,12,7,7,15,26,1,1,1,0,0,16812,25 28 34 36 40 41 49
+rare,470,HumanEval/72,cpp,True,8,12,7,7,15,26,1,1,1,0,0,16812,25 28 34 36 40 41 49
+rare_gap,470,HumanEval/72,cpp,True,8,12,7,7,15,26,1,1,1,0,0,16812,25 28 34 36 40 41 49
+rare_random,470,HumanEval/72,cpp,True,8,12,7,7,15,26,1,1,1,0,0,16812,25 28 34 36 40 41 49
+feedback_neural,470,HumanEval/72,cpp,True,8,12,7,7,15,26,1,1,1,0,0,16812,25 28 34 36 40 41 49
+base,687,HumanEval/105,cpp,True,1,20,0,0,1,8,0,0,1,0,0,17937,
+low,687,HumanEval/105,cpp,True,1,20,0,0,1,8,0,0,1,0,0,17937,
+cross,687,HumanEval/105,cpp,True,1,20,6,6,2,12,1,0,1,0,0,17567,34 35 37 46 47 49
+all,687,HumanEval/105,cpp,True,1,20,6,6,2,12,1,0,1,0,0,17567,34 35 37 46 47 49
+neural,687,HumanEval/105,cpp,True,1,20,0,0,1,8,0,0,1,0,0,17937,
+neural_mean,687,HumanEval/105,cpp,True,1,20,0,0,1,8,0,0,1,0,0,17937,
+feedback,687,HumanEval/105,cpp,True,1,20,6,6,2,12,1,0,1,0,0,17567,34 35 37 46 47 49
+feedback_gap,687,HumanEval/105,cpp,True,1,20,6,6,2,11,1,0,1,0,0,17619,25 34 35 37 43 46
+feedback_random,687,HumanEval/105,cpp,True,1,20,6,6,2,10,1,0,1,0,0,18035,31 32 35 36 37 44
+zero,687,HumanEval/105,cpp,True,1,20,0,0,1,8,0,0,1,0,0,17937,
+zero_gap,687,HumanEval/105,cpp,True,1,20,0,0,1,8,0,0,1,0,0,17937,
+zero_random,687,HumanEval/105,cpp,True,1,20,0,0,1,8,0,0,1,0,0,17937,
+compiler,687,HumanEval/105,cpp,True,1,20,6,6,2,12,1,0,1,0,0,17567,34 35 37 46 47 49
+compiler_gap,687,HumanEval/105,cpp,True,1,20,6,6,2,11,1,0,1,0,0,17619,25 34 35 37 43 46
+compiler_random,687,HumanEval/105,cpp,True,1,20,6,6,2,10,1,0,1,0,0,18035,31 32 35 36 37 44
+rare,687,HumanEval/105,cpp,True,1,20,6,6,2,12,1,0,1,0,0,17567,34 35 37 46 47 49
+rare_gap,687,HumanEval/105,cpp,True,1,20,6,6,2,11,1,0,1,0,0,17619,25 34 35 37 43 46
+rare_random,687,HumanEval/105,cpp,True,1,20,6,6,2,10,1,0,1,0,0,18035,31 32 35 36 37 44
+feedback_neural,687,HumanEval/105,cpp,True,1,20,6,6,2,12,1,0,1,0,0,17567,34 35 37 46 47 49
+base,519,HumanEval/79,cpp,True,0,21,0,0,0,7,0,0,0,0,0,12101,
+low,519,HumanEval/79,cpp,True,0,21,1,1,0,7,0,0,0,0,0,12146,45
+cross,519,HumanEval/79,cpp,True,0,21,6,6,0,8,0,0,0,0,0,11934,28 30 34 39 40 45
+all,519,HumanEval/79,cpp,True,0,21,6,6,0,8,0,0,0,0,0,11934,28 30 34 39 40 45
+neural,519,HumanEval/79,cpp,True,0,21,2,2,0,7,0,0,0,0,0,12110,39 45
+neural_mean,519,HumanEval/79,cpp,True,0,21,3,3,0,6,0,0,0,0,0,12290,30 39 45
+feedback,519,HumanEval/79,cpp,True,0,21,6,6,0,8,0,0,0,0,0,11934,28 30 34 39 40 45
+feedback_gap,519,HumanEval/79,cpp,True,0,21,6,6,0,8,0,0,0,0,0,11934,28 30 34 39 40 45
+feedback_random,519,HumanEval/79,cpp,True,0,21,6,6,0,5,0,0,0,0,0,12638,27 29 30 31 37 45
+zero,519,HumanEval/79,cpp,True,0,21,6,6,0,8,0,0,0,0,0,11934,28 30 34 39 40 45
+zero_gap,519,HumanEval/79,cpp,True,0,21,6,6,0,8,0,0,0,0,0,11934,28 30 34 39 40 45
+zero_random,519,HumanEval/79,cpp,True,0,21,6,6,0,5,0,0,0,0,0,12638,27 29 30 31 37 45
+compiler,519,HumanEval/79,cpp,True,0,21,6,6,0,8,0,0,0,0,0,11934,28 30 34 39 40 45
+compiler_gap,519,HumanEval/79,cpp,True,0,21,6,6,0,8,0,0,0,0,0,11934,28 30 34 39 40 45
+compiler_random,519,HumanEval/79,cpp,True,0,21,6,6,0,5,0,0,0,0,0,12638,27 29 30 31 37 45
+rare,519,HumanEval/79,cpp,True,0,21,6,6,0,8,0,0,0,0,0,11934,28 30 34 39 40 45
+rare_gap,519,HumanEval/79,cpp,True,0,21,6,6,0,8,0,0,0,0,0,11934,28 30 34 39 40 45
+rare_random,519,HumanEval/79,cpp,True,0,21,6,6,0,5,0,0,0,0,0,12638,27 29 30 31 37 45
+feedback_neural,519,HumanEval/79,cpp,True,0,21,6,6,0,8,0,0,0,0,0,11934,28 30 34 39 40 45
+base,421,HumanEval/65,cpp,True,1,21,0,0,0,11,0,0,0,0,0,15763,
+low,421,HumanEval/65,cpp,True,1,21,10,7,1,14,1,0,1,1,0,15018,26 28 30 32 33 36 38 42 43 46
+cross,421,HumanEval/65,cpp,True,1,21,6,5,1,14,1,0,1,1,0,15472,30 32 33 36 38 42
+all,421,HumanEval/65,cpp,True,1,21,10,7,1,14,1,0,1,1,0,15018,26 28 30 32 33 36 38 42 43 46
+neural,421,HumanEval/65,cpp,True,1,21,10,7,1,14,1,0,1,1,0,15018,26 28 30 32 33 36 38 42 43 46
+neural_mean,421,HumanEval/65,cpp,True,1,21,10,7,1,14,1,0,1,1,0,15018,26 28 30 32 33 36 38 42 43 46
+feedback,421,HumanEval/65,cpp,True,1,21,10,7,1,14,1,0,1,1,0,15018,26 28 30 32 33 36 38 42 43 46
+feedback_gap,421,HumanEval/65,cpp,True,1,21,10,7,1,14,1,0,1,1,0,15018,26 28 30 32 33 36 38 42 43 46
+feedback_random,421,HumanEval/65,cpp,True,1,21,10,7,1,14,1,0,1,1,0,15018,26 28 30 32 33 36 38 42 43 46
+zero,421,HumanEval/65,cpp,True,1,21,10,7,1,14,1,0,1,1,0,15018,26 28 30 32 33 36 38 42 43 46
+zero_gap,421,HumanEval/65,cpp,True,1,21,10,7,1,14,1,0,1,1,0,15018,26 28 30 32 33 36 38 42 43 46
+zero_random,421,HumanEval/65,cpp,True,1,21,10,7,1,14,1,0,1,1,0,15018,26 28 30 32 33 36 38 42 43 46
+compiler,421,HumanEval/65,cpp,True,1,21,10,7,1,14,1,0,1,1,0,15018,26 28 30 32 33 36 38 42 43 46
+compiler_gap,421,HumanEval/65,cpp,True,1,21,10,7,1,14,1,0,1,1,0,15018,26 28 30 32 33 36 38 42 43 46
+compiler_random,421,HumanEval/65,cpp,True,1,21,10,7,1,14,1,0,1,1,0,15018,26 28 30 32 33 36 38 42 43 46
+rare,421,HumanEval/65,cpp,True,1,21,10,7,1,14,1,0,1,1,0,15018,26 28 30 32 33 36 38 42 43 46
+rare_gap,421,HumanEval/65,cpp,True,1,21,10,7,1,14,1,0,1,1,0,15018,26 28 30 32 33 36 38 42 43 46
+rare_random,421,HumanEval/65,cpp,True,1,21,10,7,1,14,1,0,1,1,0,15018,26 28 30 32 33 36 38 42 43 46
+feedback_neural,421,HumanEval/65,cpp,True,1,21,10,7,1,14,1,0,1,1,0,15018,26 28 30 32 33 36 38 42 43 46
+base,422,HumanEval/65,java,False,6,19,0,0,0,11,0,0,0,0,0,10176,
+low,422,HumanEval/65,java,False,6,19,10,7,0,9,0,0,0,0,0,10077,25 31 32 34 35 37 41 44 47 49
+cross,422,HumanEval/65,java,False,6,19,6,3,0,10,0,0,0,0,0,10093,32 34 35 41 44 47
+all,422,HumanEval/65,java,False,6,19,10,7,0,9,0,0,0,0,0,10077,25 31 32 34 35 37 41 44 47 49
+neural,422,HumanEval/65,java,False,6,19,10,7,0,9,0,0,0,0,0,10077,25 31 32 34 35 37 41 44 47 49
+neural_mean,422,HumanEval/65,java,False,6,19,10,7,0,9,0,0,0,0,0,10077,25 31 32 34 35 37 41 44 47 49
+feedback,422,HumanEval/65,java,False,6,19,10,7,0,9,0,0,0,0,0,10077,25 31 32 34 35 37 41 44 47 49
+feedback_gap,422,HumanEval/65,java,False,6,19,10,7,0,9,0,0,0,0,0,10077,25 31 32 34 35 37 41 44 47 49
+feedback_random,422,HumanEval/65,java,False,6,19,10,7,0,9,0,0,0,0,0,10077,25 31 32 34 35 37 41 44 47 49
+zero,422,HumanEval/65,java,False,6,19,10,7,0,9,0,0,0,0,0,10077,25 31 32 34 35 37 41 44 47 49
+zero_gap,422,HumanEval/65,java,False,6,19,10,7,0,9,0,0,0,0,0,10077,25 31 32 34 35 37 41 44 47 49
+zero_random,422,HumanEval/65,java,False,6,19,10,7,0,9,0,0,0,0,0,10077,25 31 32 34 35 37 41 44 47 49
+compiler,422,HumanEval/65,java,False,6,19,10,7,0,9,0,0,0,0,0,10077,25 31 32 34 35 37 41 44 47 49
+compiler_gap,422,HumanEval/65,java,False,6,19,10,7,0,9,0,0,0,0,0,10077,25 31 32 34 35 37 41 44 47 49
+compiler_random,422,HumanEval/65,java,False,6,19,10,7,0,9,0,0,0,0,0,10077,25 31 32 34 35 37 41 44 47 49
+rare,422,HumanEval/65,java,False,6,19,10,7,0,9,0,0,0,0,0,10077,25 31 32 34 35 37 41 44 47 49
+rare_gap,422,HumanEval/65,java,False,6,19,10,7,0,9,0,0,0,0,0,10077,25 31 32 34 35 37 41 44 47 49
+rare_random,422,HumanEval/65,java,False,6,19,10,7,0,9,0,0,0,0,0,10077,25 31 32 34 35 37 41 44 47 49
+feedback_neural,422,HumanEval/65,java,False,6,19,10,7,0,9,0,0,0,0,0,10077,25 31 32 34 35 37 41 44 47 49
+base,933,HumanEval/143,java,True,6,19,0,0,15,15,0,0,1,0,0,16179,
+low,933,HumanEval/143,java,True,6,19,5,4,13,13,0,2,1,0,0,16090,29 34 39 41 46
+cross,933,HumanEval/143,java,True,6,19,6,5,13,13,0,2,1,0,0,16093,29 32 34 39 41 46
+all,933,HumanEval/143,java,True,6,19,6,5,13,13,0,2,1,0,0,16093,29 32 34 39 41 46
+neural,933,HumanEval/143,java,True,6,19,5,4,13,13,0,2,1,0,0,16090,29 34 39 41 46
+neural_mean,933,HumanEval/143,java,True,6,19,6,5,13,13,0,2,1,0,0,16093,29 32 34 39 41 46
+feedback,933,HumanEval/143,java,True,6,19,5,4,13,13,0,2,1,0,0,16090,29 34 39 41 46
+feedback_gap,933,HumanEval/143,java,True,6,19,5,4,13,13,0,2,1,0,0,16090,29 34 39 41 46
+feedback_random,933,HumanEval/143,java,True,6,19,5,4,13,13,0,2,1,0,0,16090,29 34 39 41 46
+zero,933,HumanEval/143,java,True,6,19,5,4,13,13,0,2,1,0,0,16090,29 34 39 41 46
+zero_gap,933,HumanEval/143,java,True,6,19,5,4,13,13,0,2,1,0,0,16090,29 34 39 41 46
+zero_random,933,HumanEval/143,java,True,6,19,5,4,13,13,0,2,1,0,0,16090,29 34 39 41 46
+compiler,933,HumanEval/143,java,True,6,19,5,4,13,13,0,2,1,0,0,16090,29 34 39 41 46
+compiler_gap,933,HumanEval/143,java,True,6,19,5,4,13,13,0,2,1,0,0,16090,29 34 39 41 46
+compiler_random,933,HumanEval/143,java,True,6,19,5,4,13,13,0,2,1,0,0,16090,29 34 39 41 46
+rare,933,HumanEval/143,java,True,6,19,5,4,13,13,0,2,1,0,0,16090,29 34 39 41 46
+rare_gap,933,HumanEval/143,java,True,6,19,5,4,13,13,0,2,1,0,0,16090,29 34 39 41 46
+rare_random,933,HumanEval/143,java,True,6,19,5,4,13,13,0,2,1,0,0,16090,29 34 39 41 46
+feedback_neural,933,HumanEval/143,java,True,6,19,5,4,13,13,0,2,1,0,0,16090,29 34 39 41 46
+base,458,HumanEval/70,haskell,False,4,21,0,0,0,8,0,0,0,0,0,5459,
+low,458,HumanEval/70,haskell,False,4,21,5,4,0,9,0,0,0,0,0,5347,27 38 42 45 48
+cross,458,HumanEval/70,haskell,False,4,21,6,5,0,9,0,0,0,0,0,5175,27 36 38 42 45 48
+all,458,HumanEval/70,haskell,False,4,21,6,5,0,9,0,0,0,0,0,5175,27 36 38 42 45 48
+neural,458,HumanEval/70,haskell,False,4,21,5,4,0,9,0,0,0,0,0,5347,27 38 42 45 48
+neural_mean,458,HumanEval/70,haskell,False,4,21,5,4,0,9,0,0,0,0,0,5347,27 38 42 45 48
+feedback,458,HumanEval/70,haskell,False,4,21,6,5,0,9,0,0,0,0,0,5175,27 36 38 42 45 48
+feedback_gap,458,HumanEval/70,haskell,False,4,21,6,5,0,9,0,0,0,0,0,5175,27 36 38 42 45 48
+feedback_random,458,HumanEval/70,haskell,False,4,21,6,5,0,9,0,0,0,0,0,5175,27 36 38 42 45 48
+zero,458,HumanEval/70,haskell,False,4,21,5,4,0,9,0,0,0,0,0,5347,27 38 42 45 48
+zero_gap,458,HumanEval/70,haskell,False,4,21,5,4,0,9,0,0,0,0,0,5347,27 38 42 45 48
+zero_random,458,HumanEval/70,haskell,False,4,21,5,4,0,9,0,0,0,0,0,5347,27 38 42 45 48
+compiler,458,HumanEval/70,haskell,False,4,21,6,5,0,9,0,0,0,0,0,5175,27 36 38 42 45 48
+compiler_gap,458,HumanEval/70,haskell,False,4,21,6,5,0,9,0,0,0,0,0,5175,27 36 38 42 45 48
+compiler_random,458,HumanEval/70,haskell,False,4,21,6,5,0,9,0,0,0,0,0,5175,27 36 38 42 45 48
+rare,458,HumanEval/70,haskell,False,4,21,6,5,0,9,0,0,0,0,0,5175,27 36 38 42 45 48
+rare_gap,458,HumanEval/70,haskell,False,4,21,6,5,0,9,0,0,0,0,0,5175,27 36 38 42 45 48
+rare_random,458,HumanEval/70,haskell,False,4,21,6,5,0,9,0,0,0,0,0,5175,27 36 38 42 45 48
+feedback_neural,458,HumanEval/70,haskell,False,4,21,6,5,0,9,0,0,0,0,0,5175,27 36 38 42 45 48
+base,304,HumanEval/47,haskell,False,0,25,0,0,0,0,0,0,0,0,0,3664,
+low,304,HumanEval/47,haskell,False,0,25,8,7,0,0,0,0,0,0,0,3654,28 30 32 34 37 39 42 43
+cross,304,HumanEval/47,haskell,False,0,25,6,5,0,0,0,0,0,0,0,3649,28 30 32 37 42 43
+all,304,HumanEval/47,haskell,False,0,25,8,7,0,0,0,0,0,0,0,3654,28 30 32 34 37 39 42 43
+neural,304,HumanEval/47,haskell,False,0,25,8,7,0,0,0,0,0,0,0,3654,28 30 32 34 37 39 42 43
+neural_mean,304,HumanEval/47,haskell,False,0,25,8,7,0,0,0,0,0,0,0,3654,28 30 32 34 37 39 42 43
+feedback,304,HumanEval/47,haskell,False,0,25,8,7,0,0,0,0,0,0,0,3654,28 30 32 34 37 39 42 43
+feedback_gap,304,HumanEval/47,haskell,False,0,25,8,7,0,0,0,0,0,0,0,3654,28 30 32 34 37 39 42 43
+feedback_random,304,HumanEval/47,haskell,False,0,25,8,7,0,0,0,0,0,0,0,3654,28 30 32 34 37 39 42 43
+zero,304,HumanEval/47,haskell,False,0,25,8,7,0,0,0,0,0,0,0,3654,28 30 32 34 37 39 42 43
+zero_gap,304,HumanEval/47,haskell,False,0,25,8,7,0,0,0,0,0,0,0,3654,28 30 32 34 37 39 42 43
+zero_random,304,HumanEval/47,haskell,False,0,25,8,7,0,0,0,0,0,0,0,3654,28 30 32 34 37 39 42 43
+compiler,304,HumanEval/47,haskell,False,0,25,8,7,0,0,0,0,0,0,0,3654,28 30 32 34 37 39 42 43
+compiler_gap,304,HumanEval/47,haskell,False,0,25,8,7,0,0,0,0,0,0,0,3654,28 30 32 34 37 39 42 43
+compiler_random,304,HumanEval/47,haskell,False,0,25,8,7,0,0,0,0,0,0,0,3654,28 30 32 34 37 39 42 43
+rare,304,HumanEval/47,haskell,False,0,25,8,7,0,0,0,0,0,0,0,3654,28 30 32 34 37 39 42 43
+rare_gap,304,HumanEval/47,haskell,False,0,25,8,7,0,0,0,0,0,0,0,3654,28 30 32 34 37 39 42 43
+rare_random,304,HumanEval/47,haskell,False,0,25,8,7,0,0,0,0,0,0,0,3654,28 30 32 34 37 39 42 43
+feedback_neural,304,HumanEval/47,haskell,False,0,25,8,7,0,0,0,0,0,0,0,3654,28 30 32 34 37 39 42 43
+base,934,HumanEval/143,haskell,False,0,25,0,0,0,0,0,0,0,0,0,9207,
+low,934,HumanEval/143,haskell,False,0,25,12,10,0,0,0,0,0,0,0,10429,28 33 34 35 38 39 40 43 44 45 46 49
+cross,934,HumanEval/143,haskell,False,0,25,6,6,0,0,0,0,0,0,0,9801,25 34 39 43 46 49
+all,934,HumanEval/143,haskell,False,0,25,12,10,0,0,0,0,0,0,0,10429,28 33 34 35 38 39 40 43 44 45 46 49
+neural,934,HumanEval/143,haskell,False,0,25,12,10,0,0,0,0,0,0,0,10429,28 33 34 35 38 39 40 43 44 45 46 49
+neural_mean,934,HumanEval/143,haskell,False,0,25,12,10,0,0,0,0,0,0,0,10429,28 33 34 35 38 39 40 43 44 45 46 49
+feedback,934,HumanEval/143,haskell,False,0,25,12,10,0,0,0,0,0,0,0,10429,28 33 34 35 38 39 40 43 44 45 46 49
+feedback_gap,934,HumanEval/143,haskell,False,0,25,12,10,0,0,0,0,0,0,0,10429,28 33 34 35 38 39 40 43 44 45 46 49
+feedback_random,934,HumanEval/143,haskell,False,0,25,12,10,0,0,0,0,0,0,0,10429,28 33 34 35 38 39 40 43 44 45 46 49
+zero,934,HumanEval/143,haskell,False,0,25,12,10,0,0,0,0,0,0,0,10429,28 33 34 35 38 39 40 43 44 45 46 49
+zero_gap,934,HumanEval/143,haskell,False,0,25,12,10,0,0,0,0,0,0,0,10429,28 33 34 35 38 39 40 43 44 45 46 49
+zero_random,934,HumanEval/143,haskell,False,0,25,12,10,0,0,0,0,0,0,0,10429,28 33 34 35 38 39 40 43 44 45 46 49
+compiler,934,HumanEval/143,haskell,False,0,25,12,10,0,0,0,0,0,0,0,10429,28 33 34 35 38 39 40 43 44 45 46 49
+compiler_gap,934,HumanEval/143,haskell,False,0,25,12,10,0,0,0,0,0,0,0,10429,28 33 34 35 38 39 40 43 44 45 46 49
+compiler_random,934,HumanEval/143,haskell,False,0,25,12,10,0,0,0,0,0,0,0,10429,28 33 34 35 38 39 40 43 44 45 46 49
+rare,934,HumanEval/143,haskell,False,0,25,12,10,0,0,0,0,0,0,0,10429,28 33 34 35 38 39 40 43 44 45 46 49
+rare_gap,934,HumanEval/143,haskell,False,0,25,12,10,0,0,0,0,0,0,0,10429,28 33 34 35 38 39 40 43 44 45 46 49
+rare_random,934,HumanEval/143,haskell,False,0,25,12,10,0,0,0,0,0,0,0,10429,28 33 34 35 38 39 40 43 44 45 46 49
+feedback_neural,934,HumanEval/143,haskell,False,0,25,12,10,0,0,0,0,0,0,0,10429,28 33 34 35 38 39 40 43 44 45 46 49
+base,283,HumanEval/44,haskell,True,1,19,0,0,1,11,0,0,1,0,0,8532,
+low,283,HumanEval/44,haskell,True,1,19,12,11,2,10,1,0,1,0,0,8985,25 29 30 36 37 40 41 42 46 47 48 49
+cross,283,HumanEval/44,haskell,True,1,19,6,6,2,13,1,0,1,0,0,8784,25 30 46 47 48 49
+all,283,HumanEval/44,haskell,True,1,19,12,11,2,10,1,0,1,0,0,8985,25 29 30 36 37 40 41 42 46 47 48 49
+neural,283,HumanEval/44,haskell,True,1,19,12,11,2,10,1,0,1,0,0,8985,25 29 30 36 37 40 41 42 46 47 48 49
+neural_mean,283,HumanEval/44,haskell,True,1,19,12,11,2,10,1,0,1,0,0,8985,25 29 30 36 37 40 41 42 46 47 48 49
+feedback,283,HumanEval/44,haskell,True,1,19,12,11,2,10,1,0,1,0,0,8985,25 29 30 36 37 40 41 42 46 47 48 49
+feedback_gap,283,HumanEval/44,haskell,True,1,19,12,11,2,10,1,0,1,0,0,8985,25 29 30 36 37 40 41 42 46 47 48 49
+feedback_random,283,HumanEval/44,haskell,True,1,19,12,11,2,10,1,0,1,0,0,8985,25 29 30 36 37 40 41 42 46 47 48 49
+zero,283,HumanEval/44,haskell,True,1,19,12,11,2,10,1,0,1,0,0,8985,25 29 30 36 37 40 41 42 46 47 48 49
+zero_gap,283,HumanEval/44,haskell,True,1,19,12,11,2,10,1,0,1,0,0,8985,25 29 30 36 37 40 41 42 46 47 48 49
+zero_random,283,HumanEval/44,haskell,True,1,19,12,11,2,10,1,0,1,0,0,8985,25 29 30 36 37 40 41 42 46 47 48 49
+compiler,283,HumanEval/44,haskell,True,1,19,12,11,2,10,1,0,1,0,0,8985,25 29 30 36 37 40 41 42 46 47 48 49
+compiler_gap,283,HumanEval/44,haskell,True,1,19,12,11,2,10,1,0,1,0,0,8985,25 29 30 36 37 40 41 42 46 47 48 49
+compiler_random,283,HumanEval/44,haskell,True,1,19,12,11,2,10,1,0,1,0,0,8985,25 29 30 36 37 40 41 42 46 47 48 49
+rare,283,HumanEval/44,haskell,True,1,19,12,11,2,10,1,0,1,0,0,8985,25 29 30 36 37 40 41 42 46 47 48 49
+rare_gap,283,HumanEval/44,haskell,True,1,19,12,11,2,10,1,0,1,0,0,8985,25 29 30 36 37 40 41 42 46 47 48 49
+rare_random,283,HumanEval/44,haskell,True,1,19,12,11,2,10,1,0,1,0,0,8985,25 29 30 36 37 40 41 42 46 47 48 49
+feedback_neural,283,HumanEval/44,haskell,True,1,19,12,11,2,10,1,0,1,0,0,8985,25 29 30 36 37 40 41 42 46 47 48 49
+base,808,HumanEval/122,haskell,True,1,14,0,0,2,23,0,0,1,0,0,6804,
+low,808,HumanEval/122,haskell,True,1,14,10,4,2,23,0,0,1,0,0,6800,27 31 33 37 38 39 43 45 46 49
+cross,808,HumanEval/122,haskell,True,1,14,6,1,2,23,0,0,1,0,0,6803,31 38 39 45 46 49
+all,808,HumanEval/122,haskell,True,1,14,10,4,2,23,0,0,1,0,0,6800,27 31 33 37 38 39 43 45 46 49
+neural,808,HumanEval/122,haskell,True,1,14,10,4,2,23,0,0,1,0,0,6800,27 31 33 37 38 39 43 45 46 49
+neural_mean,808,HumanEval/122,haskell,True,1,14,10,4,2,23,0,0,1,0,0,6800,27 31 33 37 38 39 43 45 46 49
+feedback,808,HumanEval/122,haskell,True,1,14,10,4,2,23,0,0,1,0,0,6800,27 31 33 37 38 39 43 45 46 49
+feedback_gap,808,HumanEval/122,haskell,True,1,14,10,4,2,23,0,0,1,0,0,6800,27 31 33 37 38 39 43 45 46 49
+feedback_random,808,HumanEval/122,haskell,True,1,14,10,4,2,23,0,0,1,0,0,6800,27 31 33 37 38 39 43 45 46 49
+zero,808,HumanEval/122,haskell,True,1,14,10,4,2,23,0,0,1,0,0,6800,27 31 33 37 38 39 43 45 46 49
+zero_gap,808,HumanEval/122,haskell,True,1,14,10,4,2,23,0,0,1,0,0,6800,27 31 33 37 38 39 43 45 46 49
+zero_random,808,HumanEval/122,haskell,True,1,14,10,4,2,23,0,0,1,0,0,6800,27 31 33 37 38 39 43 45 46 49
+compiler,808,HumanEval/122,haskell,True,1,14,10,4,2,23,0,0,1,0,0,6800,27 31 33 37 38 39 43 45 46 49
+compiler_gap,808,HumanEval/122,haskell,True,1,14,10,4,2,23,0,0,1,0,0,6800,27 31 33 37 38 39 43 45 46 49
+compiler_random,808,HumanEval/122,haskell,True,1,14,10,4,2,23,0,0,1,0,0,6800,27 31 33 37 38 39 43 45 46 49
+rare,808,HumanEval/122,haskell,True,1,14,10,4,2,23,0,0,1,0,0,6800,27 31 33 37 38 39 43 45 46 49
+rare_gap,808,HumanEval/122,haskell,True,1,14,10,4,2,23,0,0,1,0,0,6800,27 31 33 37 38 39 43 45 46 49
+rare_random,808,HumanEval/122,haskell,True,1,14,10,4,2,23,0,0,1,0,0,6800,27 31 33 37 38 39 43 45 46 49
+feedback_neural,808,HumanEval/122,haskell,True,1,14,10,4,2,23,0,0,1,0,0,6800,27 31 33 37 38 39 43 45 46 49
+base,430,HumanEval/66,haskell,True,1,23,0,0,1,4,0,0,1,0,0,4246,
+low,430,HumanEval/66,haskell,True,1,23,2,2,1,4,0,0,1,0,0,4248,33 45
+cross,430,HumanEval/66,haskell,True,1,23,6,6,1,4,0,0,1,0,0,4123,32 33 39 44 45 49
+all,430,HumanEval/66,haskell,True,1,23,6,6,1,4,0,0,1,0,0,4123,32 33 39 44 45 49
+neural,430,HumanEval/66,haskell,True,1,23,3,3,1,4,0,0,1,0,0,4126,32 33 45
+neural_mean,430,HumanEval/66,haskell,True,1,23,3,3,1,4,0,0,1,0,0,4126,32 33 45
+feedback,430,HumanEval/66,haskell,True,1,23,6,6,1,4,0,0,1,0,0,4123,32 33 39 44 45 49
+feedback_gap,430,HumanEval/66,haskell,True,1,23,6,6,1,4,0,0,1,0,0,4244,33 39 40 44 45 49
+feedback_random,430,HumanEval/66,haskell,True,1,23,6,6,1,4,0,0,1,0,0,4251,33 37 39 40 44 45
+zero,430,HumanEval/66,haskell,True,1,23,2,2,1,4,0,0,1,0,0,4248,33 45
+zero_gap,430,HumanEval/66,haskell,True,1,23,2,2,1,4,0,0,1,0,0,4248,33 45
+zero_random,430,HumanEval/66,haskell,True,1,23,2,2,1,4,0,0,1,0,0,4248,33 45
+compiler,430,HumanEval/66,haskell,True,1,23,6,6,1,4,0,0,1,0,0,4123,32 33 39 44 45 49
+compiler_gap,430,HumanEval/66,haskell,True,1,23,6,6,1,4,0,0,1,0,0,4244,33 39 40 44 45 49
+compiler_random,430,HumanEval/66,haskell,True,1,23,6,6,1,4,0,0,1,0,0,4251,33 37 39 40 44 45
+rare,430,HumanEval/66,haskell,True,1,23,6,6,1,4,0,0,1,0,0,4123,32 33 39 44 45 49
+rare_gap,430,HumanEval/66,haskell,True,1,23,6,6,1,4,0,0,1,0,0,4244,33 39 40 44 45 49
+rare_random,430,HumanEval/66,haskell,True,1,23,6,6,1,4,0,0,1,0,0,4251,33 37 39 40 44 45
+feedback_neural,430,HumanEval/66,haskell,True,1,23,6,6,1,4,0,0,1,0,0,4123,32 33 39 44 45 49
+base,276,HumanEval/43,haskell,True,0,23,0,0,0,4,0,0,0,0,0,5931,
+low,276,HumanEval/43,haskell,True,0,23,12,7,0,4,0,0,0,0,0,5581,29 30 31 35 36 37 38 41 42 43 44 49
+cross,276,HumanEval/43,haskell,True,0,23,6,5,0,4,0,0,0,0,0,5586,29 30 37 38 41 44
+all,276,HumanEval/43,haskell,True,0,23,12,7,0,4,0,0,0,0,0,5581,29 30 31 35 36 37 38 41 42 43 44 49
+neural,276,HumanEval/43,haskell,True,0,23,12,7,0,4,0,0,0,0,0,5581,29 30 31 35 36 37 38 41 42 43 44 49
+neural_mean,276,HumanEval/43,haskell,True,0,23,12,7,0,4,0,0,0,0,0,5581,29 30 31 35 36 37 38 41 42 43 44 49
+feedback,276,HumanEval/43,haskell,True,0,23,12,7,0,4,0,0,0,0,0,5581,29 30 31 35 36 37 38 41 42 43 44 49
+feedback_gap,276,HumanEval/43,haskell,True,0,23,12,7,0,4,0,0,0,0,0,5581,29 30 31 35 36 37 38 41 42 43 44 49
+feedback_random,276,HumanEval/43,haskell,True,0,23,12,7,0,4,0,0,0,0,0,5581,29 30 31 35 36 37 38 41 42 43 44 49
+zero,276,HumanEval/43,haskell,True,0,23,12,7,0,4,0,0,0,0,0,5581,29 30 31 35 36 37 38 41 42 43 44 49
+zero_gap,276,HumanEval/43,haskell,True,0,23,12,7,0,4,0,0,0,0,0,5581,29 30 31 35 36 37 38 41 42 43 44 49
+zero_random,276,HumanEval/43,haskell,True,0,23,12,7,0,4,0,0,0,0,0,5581,29 30 31 35 36 37 38 41 42 43 44 49
+compiler,276,HumanEval/43,haskell,True,0,23,12,7,0,4,0,0,0,0,0,5581,29 30 31 35 36 37 38 41 42 43 44 49
+compiler_gap,276,HumanEval/43,haskell,True,0,23,12,7,0,4,0,0,0,0,0,5581,29 30 31 35 36 37 38 41 42 43 44 49
+compiler_random,276,HumanEval/43,haskell,True,0,23,12,7,0,4,0,0,0,0,0,5581,29 30 31 35 36 37 38 41 42 43 44 49
+rare,276,HumanEval/43,haskell,True,0,23,12,7,0,4,0,0,0,0,0,5581,29 30 31 35 36 37 38 41 42 43 44 49
+rare_gap,276,HumanEval/43,haskell,True,0,23,12,7,0,4,0,0,0,0,0,5581,29 30 31 35 36 37 38 41 42 43 44 49
+rare_random,276,HumanEval/43,haskell,True,0,23,12,7,0,4,0,0,0,0,0,5581,29 30 31 35 36 37 38 41 42 43 44 49
+feedback_neural,276,HumanEval/43,haskell,True,0,23,12,7,0,4,0,0,0,0,0,5581,29 30 31 35 36 37 38 41 42 43 44 49
+base,561,HumanEval/85,cpp,True,4,6,0,0,9,36,0,0,1,0,0,8332,
+low,561,HumanEval/85,cpp,True,4,6,0,0,9,36,0,0,1,0,0,8332,
+cross,561,HumanEval/85,cpp,True,4,6,6,6,10,38,2,1,1,0,0,8066,30 34 36 40 42 48
+all,561,HumanEval/85,cpp,True,4,6,6,6,10,38,2,1,1,0,0,8066,30 34 36 40 42 48
+neural,561,HumanEval/85,cpp,True,4,6,1,1,9,36,0,0,1,0,0,8371,48
+neural_mean,561,HumanEval/85,cpp,True,4,6,3,3,9,37,0,0,1,0,0,8276,34 36 48
+feedback,561,HumanEval/85,cpp,True,4,6,0,0,9,36,0,0,1,0,0,8332,
+feedback_gap,561,HumanEval/85,cpp,True,4,6,0,0,9,36,0,0,1,0,0,8332,
+feedback_random,561,HumanEval/85,cpp,True,4,6,0,0,9,36,0,0,1,0,0,8332,
+zero,561,HumanEval/85,cpp,True,4,6,0,0,9,36,0,0,1,0,0,8332,
+zero_gap,561,HumanEval/85,cpp,True,4,6,0,0,9,36,0,0,1,0,0,8332,
+zero_random,561,HumanEval/85,cpp,True,4,6,0,0,9,36,0,0,1,0,0,8332,
+compiler,561,HumanEval/85,cpp,True,4,6,0,0,9,36,0,0,1,0,0,8332,
+compiler_gap,561,HumanEval/85,cpp,True,4,6,0,0,9,36,0,0,1,0,0,8332,
+compiler_random,561,HumanEval/85,cpp,True,4,6,0,0,9,36,0,0,1,0,0,8332,
+rare,561,HumanEval/85,cpp,True,4,6,0,0,9,36,0,0,1,0,0,8332,
+rare_gap,561,HumanEval/85,cpp,True,4,6,0,0,9,36,0,0,1,0,0,8332,
+rare_random,561,HumanEval/85,cpp,True,4,6,0,0,9,36,0,0,1,0,0,8332,
+feedback_neural,561,HumanEval/85,cpp,True,4,6,1,1,9,36,0,0,1,0,0,8371,48
+base,673,HumanEval/102,cpp,True,8,13,0,0,16,29,0,0,1,0,0,9748,
+low,673,HumanEval/102,cpp,True,8,13,4,3,15,29,0,1,1,0,0,9977,36 38 42 44
+cross,673,HumanEval/102,cpp,True,8,13,6,5,14,29,0,2,1,0,0,10161,30 36 38 42 44 48
+all,673,HumanEval/102,cpp,True,8,13,6,5,14,29,0,2,1,0,0,10161,30 36 38 42 44 48
+neural,673,HumanEval/102,cpp,True,8,13,4,3,15,29,0,1,1,0,0,9977,36 38 42 44
+neural_mean,673,HumanEval/102,cpp,True,8,13,4,3,15,29,0,1,1,0,0,9977,36 38 42 44
+feedback,673,HumanEval/102,cpp,True,8,13,4,3,15,29,0,1,1,0,0,9977,36 38 42 44
+feedback_gap,673,HumanEval/102,cpp,True,8,13,4,3,15,29,0,1,1,0,0,9977,36 38 42 44
+feedback_random,673,HumanEval/102,cpp,True,8,13,4,3,15,29,0,1,1,0,0,9977,36 38 42 44
+zero,673,HumanEval/102,cpp,True,8,13,4,3,15,29,0,1,1,0,0,9977,36 38 42 44
+zero_gap,673,HumanEval/102,cpp,True,8,13,4,3,15,29,0,1,1,0,0,9977,36 38 42 44
+zero_random,673,HumanEval/102,cpp,True,8,13,4,3,15,29,0,1,1,0,0,9977,36 38 42 44
+compiler,673,HumanEval/102,cpp,True,8,13,4,3,15,29,0,1,1,0,0,9977,36 38 42 44
+compiler_gap,673,HumanEval/102,cpp,True,8,13,4,3,15,29,0,1,1,0,0,9977,36 38 42 44
+compiler_random,673,HumanEval/102,cpp,True,8,13,4,3,15,29,0,1,1,0,0,9977,36 38 42 44
+rare,673,HumanEval/102,cpp,True,8,13,4,3,15,29,0,1,1,0,0,9977,36 38 42 44
+rare_gap,673,HumanEval/102,cpp,True,8,13,4,3,15,29,0,1,1,0,0,9977,36 38 42 44
+rare_random,673,HumanEval/102,cpp,True,8,13,4,3,15,29,0,1,1,0,0,9977,36 38 42 44
+feedback_neural,673,HumanEval/102,cpp,True,8,13,4,3,15,29,0,1,1,0,0,9977,36 38 42 44
+base,456,HumanEval/70,cpp,True,3,10,0,0,3,32,0,0,1,0,0,11801,
+low,456,HumanEval/70,cpp,True,3,10,4,1,3,33,0,0,1,0,0,11613,40 43 47 49
+cross,456,HumanEval/70,cpp,True,3,10,6,3,3,32,0,0,1,0,0,11794,27 39 40 43 47 49
+all,456,HumanEval/70,cpp,True,3,10,6,3,3,32,0,0,1,0,0,11794,27 39 40 43 47 49
+neural,456,HumanEval/70,cpp,True,3,10,5,2,3,33,0,0,1,0,0,11612,39 40 43 47 49
+neural_mean,456,HumanEval/70,cpp,True,3,10,5,2,3,33,0,0,1,0,0,11612,39 40 43 47 49
+feedback,456,HumanEval/70,cpp,True,3,10,4,1,3,33,0,0,1,0,0,11613,40 43 47 49
+feedback_gap,456,HumanEval/70,cpp,True,3,10,4,1,3,33,0,0,1,0,0,11613,40 43 47 49
+feedback_random,456,HumanEval/70,cpp,True,3,10,4,1,3,33,0,0,1,0,0,11613,40 43 47 49
+zero,456,HumanEval/70,cpp,True,3,10,4,1,3,33,0,0,1,0,0,11613,40 43 47 49
+zero_gap,456,HumanEval/70,cpp,True,3,10,4,1,3,33,0,0,1,0,0,11613,40 43 47 49
+zero_random,456,HumanEval/70,cpp,True,3,10,4,1,3,33,0,0,1,0,0,11613,40 43 47 49
+compiler,456,HumanEval/70,cpp,True,3,10,4,1,3,33,0,0,1,0,0,11613,40 43 47 49
+compiler_gap,456,HumanEval/70,cpp,True,3,10,4,1,3,33,0,0,1,0,0,11613,40 43 47 49
+compiler_random,456,HumanEval/70,cpp,True,3,10,4,1,3,33,0,0,1,0,0,11613,40 43 47 49
+rare,456,HumanEval/70,cpp,True,3,10,4,1,3,33,0,0,1,0,0,11613,40 43 47 49
+rare_gap,456,HumanEval/70,cpp,True,3,10,4,1,3,33,0,0,1,0,0,11613,40 43 47 49
+rare_random,456,HumanEval/70,cpp,True,3,10,4,1,3,33,0,0,1,0,0,11613,40 43 47 49
+feedback_neural,456,HumanEval/70,cpp,True,3,10,5,2,3,33,0,0,1,0,0,11612,39 40 43 47 49
+base,302,HumanEval/47,cpp,True,15,8,0,0,30,33,0,0,1,0,0,10506,
+low,302,HumanEval/47,cpp,True,15,8,9,9,32,35,3,1,1,0,0,10348,26 27 30 32 38 40 42 44 48
+cross,302,HumanEval/47,cpp,True,15,8,6,6,30,33,1,1,1,0,0,10584,27 28 32 40 42 44
+all,302,HumanEval/47,cpp,True,15,8,10,10,32,35,3,1,1,0,0,10360,26 27 28 30 32 38 40 42 44 48
+neural,302,HumanEval/47,cpp,True,15,8,10,10,32,35,3,1,1,0,0,10360,26 27 28 30 32 38 40 42 44 48
+neural_mean,302,HumanEval/47,cpp,True,15,8,10,10,32,35,3,1,1,0,0,10360,26 27 28 30 32 38 40 42 44 48
+feedback,302,HumanEval/47,cpp,True,15,8,9,9,32,35,3,1,1,0,0,10348,26 27 30 32 38 40 42 44 48
+feedback_gap,302,HumanEval/47,cpp,True,15,8,9,9,32,35,3,1,1,0,0,10348,26 27 30 32 38 40 42 44 48
+feedback_random,302,HumanEval/47,cpp,True,15,8,9,9,32,35,3,1,1,0,0,10348,26 27 30 32 38 40 42 44 48
+zero,302,HumanEval/47,cpp,True,15,8,9,9,32,35,3,1,1,0,0,10348,26 27 30 32 38 40 42 44 48
+zero_gap,302,HumanEval/47,cpp,True,15,8,9,9,32,35,3,1,1,0,0,10348,26 27 30 32 38 40 42 44 48
+zero_random,302,HumanEval/47,cpp,True,15,8,9,9,32,35,3,1,1,0,0,10348,26 27 30 32 38 40 42 44 48
+compiler,302,HumanEval/47,cpp,True,15,8,9,9,32,35,3,1,1,0,0,10348,26 27 30 32 38 40 42 44 48
+compiler_gap,302,HumanEval/47,cpp,True,15,8,9,9,32,35,3,1,1,0,0,10348,26 27 30 32 38 40 42 44 48
+compiler_random,302,HumanEval/47,cpp,True,15,8,9,9,32,35,3,1,1,0,0,10348,26 27 30 32 38 40 42 44 48
+rare,302,HumanEval/47,cpp,True,15,8,9,9,32,35,3,1,1,0,0,10348,26 27 30 32 38 40 42 44 48
+rare_gap,302,HumanEval/47,cpp,True,15,8,9,9,32,35,3,1,1,0,0,10348,26 27 30 32 38 40 42 44 48
+rare_random,302,HumanEval/47,cpp,True,15,8,9,9,32,35,3,1,1,0,0,10348,26 27 30 32 38 40 42 44 48
+feedback_neural,302,HumanEval/47,cpp,True,15,8,10,10,32,35,3,1,1,0,0,10360,26 27 28 30 32 38 40 42 44 48
+base,958,HumanEval/146,rust,True,0,25,0,0,0,0,0,0,0,0,0,16524,
+low,958,HumanEval/146,rust,True,0,25,0,0,0,0,0,0,0,0,0,16524,
+cross,958,HumanEval/146,rust,True,0,25,6,6,1,1,1,0,1,1,0,16612,26 32 39 40 44 46
+all,958,HumanEval/146,rust,True,0,25,6,6,1,1,1,0,1,1,0,16612,26 32 39 40 44 46
+neural,958,HumanEval/146,rust,True,0,25,0,0,0,0,0,0,0,0,0,16524,
+neural_mean,958,HumanEval/146,rust,True,0,25,6,6,1,1,1,0,1,1,0,16612,26 32 39 40 44 46
+feedback,958,HumanEval/146,rust,True,0,25,6,6,1,1,1,0,1,1,0,16612,26 32 39 40 44 46
+feedback_gap,958,HumanEval/146,rust,True,0,25,6,6,1,1,1,0,1,1,0,16612,26 32 39 40 44 46
+feedback_random,958,HumanEval/146,rust,True,0,25,6,6,1,1,1,0,1,1,0,16153,29 32 34 43 45 49
+zero,958,HumanEval/146,rust,True,0,25,6,6,1,1,1,0,1,1,0,16612,26 32 39 40 44 46
+zero_gap,958,HumanEval/146,rust,True,0,25,6,6,1,1,1,0,1,1,0,16612,26 32 39 40 44 46
+zero_random,958,HumanEval/146,rust,True,0,25,6,6,1,1,1,0,1,1,0,16153,29 32 34 43 45 49
+compiler,958,HumanEval/146,rust,True,0,25,6,6,1,1,1,0,1,1,0,16612,26 32 39 40 44 46
+compiler_gap,958,HumanEval/146,rust,True,0,25,6,6,1,1,1,0,1,1,0,16612,26 32 39 40 44 46
+compiler_random,958,HumanEval/146,rust,True,0,25,6,6,1,1,1,0,1,1,0,16153,29 32 34 43 45 49
+rare,958,HumanEval/146,rust,True,0,25,6,6,1,1,1,0,1,1,0,16612,26 32 39 40 44 46
+rare_gap,958,HumanEval/146,rust,True,0,25,6,6,1,1,1,0,1,1,0,16612,26 32 39 40 44 46
+rare_random,958,HumanEval/146,rust,True,0,25,6,6,1,1,1,0,1,1,0,16153,29 32 34 43 45 49
+feedback_neural,958,HumanEval/146,rust,True,0,25,6,6,1,1,1,0,1,1,0,16612,26 32 39 40 44 46
+base,762,HumanEval/115,rust,True,0,24,0,0,0,6,0,0,0,0,0,17492,
+low,762,HumanEval/115,rust,True,0,24,8,4,1,7,1,0,1,1,0,17511,30 32 33 36 39 44 45 48
+cross,762,HumanEval/115,rust,True,0,24,6,3,1,7,1,0,1,1,0,17427,30 32 33 36 39 48
+all,762,HumanEval/115,rust,True,0,24,8,4,1,7,1,0,1,1,0,17511,30 32 33 36 39 44 45 48
+neural,762,HumanEval/115,rust,True,0,24,8,4,1,7,1,0,1,1,0,17511,30 32 33 36 39 44 45 48
+neural_mean,762,HumanEval/115,rust,True,0,24,8,4,1,7,1,0,1,1,0,17511,30 32 33 36 39 44 45 48
+feedback,762,HumanEval/115,rust,True,0,24,8,4,1,7,1,0,1,1,0,17511,30 32 33 36 39 44 45 48
+feedback_gap,762,HumanEval/115,rust,True,0,24,8,4,1,7,1,0,1,1,0,17511,30 32 33 36 39 44 45 48
+feedback_random,762,HumanEval/115,rust,True,0,24,8,4,1,7,1,0,1,1,0,17511,30 32 33 36 39 44 45 48
+zero,762,HumanEval/115,rust,True,0,24,8,4,1,7,1,0,1,1,0,17511,30 32 33 36 39 44 45 48
+zero_gap,762,HumanEval/115,rust,True,0,24,8,4,1,7,1,0,1,1,0,17511,30 32 33 36 39 44 45 48
+zero_random,762,HumanEval/115,rust,True,0,24,8,4,1,7,1,0,1,1,0,17511,30 32 33 36 39 44 45 48
+compiler,762,HumanEval/115,rust,True,0,24,8,4,1,7,1,0,1,1,0,17511,30 32 33 36 39 44 45 48
+compiler_gap,762,HumanEval/115,rust,True,0,24,8,4,1,7,1,0,1,1,0,17511,30 32 33 36 39 44 45 48
+compiler_random,762,HumanEval/115,rust,True,0,24,8,4,1,7,1,0,1,1,0,17511,30 32 33 36 39 44 45 48
+rare,762,HumanEval/115,rust,True,0,24,8,4,1,7,1,0,1,1,0,17511,30 32 33 36 39 44 45 48
+rare_gap,762,HumanEval/115,rust,True,0,24,8,4,1,7,1,0,1,1,0,17511,30 32 33 36 39 44 45 48
+rare_random,762,HumanEval/115,rust,True,0,24,8,4,1,7,1,0,1,1,0,17511,30 32 33 36 39 44 45 48
+feedback_neural,762,HumanEval/115,rust,True,0,24,8,4,1,7,1,0,1,1,0,17511,30 32 33 36 39 44 45 48
+base,601,HumanEval/91,rust,True,3,22,0,0,0,6,0,0,0,0,0,12182,
+low,601,HumanEval/91,rust,True,3,22,12,8,0,10,0,0,0,0,0,12094,25 30 31 34 35 36 41 42 43 46 48 49
+cross,601,HumanEval/91,rust,True,3,22,6,3,0,8,0,0,0,0,0,12138,25 34 35 41 43 49
+all,601,HumanEval/91,rust,True,3,22,12,8,0,10,0,0,0,0,0,12094,25 30 31 34 35 36 41 42 43 46 48 49
+neural,601,HumanEval/91,rust,True,3,22,12,8,0,10,0,0,0,0,0,12094,25 30 31 34 35 36 41 42 43 46 48 49
+neural_mean,601,HumanEval/91,rust,True,3,22,12,8,0,10,0,0,0,0,0,12094,25 30 31 34 35 36 41 42 43 46 48 49
+feedback,601,HumanEval/91,rust,True,3,22,12,8,0,10,0,0,0,0,0,12094,25 30 31 34 35 36 41 42 43 46 48 49
+feedback_gap,601,HumanEval/91,rust,True,3,22,12,8,0,10,0,0,0,0,0,12094,25 30 31 34 35 36 41 42 43 46 48 49
+feedback_random,601,HumanEval/91,rust,True,3,22,12,8,0,10,0,0,0,0,0,12094,25 30 31 34 35 36 41 42 43 46 48 49
+zero,601,HumanEval/91,rust,True,3,22,12,8,0,10,0,0,0,0,0,12094,25 30 31 34 35 36 41 42 43 46 48 49
+zero_gap,601,HumanEval/91,rust,True,3,22,12,8,0,10,0,0,0,0,0,12094,25 30 31 34 35 36 41 42 43 46 48 49
+zero_random,601,HumanEval/91,rust,True,3,22,12,8,0,10,0,0,0,0,0,12094,25 30 31 34 35 36 41 42 43 46 48 49
+compiler,601,HumanEval/91,rust,True,3,22,12,8,0,10,0,0,0,0,0,12094,25 30 31 34 35 36 41 42 43 46 48 49
+compiler_gap,601,HumanEval/91,rust,True,3,22,12,8,0,10,0,0,0,0,0,12094,25 30 31 34 35 36 41 42 43 46 48 49
+compiler_random,601,HumanEval/91,rust,True,3,22,12,8,0,10,0,0,0,0,0,12094,25 30 31 34 35 36 41 42 43 46 48 49
+rare,601,HumanEval/91,rust,True,3,22,12,8,0,10,0,0,0,0,0,12094,25 30 31 34 35 36 41 42 43 46 48 49
+rare_gap,601,HumanEval/91,rust,True,3,22,12,8,0,10,0,0,0,0,0,12094,25 30 31 34 35 36 41 42 43 46 48 49
+rare_random,601,HumanEval/91,rust,True,3,22,12,8,0,10,0,0,0,0,0,12094,25 30 31 34 35 36 41 42 43 46 48 49
+feedback_neural,601,HumanEval/91,rust,True,3,22,12,8,0,10,0,0,0,0,0,12094,25 30 31 34 35 36 41 42 43 46 48 49
+base,951,HumanEval/145,rust,False,2,23,0,0,0,1,0,0,0,0,0,15114,
+low,951,HumanEval/145,rust,False,2,23,12,12,0,1,0,0,0,0,0,15415,26 27 28 32 33 34 39 40 41 45 46 47
+cross,951,HumanEval/145,rust,False,2,23,6,6,0,1,0,0,0,0,0,15454,26 28 33 39 40 47
+all,951,HumanEval/145,rust,False,2,23,12,12,0,1,0,0,0,0,0,15415,26 27 28 32 33 34 39 40 41 45 46 47
+neural,951,HumanEval/145,rust,False,2,23,12,12,0,1,0,0,0,0,0,15415,26 27 28 32 33 34 39 40 41 45 46 47
+neural_mean,951,HumanEval/145,rust,False,2,23,12,12,0,1,0,0,0,0,0,15415,26 27 28 32 33 34 39 40 41 45 46 47
+feedback,951,HumanEval/145,rust,False,2,23,12,12,0,1,0,0,0,0,0,15415,26 27 28 32 33 34 39 40 41 45 46 47
+feedback_gap,951,HumanEval/145,rust,False,2,23,12,12,0,1,0,0,0,0,0,15415,26 27 28 32 33 34 39 40 41 45 46 47
+feedback_random,951,HumanEval/145,rust,False,2,23,12,12,0,1,0,0,0,0,0,15415,26 27 28 32 33 34 39 40 41 45 46 47
+zero,951,HumanEval/145,rust,False,2,23,12,12,0,1,0,0,0,0,0,15415,26 27 28 32 33 34 39 40 41 45 46 47
+zero_gap,951,HumanEval/145,rust,False,2,23,12,12,0,1,0,0,0,0,0,15415,26 27 28 32 33 34 39 40 41 45 46 47
+zero_random,951,HumanEval/145,rust,False,2,23,12,12,0,1,0,0,0,0,0,15415,26 27 28 32 33 34 39 40 41 45 46 47
+compiler,951,HumanEval/145,rust,False,2,23,12,12,0,1,0,0,0,0,0,15415,26 27 28 32 33 34 39 40 41 45 46 47
+compiler_gap,951,HumanEval/145,rust,False,2,23,12,12,0,1,0,0,0,0,0,15415,26 27 28 32 33 34 39 40 41 45 46 47
+compiler_random,951,HumanEval/145,rust,False,2,23,12,12,0,1,0,0,0,0,0,15415,26 27 28 32 33 34 39 40 41 45 46 47
+rare,951,HumanEval/145,rust,False,2,23,12,12,0,1,0,0,0,0,0,15415,26 27 28 32 33 34 39 40 41 45 46 47
+rare_gap,951,HumanEval/145,rust,False,2,23,12,12,0,1,0,0,0,0,0,15415,26 27 28 32 33 34 39 40 41 45 46 47
+rare_random,951,HumanEval/145,rust,False,2,23,12,12,0,1,0,0,0,0,0,15415,26 27 28 32 33 34 39 40 41 45 46 47
+feedback_neural,951,HumanEval/145,rust,False,2,23,12,12,0,1,0,0,0,0,0,15415,26 27 28 32 33 34 39 40 41 45 46 47
+base,153,HumanEval/23,rust,True,0,25,0,0,0,0,0,0,0,0,0,5283,
+low,153,HumanEval/23,rust,True,0,25,0,0,0,0,0,0,0,0,0,5283,
+cross,153,HumanEval/23,rust,True,0,25,6,6,3,3,3,0,1,1,0,5673,32 33 40 44 46 47
+all,153,HumanEval/23,rust,True,0,25,6,6,3,3,3,0,1,1,0,5673,32 33 40 44 46 47
+neural,153,HumanEval/23,rust,True,0,25,0,0,0,0,0,0,0,0,0,5283,
+neural_mean,153,HumanEval/23,rust,True,0,25,0,0,0,0,0,0,0,0,0,5283,
+feedback,153,HumanEval/23,rust,True,0,25,6,6,3,3,3,0,1,1,0,5673,32 33 40 44 46 47
+feedback_gap,153,HumanEval/23,rust,True,0,25,6,6,3,3,3,0,1,1,0,5673,32 33 40 44 46 47
+feedback_random,153,HumanEval/23,rust,True,0,25,6,6,1,1,1,0,1,1,0,5859,26 28 32 34 41 46
+zero,153,HumanEval/23,rust,True,0,25,6,6,3,3,3,0,1,1,0,5673,32 33 40 44 46 47
+zero_gap,153,HumanEval/23,rust,True,0,25,6,6,3,3,3,0,1,1,0,5673,32 33 40 44 46 47
+zero_random,153,HumanEval/23,rust,True,0,25,6,6,1,1,1,0,1,1,0,5859,26 28 32 34 41 46
+compiler,153,HumanEval/23,rust,True,0,25,6,6,3,3,3,0,1,1,0,5673,32 33 40 44 46 47
+compiler_gap,153,HumanEval/23,rust,True,0,25,6,6,3,3,3,0,1,1,0,5673,32 33 40 44 46 47
+compiler_random,153,HumanEval/23,rust,True,0,25,6,6,1,1,1,0,1,1,0,5859,26 28 32 34 41 46
+rare,153,HumanEval/23,rust,True,0,25,6,6,3,3,3,0,1,1,0,5673,32 33 40 44 46 47
+rare_gap,153,HumanEval/23,rust,True,0,25,6,6,3,3,3,0,1,1,0,5673,32 33 40 44 46 47
+rare_random,153,HumanEval/23,rust,True,0,25,6,6,1,1,1,0,1,1,0,5859,26 28 32 34 41 46
+feedback_neural,153,HumanEval/23,rust,True,0,25,6,6,3,3,3,0,1,1,0,5673,32 33 40 44 46 47
+base,686,HumanEval/105,python,False,15,10,0,0,3,36,0,0,1,0,0,23360,
+low,686,HumanEval/105,python,False,15,10,1,1,3,36,0,0,1,0,0,23413,33
+cross,686,HumanEval/105,python,False,15,10,6,6,3,36,0,0,1,0,0,23647,33 36 40 41 43 49
+all,686,HumanEval/105,python,False,15,10,6,6,3,36,0,0,1,0,0,23647,33 36 40 41 43 49
+neural,686,HumanEval/105,python,False,15,10,1,1,3,36,0,0,1,0,0,23413,33
+neural_mean,686,HumanEval/105,python,False,15,10,1,1,3,36,0,0,1,0,0,23413,33
+feedback,686,HumanEval/105,python,False,15,10,1,1,3,36,0,0,1,0,0,23413,33
+feedback_gap,686,HumanEval/105,python,False,15,10,1,1,3,36,0,0,1,0,0,23413,33
+feedback_random,686,HumanEval/105,python,False,15,10,1,1,3,36,0,0,1,0,0,23413,33
+zero,686,HumanEval/105,python,False,15,10,1,1,3,36,0,0,1,0,0,23413,33
+zero_gap,686,HumanEval/105,python,False,15,10,1,1,3,36,0,0,1,0,0,23413,33
+zero_random,686,HumanEval/105,python,False,15,10,1,1,3,36,0,0,1,0,0,23413,33
+compiler,686,HumanEval/105,python,False,15,10,1,1,3,36,0,0,1,0,0,23413,33
+compiler_gap,686,HumanEval/105,python,False,15,10,1,1,3,36,0,0,1,0,0,23413,33
+compiler_random,686,HumanEval/105,python,False,15,10,1,1,3,36,0,0,1,0,0,23413,33
+rare,686,HumanEval/105,python,False,15,10,1,1,3,36,0,0,1,0,0,23413,33
+rare_gap,686,HumanEval/105,python,False,15,10,1,1,3,36,0,0,1,0,0,23413,33
+rare_random,686,HumanEval/105,python,False,15,10,1,1,3,36,0,0,1,0,0,23413,33
+feedback_neural,686,HumanEval/105,python,False,15,10,1,1,3,36,0,0,1,0,0,23413,33
+base,566,HumanEval/85,rust,True,10,15,0,0,17,17,0,0,1,0,0,9338,
+low,566,HumanEval/85,rust,True,10,15,12,10,21,21,4,0,1,0,0,8806,27 30 31 33 34 35 36 39 40 41 45 49
+cross,566,HumanEval/85,rust,True,10,15,6,4,18,18,1,0,1,0,0,9284,27 30 35 36 39 45
+all,566,HumanEval/85,rust,True,10,15,12,10,21,21,4,0,1,0,0,8806,27 30 31 33 34 35 36 39 40 41 45 49
+neural,566,HumanEval/85,rust,True,10,15,12,10,21,21,4,0,1,0,0,8806,27 30 31 33 34 35 36 39 40 41 45 49
+neural_mean,566,HumanEval/85,rust,True,10,15,12,10,21,21,4,0,1,0,0,8806,27 30 31 33 34 35 36 39 40 41 45 49
+feedback,566,HumanEval/85,rust,True,10,15,12,10,21,21,4,0,1,0,0,8806,27 30 31 33 34 35 36 39 40 41 45 49
+feedback_gap,566,HumanEval/85,rust,True,10,15,12,10,21,21,4,0,1,0,0,8806,27 30 31 33 34 35 36 39 40 41 45 49
+feedback_random,566,HumanEval/85,rust,True,10,15,12,10,21,21,4,0,1,0,0,8806,27 30 31 33 34 35 36 39 40 41 45 49
+zero,566,HumanEval/85,rust,True,10,15,12,10,21,21,4,0,1,0,0,8806,27 30 31 33 34 35 36 39 40 41 45 49
+zero_gap,566,HumanEval/85,rust,True,10,15,12,10,21,21,4,0,1,0,0,8806,27 30 31 33 34 35 36 39 40 41 45 49
+zero_random,566,HumanEval/85,rust,True,10,15,12,10,21,21,4,0,1,0,0,8806,27 30 31 33 34 35 36 39 40 41 45 49
+compiler,566,HumanEval/85,rust,True,10,15,12,10,21,21,4,0,1,0,0,8806,27 30 31 33 34 35 36 39 40 41 45 49
+compiler_gap,566,HumanEval/85,rust,True,10,15,12,10,21,21,4,0,1,0,0,8806,27 30 31 33 34 35 36 39 40 41 45 49
+compiler_random,566,HumanEval/85,rust,True,10,15,12,10,21,21,4,0,1,0,0,8806,27 30 31 33 34 35 36 39 40 41 45 49
+rare,566,HumanEval/85,rust,True,10,15,12,10,21,21,4,0,1,0,0,8806,27 30 31 33 34 35 36 39 40 41 45 49
+rare_gap,566,HumanEval/85,rust,True,10,15,12,10,21,21,4,0,1,0,0,8806,27 30 31 33 34 35 36 39 40 41 45 49
+rare_random,566,HumanEval/85,rust,True,10,15,12,10,21,21,4,0,1,0,0,8806,27 30 31 33 34 35 36 39 40 41 45 49
+feedback_neural,566,HumanEval/85,rust,True,10,15,12,10,21,21,4,0,1,0,0,8806,27 30 31 33 34 35 36 39 40 41 45 49
+base,475,HumanEval/72,rust,True,4,18,0,0,5,10,0,0,1,0,0,20283,
+low,475,HumanEval/72,rust,True,4,18,7,6,5,10,1,1,1,0,0,19786,26 29 30 32 37 38 44
+cross,475,HumanEval/72,rust,True,4,18,6,5,5,11,1,1,1,0,0,19895,26 29 30 32 38 44
+all,475,HumanEval/72,rust,True,4,18,7,6,5,10,1,1,1,0,0,19786,26 29 30 32 37 38 44
+neural,475,HumanEval/72,rust,True,4,18,7,6,5,10,1,1,1,0,0,19786,26 29 30 32 37 38 44
+neural_mean,475,HumanEval/72,rust,True,4,18,7,6,5,10,1,1,1,0,0,19786,26 29 30 32 37 38 44
+feedback,475,HumanEval/72,rust,True,4,18,7,6,5,10,1,1,1,0,0,19786,26 29 30 32 37 38 44
+feedback_gap,475,HumanEval/72,rust,True,4,18,7,6,5,10,1,1,1,0,0,19786,26 29 30 32 37 38 44
+feedback_random,475,HumanEval/72,rust,True,4,18,7,6,5,10,1,1,1,0,0,19786,26 29 30 32 37 38 44
+zero,475,HumanEval/72,rust,True,4,18,7,6,5,10,1,1,1,0,0,19786,26 29 30 32 37 38 44
+zero_gap,475,HumanEval/72,rust,True,4,18,7,6,5,10,1,1,1,0,0,19786,26 29 30 32 37 38 44
+zero_random,475,HumanEval/72,rust,True,4,18,7,6,5,10,1,1,1,0,0,19786,26 29 30 32 37 38 44
+compiler,475,HumanEval/72,rust,True,4,18,7,6,5,10,1,1,1,0,0,19786,26 29 30 32 37 38 44
+compiler_gap,475,HumanEval/72,rust,True,4,18,7,6,5,10,1,1,1,0,0,19786,26 29 30 32 37 38 44
+compiler_random,475,HumanEval/72,rust,True,4,18,7,6,5,10,1,1,1,0,0,19786,26 29 30 32 37 38 44
+rare,475,HumanEval/72,rust,True,4,18,7,6,5,10,1,1,1,0,0,19786,26 29 30 32 37 38 44
+rare_gap,475,HumanEval/72,rust,True,4,18,7,6,5,10,1,1,1,0,0,19786,26 29 30 32 37 38 44
+rare_random,475,HumanEval/72,rust,True,4,18,7,6,5,10,1,1,1,0,0,19786,26 29 30 32 37 38 44
+feedback_neural,475,HumanEval/72,rust,True,4,18,7,6,5,10,1,1,1,0,0,19786,26 29 30 32 37 38 44
+base,692,HumanEval/105,rust,True,0,25,0,0,0,1,0,0,0,0,0,22680,
+low,692,HumanEval/105,rust,True,0,25,2,2,0,1,0,0,0,0,0,22577,31 47
+cross,692,HumanEval/105,rust,True,0,25,6,6,0,1,0,0,0,0,0,22447,31 34 37 41 47 49
+all,692,HumanEval/105,rust,True,0,25,6,6,0,1,0,0,0,0,0,22447,31 34 37 41 47 49
+neural,692,HumanEval/105,rust,True,0,25,4,4,0,1,0,0,0,0,0,22721,31 34 47 49
+neural_mean,692,HumanEval/105,rust,True,0,25,4,4,0,1,0,0,0,0,0,22721,31 34 47 49
+feedback,692,HumanEval/105,rust,True,0,25,6,6,0,1,0,0,0,0,0,22447,31 34 37 41 47 49
+feedback_gap,692,HumanEval/105,rust,True,0,25,6,6,0,1,0,0,0,0,0,22322,29 31 34 37 41 47
+feedback_random,692,HumanEval/105,rust,True,0,25,6,6,0,0,0,0,0,0,0,22572,30 31 35 37 47 49
+zero,692,HumanEval/105,rust,True,0,25,6,6,0,1,0,0,0,0,0,22447,31 34 37 41 47 49
+zero_gap,692,HumanEval/105,rust,True,0,25,6,6,0,1,0,0,0,0,0,22322,29 31 34 37 41 47
+zero_random,692,HumanEval/105,rust,True,0,25,6,6,0,0,0,0,0,0,0,22572,30 31 35 37 47 49
+compiler,692,HumanEval/105,rust,True,0,25,6,6,0,1,0,0,0,0,0,22447,31 34 37 41 47 49
+compiler_gap,692,HumanEval/105,rust,True,0,25,6,6,0,1,0,0,0,0,0,22322,29 31 34 37 41 47
+compiler_random,692,HumanEval/105,rust,True,0,25,6,6,0,0,0,0,0,0,0,22572,30 31 35 37 47 49
+rare,692,HumanEval/105,rust,True,0,25,6,6,0,1,0,0,0,0,0,22447,31 34 37 41 47 49
+rare_gap,692,HumanEval/105,rust,True,0,25,6,6,0,1,0,0,0,0,0,22322,29 31 34 37 41 47
+rare_random,692,HumanEval/105,rust,True,0,25,6,6,0,0,0,0,0,0,0,22572,30 31 35 37 47 49
+feedback_neural,692,HumanEval/105,rust,True,0,25,6,6,0,1,0,0,0,0,0,22447,31 34 37 41 47 49
+base,520,HumanEval/79,java,True,13,4,0,0,21,43,0,0,1,0,0,10840,
+low,520,HumanEval/79,java,True,13,4,1,1,21,43,0,0,1,0,0,10849,34
+cross,520,HumanEval/79,java,True,13,4,6,6,21,42,0,0,1,0,0,10842,26 27 34 38 41 45
+all,520,HumanEval/79,java,True,13,4,6,6,21,42,0,0,1,0,0,10842,26 27 34 38 41 45
+neural,520,HumanEval/79,java,True,13,4,2,2,21,43,0,0,1,0,0,10781,26 34
+neural_mean,520,HumanEval/79,java,True,13,4,5,5,21,42,0,0,1,0,0,10847,26 27 34 38 45
+feedback,520,HumanEval/79,java,True,13,4,1,1,21,43,0,0,1,0,0,10849,34
+feedback_gap,520,HumanEval/79,java,True,13,4,1,1,21,43,0,0,1,0,0,10849,34
+feedback_random,520,HumanEval/79,java,True,13,4,1,1,21,43,0,0,1,0,0,10849,34
+zero,520,HumanEval/79,java,True,13,4,1,1,21,43,0,0,1,0,0,10849,34
+zero_gap,520,HumanEval/79,java,True,13,4,1,1,21,43,0,0,1,0,0,10849,34
+zero_random,520,HumanEval/79,java,True,13,4,1,1,21,43,0,0,1,0,0,10849,34
+compiler,520,HumanEval/79,java,True,13,4,1,1,21,43,0,0,1,0,0,10849,34
+compiler_gap,520,HumanEval/79,java,True,13,4,1,1,21,43,0,0,1,0,0,10849,34
+compiler_random,520,HumanEval/79,java,True,13,4,1,1,21,43,0,0,1,0,0,10849,34
+rare,520,HumanEval/79,java,True,13,4,1,1,21,43,0,0,1,0,0,10849,34
+rare_gap,520,HumanEval/79,java,True,13,4,1,1,21,43,0,0,1,0,0,10849,34
+rare_random,520,HumanEval/79,java,True,13,4,1,1,21,43,0,0,1,0,0,10849,34
+feedback_neural,520,HumanEval/79,java,True,13,4,2,2,21,43,0,0,1,0,0,10781,26 34
+base,674,HumanEval/102,java,True,13,0,0,0,19,48,0,0,1,0,0,10501,
+low,674,HumanEval/102,java,True,13,0,5,3,18,48,0,1,1,0,0,10593,31 33 35 41 49
+cross,674,HumanEval/102,java,True,13,0,6,4,18,48,0,1,1,0,0,10592,25 31 33 35 41 49
+all,674,HumanEval/102,java,True,13,0,6,4,18,48,0,1,1,0,0,10592,25 31 33 35 41 49
+neural,674,HumanEval/102,java,True,13,0,6,4,18,48,0,1,1,0,0,10592,25 31 33 35 41 49
+neural_mean,674,HumanEval/102,java,True,13,0,6,4,18,48,0,1,1,0,0,10592,25 31 33 35 41 49
+feedback,674,HumanEval/102,java,True,13,0,5,3,18,48,0,1,1,0,0,10593,31 33 35 41 49
+feedback_gap,674,HumanEval/102,java,True,13,0,5,3,18,48,0,1,1,0,0,10593,31 33 35 41 49
+feedback_random,674,HumanEval/102,java,True,13,0,5,3,18,48,0,1,1,0,0,10593,31 33 35 41 49
+zero,674,HumanEval/102,java,True,13,0,5,3,18,48,0,1,1,0,0,10593,31 33 35 41 49
+zero_gap,674,HumanEval/102,java,True,13,0,5,3,18,48,0,1,1,0,0,10593,31 33 35 41 49
+zero_random,674,HumanEval/102,java,True,13,0,5,3,18,48,0,1,1,0,0,10593,31 33 35 41 49
+compiler,674,HumanEval/102,java,True,13,0,5,3,18,48,0,1,1,0,0,10593,31 33 35 41 49
+compiler_gap,674,HumanEval/102,java,True,13,0,5,3,18,48,0,1,1,0,0,10593,31 33 35 41 49
+compiler_random,674,HumanEval/102,java,True,13,0,5,3,18,48,0,1,1,0,0,10593,31 33 35 41 49
+rare,674,HumanEval/102,java,True,13,0,5,3,18,48,0,1,1,0,0,10593,31 33 35 41 49
+rare_gap,674,HumanEval/102,java,True,13,0,5,3,18,48,0,1,1,0,0,10593,31 33 35 41 49
+rare_random,674,HumanEval/102,java,True,13,0,5,3,18,48,0,1,1,0,0,10593,31 33 35 41 49
+feedback_neural,674,HumanEval/102,java,True,13,0,6,4,18,48,0,1,1,0,0,10592,25 31 33 35 41 49
+base,457,HumanEval/70,java,True,8,2,0,0,16,44,0,0,1,0,0,15733,
+low,457,HumanEval/70,java,True,8,2,4,2,16,44,0,0,1,0,0,15797,29 30 32 42
+cross,457,HumanEval/70,java,True,8,2,6,4,16,44,0,0,1,0,0,15820,29 30 31 32 35 42
+all,457,HumanEval/70,java,True,8,2,6,4,16,44,0,0,1,0,0,15820,29 30 31 32 35 42
+neural,457,HumanEval/70,java,True,8,2,5,3,16,44,0,0,1,0,0,15810,29 30 31 32 42
+neural_mean,457,HumanEval/70,java,True,8,2,6,4,16,44,0,0,1,0,0,15820,29 30 31 32 35 42
+feedback,457,HumanEval/70,java,True,8,2,4,2,16,44,0,0,1,0,0,15797,29 30 32 42
+feedback_gap,457,HumanEval/70,java,True,8,2,4,2,16,44,0,0,1,0,0,15797,29 30 32 42
+feedback_random,457,HumanEval/70,java,True,8,2,4,2,16,44,0,0,1,0,0,15797,29 30 32 42
+zero,457,HumanEval/70,java,True,8,2,4,2,16,44,0,0,1,0,0,15797,29 30 32 42
+zero_gap,457,HumanEval/70,java,True,8,2,4,2,16,44,0,0,1,0,0,15797,29 30 32 42
+zero_random,457,HumanEval/70,java,True,8,2,4,2,16,44,0,0,1,0,0,15797,29 30 32 42
+compiler,457,HumanEval/70,java,True,8,2,4,2,16,44,0,0,1,0,0,15797,29 30 32 42
+compiler_gap,457,HumanEval/70,java,True,8,2,4,2,16,44,0,0,1,0,0,15797,29 30 32 42
+compiler_random,457,HumanEval/70,java,True,8,2,4,2,16,44,0,0,1,0,0,15797,29 30 32 42
+rare,457,HumanEval/70,java,True,8,2,4,2,16,44,0,0,1,0,0,15797,29 30 32 42
+rare_gap,457,HumanEval/70,java,True,8,2,4,2,16,44,0,0,1,0,0,15797,29 30 32 42
+rare_random,457,HumanEval/70,java,True,8,2,4,2,16,44,0,0,1,0,0,15797,29 30 32 42
+feedback_neural,457,HumanEval/70,java,True,8,2,5,3,16,44,0,0,1,0,0,15810,29 30 31 32 42
+base,303,HumanEval/47,java,True,18,5,0,0,41,43,0,0,1,0,0,9846,
+low,303,HumanEval/47,java,True,18,5,8,6,41,43,0,0,1,0,0,9828,31 35 36 37 40 41 43 47
+cross,303,HumanEval/47,java,True,18,5,6,4,41,43,0,0,1,0,0,9803,31 35 36 37 40 47
+all,303,HumanEval/47,java,True,18,5,8,6,41,43,0,0,1,0,0,9828,31 35 36 37 40 41 43 47
+neural,303,HumanEval/47,java,True,18,5,8,6,41,43,0,0,1,0,0,9828,31 35 36 37 40 41 43 47
+neural_mean,303,HumanEval/47,java,True,18,5,8,6,41,43,0,0,1,0,0,9828,31 35 36 37 40 41 43 47
+feedback,303,HumanEval/47,java,True,18,5,8,6,41,43,0,0,1,0,0,9828,31 35 36 37 40 41 43 47
+feedback_gap,303,HumanEval/47,java,True,18,5,8,6,41,43,0,0,1,0,0,9828,31 35 36 37 40 41 43 47
+feedback_random,303,HumanEval/47,java,True,18,5,8,6,41,43,0,0,1,0,0,9828,31 35 36 37 40 41 43 47
+zero,303,HumanEval/47,java,True,18,5,8,6,41,43,0,0,1,0,0,9828,31 35 36 37 40 41 43 47
+zero_gap,303,HumanEval/47,java,True,18,5,8,6,41,43,0,0,1,0,0,9828,31 35 36 37 40 41 43 47
+zero_random,303,HumanEval/47,java,True,18,5,8,6,41,43,0,0,1,0,0,9828,31 35 36 37 40 41 43 47
+compiler,303,HumanEval/47,java,True,18,5,8,6,41,43,0,0,1,0,0,9828,31 35 36 37 40 41 43 47
+compiler_gap,303,HumanEval/47,java,True,18,5,8,6,41,43,0,0,1,0,0,9828,31 35 36 37 40 41 43 47
+compiler_random,303,HumanEval/47,java,True,18,5,8,6,41,43,0,0,1,0,0,9828,31 35 36 37 40 41 43 47
+rare,303,HumanEval/47,java,True,18,5,8,6,41,43,0,0,1,0,0,9828,31 35 36 37 40 41 43 47
+rare_gap,303,HumanEval/47,java,True,18,5,8,6,41,43,0,0,1,0,0,9828,31 35 36 37 40 41 43 47
+rare_random,303,HumanEval/47,java,True,18,5,8,6,41,43,0,0,1,0,0,9828,31 35 36 37 40 41 43 47
+feedback_neural,303,HumanEval/47,java,True,18,5,8,6,41,43,0,0,1,0,0,9828,31 35 36 37 40 41 43 47
+base,394,HumanEval/61,java,True,25,0,0,0,49,49,0,0,1,0,0,10670,
+low,394,HumanEval/61,java,True,25,0,0,0,49,49,0,0,1,0,0,10670,
+cross,394,HumanEval/61,java,True,25,0,6,6,43,43,0,6,1,0,0,10550,25 29 31 33 44 47
+all,394,HumanEval/61,java,True,25,0,6,6,43,43,0,6,1,0,0,10550,25 29 31 33 44 47
+neural,394,HumanEval/61,java,True,25,0,4,4,45,45,0,4,1,0,0,10571,25 29 33 44
+neural_mean,394,HumanEval/61,java,True,25,0,6,6,43,43,0,6,1,0,0,10550,25 29 31 33 44 47
+feedback,394,HumanEval/61,java,True,25,0,0,0,49,49,0,0,1,0,0,10670,
+feedback_gap,394,HumanEval/61,java,True,25,0,0,0,49,49,0,0,1,0,0,10670,
+feedback_random,394,HumanEval/61,java,True,25,0,0,0,49,49,0,0,1,0,0,10670,
+zero,394,HumanEval/61,java,True,25,0,0,0,49,49,0,0,1,0,0,10670,
+zero_gap,394,HumanEval/61,java,True,25,0,0,0,49,49,0,0,1,0,0,10670,
+zero_random,394,HumanEval/61,java,True,25,0,0,0,49,49,0,0,1,0,0,10670,
+compiler,394,HumanEval/61,java,True,25,0,0,0,49,49,0,0,1,0,0,10670,
+compiler_gap,394,HumanEval/61,java,True,25,0,0,0,49,49,0,0,1,0,0,10670,
+compiler_random,394,HumanEval/61,java,True,25,0,0,0,49,49,0,0,1,0,0,10670,
+rare,394,HumanEval/61,java,True,25,0,0,0,49,49,0,0,1,0,0,10670,
+rare_gap,394,HumanEval/61,java,True,25,0,0,0,49,49,0,0,1,0,0,10670,
+rare_random,394,HumanEval/61,java,True,25,0,0,0,49,49,0,0,1,0,0,10670,
+feedback_neural,394,HumanEval/61,java,True,25,0,4,4,45,45,0,4,1,0,0,10571,25 29 33 44
+base,282,HumanEval/44,java,True,13,10,0,0,32,36,0,0,1,0,0,8204,
+low,282,HumanEval/44,java,True,13,10,3,3,32,37,0,0,1,0,0,8220,30 42 49
+cross,282,HumanEval/44,java,True,13,10,6,6,31,37,0,1,1,0,0,8216,25 30 39 42 43 49
+all,282,HumanEval/44,java,True,13,10,6,6,31,37,0,1,1,0,0,8216,25 30 39 42 43 49
+neural,282,HumanEval/44,java,True,13,10,3,3,32,37,0,0,1,0,0,8220,30 42 49
+neural_mean,282,HumanEval/44,java,True,13,10,5,5,31,37,0,1,1,0,0,8225,30 39 42 43 49
+feedback,282,HumanEval/44,java,True,13,10,3,3,32,37,0,0,1,0,0,8220,30 42 49
+feedback_gap,282,HumanEval/44,java,True,13,10,3,3,32,37,0,0,1,0,0,8220,30 42 49
+feedback_random,282,HumanEval/44,java,True,13,10,3,3,32,37,0,0,1,0,0,8220,30 42 49
+zero,282,HumanEval/44,java,True,13,10,3,3,32,37,0,0,1,0,0,8220,30 42 49
+zero_gap,282,HumanEval/44,java,True,13,10,3,3,32,37,0,0,1,0,0,8220,30 42 49
+zero_random,282,HumanEval/44,java,True,13,10,3,3,32,37,0,0,1,0,0,8220,30 42 49
+compiler,282,HumanEval/44,java,True,13,10,3,3,32,37,0,0,1,0,0,8220,30 42 49
+compiler_gap,282,HumanEval/44,java,True,13,10,3,3,32,37,0,0,1,0,0,8220,30 42 49
+compiler_random,282,HumanEval/44,java,True,13,10,3,3,32,37,0,0,1,0,0,8220,30 42 49
+rare,282,HumanEval/44,java,True,13,10,3,3,32,37,0,0,1,0,0,8220,30 42 49
+rare_gap,282,HumanEval/44,java,True,13,10,3,3,32,37,0,0,1,0,0,8220,30 42 49
+rare_random,282,HumanEval/44,java,True,13,10,3,3,32,37,0,0,1,0,0,8220,30 42 49
+feedback_neural,282,HumanEval/44,java,True,13,10,3,3,32,37,0,0,1,0,0,8220,30 42 49
+base,395,HumanEval/61,haskell,False,11,14,0,0,0,22,0,0,0,0,0,4772,
+low,395,HumanEval/61,haskell,False,11,14,9,8,0,19,0,0,0,0,0,4920,30 31 32 33 39 42 43 44 48
+cross,395,HumanEval/61,haskell,False,11,14,6,5,0,19,0,0,0,0,0,4808,31 33 39 42 43 48
+all,395,HumanEval/61,haskell,False,11,14,9,8,0,19,0,0,0,0,0,4920,30 31 32 33 39 42 43 44 48
+neural,395,HumanEval/61,haskell,False,11,14,9,8,0,19,0,0,0,0,0,4920,30 31 32 33 39 42 43 44 48
+neural_mean,395,HumanEval/61,haskell,False,11,14,9,8,0,19,0,0,0,0,0,4920,30 31 32 33 39 42 43 44 48
+feedback,395,HumanEval/61,haskell,False,11,14,9,8,0,19,0,0,0,0,0,4920,30 31 32 33 39 42 43 44 48
+feedback_gap,395,HumanEval/61,haskell,False,11,14,9,8,0,19,0,0,0,0,0,4920,30 31 32 33 39 42 43 44 48
+feedback_random,395,HumanEval/61,haskell,False,11,14,9,8,0,19,0,0,0,0,0,4920,30 31 32 33 39 42 43 44 48
+zero,395,HumanEval/61,haskell,False,11,14,9,8,0,19,0,0,0,0,0,4920,30 31 32 33 39 42 43 44 48
+zero_gap,395,HumanEval/61,haskell,False,11,14,9,8,0,19,0,0,0,0,0,4920,30 31 32 33 39 42 43 44 48
+zero_random,395,HumanEval/61,haskell,False,11,14,9,8,0,19,0,0,0,0,0,4920,30 31 32 33 39 42 43 44 48
+compiler,395,HumanEval/61,haskell,False,11,14,9,8,0,19,0,0,0,0,0,4920,30 31 32 33 39 42 43 44 48
+compiler_gap,395,HumanEval/61,haskell,False,11,14,9,8,0,19,0,0,0,0,0,4920,30 31 32 33 39 42 43 44 48
+compiler_random,395,HumanEval/61,haskell,False,11,14,9,8,0,19,0,0,0,0,0,4920,30 31 32 33 39 42 43 44 48
+rare,395,HumanEval/61,haskell,False,11,14,9,8,0,19,0,0,0,0,0,4920,30 31 32 33 39 42 43 44 48
+rare_gap,395,HumanEval/61,haskell,False,11,14,9,8,0,19,0,0,0,0,0,4920,30 31 32 33 39 42 43 44 48
+rare_random,395,HumanEval/61,haskell,False,11,14,9,8,0,19,0,0,0,0,0,4920,30 31 32 33 39 42 43 44 48
+feedback_neural,395,HumanEval/61,haskell,False,11,14,9,8,0,19,0,0,0,0,0,4920,30 31 32 33 39 42 43 44 48
+base,595,HumanEval/91,python,True,11,2,0,0,0,48,0,0,0,0,0,13255,
+low,595,HumanEval/91,python,True,11,2,1,1,0,48,0,0,0,0,0,13294,49
+cross,595,HumanEval/91,python,True,11,2,6,6,0,48,0,0,0,0,0,13331,26 31 37 42 43 49
+all,595,HumanEval/91,python,True,11,2,6,6,0,48,0,0,0,0,0,13331,26 31 37 42 43 49
+neural,595,HumanEval/91,python,True,11,2,2,2,0,48,0,0,0,0,0,13269,26 49
+neural_mean,595,HumanEval/91,python,True,11,2,2,2,0,48,0,0,0,0,0,13269,26 49
+feedback,595,HumanEval/91,python,True,11,2,1,1,0,48,0,0,0,0,0,13294,49
+feedback_gap,595,HumanEval/91,python,True,11,2,1,1,0,48,0,0,0,0,0,13294,49
+feedback_random,595,HumanEval/91,python,True,11,2,1,1,0,48,0,0,0,0,0,13294,49
+zero,595,HumanEval/91,python,True,11,2,1,1,0,48,0,0,0,0,0,13294,49
+zero_gap,595,HumanEval/91,python,True,11,2,1,1,0,48,0,0,0,0,0,13294,49
+zero_random,595,HumanEval/91,python,True,11,2,1,1,0,48,0,0,0,0,0,13294,49
+compiler,595,HumanEval/91,python,True,11,2,1,1,0,48,0,0,0,0,0,13294,49
+compiler_gap,595,HumanEval/91,python,True,11,2,1,1,0,48,0,0,0,0,0,13294,49
+compiler_random,595,HumanEval/91,python,True,11,2,1,1,0,48,0,0,0,0,0,13294,49
+rare,595,HumanEval/91,python,True,11,2,1,1,0,48,0,0,0,0,0,13294,49
+rare_gap,595,HumanEval/91,python,True,11,2,1,1,0,48,0,0,0,0,0,13294,49
+rare_random,595,HumanEval/91,python,True,11,2,1,1,0,48,0,0,0,0,0,13294,49
+feedback_neural,595,HumanEval/91,python,True,11,2,2,2,0,48,0,0,0,0,0,13269,26 49
+base,935,HumanEval/143,javascript,True,25,0,0,0,43,50,0,0,1,0,0,14511,
+low,935,HumanEval/143,javascript,True,25,0,1,1,42,50,0,1,1,0,0,14642,49
+cross,935,HumanEval/143,javascript,True,25,0,6,6,42,50,0,1,1,0,0,14504,26 32 34 38 46 49
+all,935,HumanEval/143,javascript,True,25,0,6,6,42,50,0,1,1,0,0,14504,26 32 34 38 46 49
+neural,935,HumanEval/143,javascript,True,25,0,3,3,42,50,0,1,1,0,0,14602,34 38 49
+neural_mean,935,HumanEval/143,javascript,True,25,0,3,3,42,50,0,1,1,0,0,14602,34 38 49
+feedback,935,HumanEval/143,javascript,True,25,0,1,1,42,50,0,1,1,0,0,14642,49
+feedback_gap,935,HumanEval/143,javascript,True,25,0,1,1,42,50,0,1,1,0,0,14642,49
+feedback_random,935,HumanEval/143,javascript,True,25,0,1,1,42,50,0,1,1,0,0,14642,49
+zero,935,HumanEval/143,javascript,True,25,0,1,1,42,50,0,1,1,0,0,14642,49
+zero_gap,935,HumanEval/143,javascript,True,25,0,1,1,42,50,0,1,1,0,0,14642,49
+zero_random,935,HumanEval/143,javascript,True,25,0,1,1,42,50,0,1,1,0,0,14642,49
+compiler,935,HumanEval/143,javascript,True,25,0,1,1,42,50,0,1,1,0,0,14642,49
+compiler_gap,935,HumanEval/143,javascript,True,25,0,1,1,42,50,0,1,1,0,0,14642,49
+compiler_random,935,HumanEval/143,javascript,True,25,0,1,1,42,50,0,1,1,0,0,14642,49
+rare,935,HumanEval/143,javascript,True,25,0,1,1,42,50,0,1,1,0,0,14642,49
+rare_gap,935,HumanEval/143,javascript,True,25,0,1,1,42,50,0,1,1,0,0,14642,49
+rare_random,935,HumanEval/143,javascript,True,25,0,1,1,42,50,0,1,1,0,0,14642,49
+feedback_neural,935,HumanEval/143,javascript,True,25,0,3,3,42,50,0,1,1,0,0,14602,34 38 49
+base,945,HumanEval/145,python,True,0,0,0,0,0,50,0,0,0,0,0,15773,
+low,945,HumanEval/145,python,True,0,0,0,0,0,50,0,0,0,0,0,15773,
+cross,945,HumanEval/145,python,True,0,0,6,6,0,49,0,0,0,0,0,15694,26 28 29 38 40 47
+all,945,HumanEval/145,python,True,0,0,6,6,0,49,0,0,0,0,0,15694,26 28 29 38 40 47
+neural,945,HumanEval/145,python,True,0,0,0,0,0,50,0,0,0,0,0,15773,
+neural_mean,945,HumanEval/145,python,True,0,0,3,3,0,49,0,0,0,0,0,15700,28 38 47
+feedback,945,HumanEval/145,python,True,0,0,6,6,0,49,0,0,0,0,0,15694,26 28 29 38 40 47
+feedback_gap,945,HumanEval/145,python,True,0,0,6,6,0,50,0,0,0,0,0,15689,26 29 32 34 40 44
+feedback_random,945,HumanEval/145,python,True,0,0,6,6,0,49,0,0,0,0,0,15760,26 28 30 40 41 47
+zero,945,HumanEval/145,python,True,0,0,6,6,0,49,0,0,0,0,0,15694,26 28 29 38 40 47
+zero_gap,945,HumanEval/145,python,True,0,0,6,6,0,50,0,0,0,0,0,15689,26 29 32 34 40 44
+zero_random,945,HumanEval/145,python,True,0,0,6,6,0,49,0,0,0,0,0,15760,26 28 30 40 41 47
+compiler,945,HumanEval/145,python,True,0,0,0,0,0,50,0,0,0,0,0,15773,
+compiler_gap,945,HumanEval/145,python,True,0,0,0,0,0,50,0,0,0,0,0,15773,
+compiler_random,945,HumanEval/145,python,True,0,0,0,0,0,50,0,0,0,0,0,15773,
+rare,945,HumanEval/145,python,True,0,0,6,6,0,49,0,0,0,0,0,15694,26 28 29 38 40 47
+rare_gap,945,HumanEval/145,python,True,0,0,6,6,0,50,0,0,0,0,0,15689,26 29 32 34 40 44
+rare_random,945,HumanEval/145,python,True,0,0,6,6,0,49,0,0,0,0,0,15760,26 28 30 40 41 47
+feedback_neural,945,HumanEval/145,python,True,0,0,6,6,0,49,0,0,0,0,0,15694,26 28 29 38 40 47
+base,284,HumanEval/44,javascript,True,21,0,0,0,40,50,0,0,1,0,0,11147,
+low,284,HumanEval/44,javascript,True,21,0,1,1,41,50,1,0,1,0,0,11151,36
+cross,284,HumanEval/44,javascript,True,21,0,6,6,42,50,2,0,1,0,0,11283,25 29 36 37 47 49
+all,284,HumanEval/44,javascript,True,21,0,6,6,42,50,2,0,1,0,0,11283,25 29 36 37 47 49
+neural,284,HumanEval/44,javascript,True,21,0,1,1,41,50,1,0,1,0,0,11151,36
+neural_mean,284,HumanEval/44,javascript,True,21,0,2,2,41,50,1,0,1,0,0,11016,36 37
+feedback,284,HumanEval/44,javascript,True,21,0,1,1,41,50,1,0,1,0,0,11151,36
+feedback_gap,284,HumanEval/44,javascript,True,21,0,1,1,41,50,1,0,1,0,0,11151,36
+feedback_random,284,HumanEval/44,javascript,True,21,0,1,1,41,50,1,0,1,0,0,11151,36
+zero,284,HumanEval/44,javascript,True,21,0,1,1,41,50,1,0,1,0,0,11151,36
+zero_gap,284,HumanEval/44,javascript,True,21,0,1,1,41,50,1,0,1,0,0,11151,36
+zero_random,284,HumanEval/44,javascript,True,21,0,1,1,41,50,1,0,1,0,0,11151,36
+compiler,284,HumanEval/44,javascript,True,21,0,1,1,41,50,1,0,1,0,0,11151,36
+compiler_gap,284,HumanEval/44,javascript,True,21,0,1,1,41,50,1,0,1,0,0,11151,36
+compiler_random,284,HumanEval/44,javascript,True,21,0,1,1,41,50,1,0,1,0,0,11151,36
+rare,284,HumanEval/44,javascript,True,21,0,1,1,41,50,1,0,1,0,0,11151,36
+rare_gap,284,HumanEval/44,javascript,True,21,0,1,1,41,50,1,0,1,0,0,11151,36
+rare_random,284,HumanEval/44,javascript,True,21,0,1,1,41,50,1,0,1,0,0,11151,36
+feedback_neural,284,HumanEval/44,javascript,True,21,0,1,1,41,50,1,0,1,0,0,11151,36
+base,147,HumanEval/23,python,True,24,0,0,0,47,50,0,0,1,0,0,3111,
+low,147,HumanEval/23,python,True,24,0,0,0,47,50,0,0,1,0,0,3111,
+cross,147,HumanEval/23,python,True,24,0,0,0,47,50,0,0,1,0,0,3111,
+all,147,HumanEval/23,python,True,24,0,0,0,47,50,0,0,1,0,0,3111,
+neural,147,HumanEval/23,python,True,24,0,0,0,47,50,0,0,1,0,0,3111,
+neural_mean,147,HumanEval/23,python,True,24,0,0,0,47,50,0,0,1,0,0,3111,
+feedback,147,HumanEval/23,python,True,24,0,0,0,47,50,0,0,1,0,0,3111,
+feedback_gap,147,HumanEval/23,python,True,24,0,0,0,47,50,0,0,1,0,0,3111,
+feedback_random,147,HumanEval/23,python,True,24,0,0,0,47,50,0,0,1,0,0,3111,
+zero,147,HumanEval/23,python,True,24,0,0,0,47,50,0,0,1,0,0,3111,
+zero_gap,147,HumanEval/23,python,True,24,0,0,0,47,50,0,0,1,0,0,3111,
+zero_random,147,HumanEval/23,python,True,24,0,0,0,47,50,0,0,1,0,0,3111,
+compiler,147,HumanEval/23,python,True,24,0,0,0,47,50,0,0,1,0,0,3111,
+compiler_gap,147,HumanEval/23,python,True,24,0,0,0,47,50,0,0,1,0,0,3111,
+compiler_random,147,HumanEval/23,python,True,24,0,0,0,47,50,0,0,1,0,0,3111,
+rare,147,HumanEval/23,python,True,24,0,0,0,47,50,0,0,1,0,0,3111,
+rare_gap,147,HumanEval/23,python,True,24,0,0,0,47,50,0,0,1,0,0,3111,
+rare_random,147,HumanEval/23,python,True,24,0,0,0,47,50,0,0,1,0,0,3111,
+feedback_neural,147,HumanEval/23,python,True,24,0,0,0,47,50,0,0,1,0,0,3111,
+base,809,HumanEval/122,javascript,True,18,0,0,0,32,49,0,0,1,0,0,8703,
+low,809,HumanEval/122,javascript,True,18,0,0,0,32,49,0,0,1,0,0,8703,
+cross,809,HumanEval/122,javascript,True,18,0,6,6,31,49,0,1,1,0,0,9171,26 32 38 39 44 49
+all,809,HumanEval/122,javascript,True,18,0,6,6,31,49,0,1,1,0,0,9171,26 32 38 39 44 49
+neural,809,HumanEval/122,javascript,True,18,0,0,0,32,49,0,0,1,0,0,8703,
+neural_mean,809,HumanEval/122,javascript,True,18,0,0,0,32,49,0,0,1,0,0,8703,
+feedback,809,HumanEval/122,javascript,True,18,0,0,0,32,49,0,0,1,0,0,8703,
+feedback_gap,809,HumanEval/122,javascript,True,18,0,0,0,32,49,0,0,1,0,0,8703,
+feedback_random,809,HumanEval/122,javascript,True,18,0,0,0,32,49,0,0,1,0,0,8703,
+zero,809,HumanEval/122,javascript,True,18,0,0,0,32,49,0,0,1,0,0,8703,
+zero_gap,809,HumanEval/122,javascript,True,18,0,0,0,32,49,0,0,1,0,0,8703,
+zero_random,809,HumanEval/122,javascript,True,18,0,0,0,32,49,0,0,1,0,0,8703,
+compiler,809,HumanEval/122,javascript,True,18,0,0,0,32,49,0,0,1,0,0,8703,
+compiler_gap,809,HumanEval/122,javascript,True,18,0,0,0,32,49,0,0,1,0,0,8703,
+compiler_random,809,HumanEval/122,javascript,True,18,0,0,0,32,49,0,0,1,0,0,8703,
+rare,809,HumanEval/122,javascript,True,18,0,0,0,32,49,0,0,1,0,0,8703,
+rare_gap,809,HumanEval/122,javascript,True,18,0,0,0,32,49,0,0,1,0,0,8703,
+rare_random,809,HumanEval/122,javascript,True,18,0,0,0,32,49,0,0,1,0,0,8703,
+feedback_neural,809,HumanEval/122,javascript,True,18,0,0,0,32,49,0,0,1,0,0,8703,
+base,560,HumanEval/85,python,False,25,0,0,0,43,49,0,0,1,0,0,8526,
+low,560,HumanEval/85,python,False,25,0,3,2,43,50,0,0,1,0,0,8464,41 44 48
+cross,560,HumanEval/85,python,False,25,0,6,5,40,50,0,3,1,0,0,8580,39 40 41 44 45 48
+all,560,HumanEval/85,python,False,25,0,6,5,40,50,0,3,1,0,0,8580,39 40 41 44 45 48
+neural,560,HumanEval/85,python,False,25,0,6,5,40,50,0,3,1,0,0,8580,39 40 41 44 45 48
+neural_mean,560,HumanEval/85,python,False,25,0,6,5,40,50,0,3,1,0,0,8580,39 40 41 44 45 48
+feedback,560,HumanEval/85,python,False,25,0,3,2,43,50,0,0,1,0,0,8464,41 44 48
+feedback_gap,560,HumanEval/85,python,False,25,0,3,2,43,50,0,0,1,0,0,8464,41 44 48
+feedback_random,560,HumanEval/85,python,False,25,0,3,2,43,50,0,0,1,0,0,8464,41 44 48
+zero,560,HumanEval/85,python,False,25,0,3,2,43,50,0,0,1,0,0,8464,41 44 48
+zero_gap,560,HumanEval/85,python,False,25,0,3,2,43,50,0,0,1,0,0,8464,41 44 48
+zero_random,560,HumanEval/85,python,False,25,0,3,2,43,50,0,0,1,0,0,8464,41 44 48
+compiler,560,HumanEval/85,python,False,25,0,3,2,43,50,0,0,1,0,0,8464,41 44 48
+compiler_gap,560,HumanEval/85,python,False,25,0,3,2,43,50,0,0,1,0,0,8464,41 44 48
+compiler_random,560,HumanEval/85,python,False,25,0,3,2,43,50,0,0,1,0,0,8464,41 44 48
+rare,560,HumanEval/85,python,False,25,0,3,2,43,50,0,0,1,0,0,8464,41 44 48
+rare_gap,560,HumanEval/85,python,False,25,0,3,2,43,50,0,0,1,0,0,8464,41 44 48
+rare_random,560,HumanEval/85,python,False,25,0,3,2,43,50,0,0,1,0,0,8464,41 44 48
+feedback_neural,560,HumanEval/85,python,False,25,0,6,5,40,50,0,3,1,0,0,8580,39 40 41 44 45 48
+base,431,HumanEval/66,javascript,True,19,0,0,0,29,50,0,0,1,0,0,8316,
+low,431,HumanEval/66,javascript,True,19,0,10,8,30,50,1,0,1,0,0,8607,25 26 30 33 36 37 41 43 48 49
+cross,431,HumanEval/66,javascript,True,19,0,6,5,30,50,1,0,1,0,0,8541,26 30 33 36 37 49
+all,431,HumanEval/66,javascript,True,19,0,10,8,30,50,1,0,1,0,0,8607,25 26 30 33 36 37 41 43 48 49
+neural,431,HumanEval/66,javascript,True,19,0,10,8,30,50,1,0,1,0,0,8607,25 26 30 33 36 37 41 43 48 49
+neural_mean,431,HumanEval/66,javascript,True,19,0,10,8,30,50,1,0,1,0,0,8607,25 26 30 33 36 37 41 43 48 49
+feedback,431,HumanEval/66,javascript,True,19,0,10,8,30,50,1,0,1,0,0,8607,25 26 30 33 36 37 41 43 48 49
+feedback_gap,431,HumanEval/66,javascript,True,19,0,10,8,30,50,1,0,1,0,0,8607,25 26 30 33 36 37 41 43 48 49
+feedback_random,431,HumanEval/66,javascript,True,19,0,10,8,30,50,1,0,1,0,0,8607,25 26 30 33 36 37 41 43 48 49
+zero,431,HumanEval/66,javascript,True,19,0,10,8,30,50,1,0,1,0,0,8607,25 26 30 33 36 37 41 43 48 49
+zero_gap,431,HumanEval/66,javascript,True,19,0,10,8,30,50,1,0,1,0,0,8607,25 26 30 33 36 37 41 43 48 49
+zero_random,431,HumanEval/66,javascript,True,19,0,10,8,30,50,1,0,1,0,0,8607,25 26 30 33 36 37 41 43 48 49
+compiler,431,HumanEval/66,javascript,True,19,0,10,8,30,50,1,0,1,0,0,8607,25 26 30 33 36 37 41 43 48 49
+compiler_gap,431,HumanEval/66,javascript,True,19,0,10,8,30,50,1,0,1,0,0,8607,25 26 30 33 36 37 41 43 48 49
+compiler_random,431,HumanEval/66,javascript,True,19,0,10,8,30,50,1,0,1,0,0,8607,25 26 30 33 36 37 41 43 48 49
+rare,431,HumanEval/66,javascript,True,19,0,10,8,30,50,1,0,1,0,0,8607,25 26 30 33 36 37 41 43 48 49
+rare_gap,431,HumanEval/66,javascript,True,19,0,10,8,30,50,1,0,1,0,0,8607,25 26 30 33 36 37 41 43 48 49
+rare_random,431,HumanEval/66,javascript,True,19,0,10,8,30,50,1,0,1,0,0,8607,25 26 30 33 36 37 41 43 48 49
+feedback_neural,431,HumanEval/66,javascript,True,19,0,10,8,30,50,1,0,1,0,0,8607,25 26 30 33 36 37 41 43 48 49
+base,469,HumanEval/72,python,False,25,0,0,0,41,50,0,0,1,0,0,17001,
+low,469,HumanEval/72,python,False,25,0,6,6,41,50,1,1,1,0,0,16887,26 33 36 38 41 45
+cross,469,HumanEval/72,python,False,25,0,6,6,41,50,1,1,1,0,0,16887,26 33 36 38 41 45
+all,469,HumanEval/72,python,False,25,0,6,6,41,50,1,1,1,0,0,16887,26 33 36 38 41 45
+neural,469,HumanEval/72,python,False,25,0,6,6,41,50,1,1,1,0,0,16887,26 33 36 38 41 45
+neural_mean,469,HumanEval/72,python,False,25,0,6,6,41,50,1,1,1,0,0,16887,26 33 36 38 41 45
+feedback,469,HumanEval/72,python,False,25,0,6,6,41,50,1,1,1,0,0,16887,26 33 36 38 41 45
+feedback_gap,469,HumanEval/72,python,False,25,0,6,6,41,50,1,1,1,0,0,16887,26 33 36 38 41 45
+feedback_random,469,HumanEval/72,python,False,25,0,6,6,41,50,1,1,1,0,0,16887,26 33 36 38 41 45
+zero,469,HumanEval/72,python,False,25,0,6,6,41,50,1,1,1,0,0,16887,26 33 36 38 41 45
+zero_gap,469,HumanEval/72,python,False,25,0,6,6,41,50,1,1,1,0,0,16887,26 33 36 38 41 45
+zero_random,469,HumanEval/72,python,False,25,0,6,6,41,50,1,1,1,0,0,16887,26 33 36 38 41 45
+compiler,469,HumanEval/72,python,False,25,0,6,6,41,50,1,1,1,0,0,16887,26 33 36 38 41 45
+compiler_gap,469,HumanEval/72,python,False,25,0,6,6,41,50,1,1,1,0,0,16887,26 33 36 38 41 45
+compiler_random,469,HumanEval/72,python,False,25,0,6,6,41,50,1,1,1,0,0,16887,26 33 36 38 41 45
+rare,469,HumanEval/72,python,False,25,0,6,6,41,50,1,1,1,0,0,16887,26 33 36 38 41 45
+rare_gap,469,HumanEval/72,python,False,25,0,6,6,41,50,1,1,1,0,0,16887,26 33 36 38 41 45
+rare_random,469,HumanEval/72,python,False,25,0,6,6,41,50,1,1,1,0,0,16887,26 33 36 38 41 45
+feedback_neural,469,HumanEval/72,python,False,25,0,6,6,41,50,1,1,1,0,0,16887,26 33 36 38 41 45
+base,277,HumanEval/43,javascript,True,24,0,0,0,47,50,0,0,1,0,0,6879,
+low,277,HumanEval/43,javascript,True,24,0,0,0,47,50,0,0,1,0,0,6879,
+cross,277,HumanEval/43,javascript,True,24,0,6,6,46,50,0,1,1,0,0,7288,26 28 32 40 44 48
+all,277,HumanEval/43,javascript,True,24,0,6,6,46,50,0,1,1,0,0,7288,26 28 32 40 44 48
+neural,277,HumanEval/43,javascript,True,24,0,5,5,47,50,0,0,1,0,0,7288,26 32 40 44 48
+neural_mean,277,HumanEval/43,javascript,True,24,0,5,5,47,50,0,0,1,0,0,7288,26 32 40 44 48
+feedback,277,HumanEval/43,javascript,True,24,0,0,0,47,50,0,0,1,0,0,6879,
+feedback_gap,277,HumanEval/43,javascript,True,24,0,0,0,47,50,0,0,1,0,0,6879,
+feedback_random,277,HumanEval/43,javascript,True,24,0,0,0,47,50,0,0,1,0,0,6879,
+zero,277,HumanEval/43,javascript,True,24,0,0,0,47,50,0,0,1,0,0,6879,
+zero_gap,277,HumanEval/43,javascript,True,24,0,0,0,47,50,0,0,1,0,0,6879,
+zero_random,277,HumanEval/43,javascript,True,24,0,0,0,47,50,0,0,1,0,0,6879,
+compiler,277,HumanEval/43,javascript,True,24,0,0,0,47,50,0,0,1,0,0,6879,
+compiler_gap,277,HumanEval/43,javascript,True,24,0,0,0,47,50,0,0,1,0,0,6879,
+compiler_random,277,HumanEval/43,javascript,True,24,0,0,0,47,50,0,0,1,0,0,6879,
+rare,277,HumanEval/43,javascript,True,24,0,0,0,47,50,0,0,1,0,0,6879,
+rare_gap,277,HumanEval/43,javascript,True,24,0,0,0,47,50,0,0,1,0,0,6879,
+rare_random,277,HumanEval/43,javascript,True,24,0,0,0,47,50,0,0,1,0,0,6879,
+feedback_neural,277,HumanEval/43,javascript,True,24,0,5,5,47,50,0,0,1,0,0,7288,26 32 40 44 48
+base,333,HumanEval/52,javascript,True,25,0,0,0,50,50,0,0,1,0,0,4323,
+low,333,HumanEval/52,javascript,True,25,0,0,0,50,50,0,0,1,0,0,4323,
+cross,333,HumanEval/52,javascript,True,25,0,6,6,49,50,0,1,1,0,0,4633,26 27 33 34 35 47
+all,333,HumanEval/52,javascript,True,25,0,6,6,49,50,0,1,1,0,0,4633,26 27 33 34 35 47
+neural,333,HumanEval/52,javascript,True,25,0,3,3,50,50,0,0,1,0,0,4375,27 35 47
+neural_mean,333,HumanEval/52,javascript,True,25,0,6,6,49,50,0,1,1,0,0,4633,26 27 33 34 35 47
+feedback,333,HumanEval/52,javascript,True,25,0,0,0,50,50,0,0,1,0,0,4323,
+feedback_gap,333,HumanEval/52,javascript,True,25,0,0,0,50,50,0,0,1,0,0,4323,
+feedback_random,333,HumanEval/52,javascript,True,25,0,0,0,50,50,0,0,1,0,0,4323,
+zero,333,HumanEval/52,javascript,True,25,0,0,0,50,50,0,0,1,0,0,4323,
+zero_gap,333,HumanEval/52,javascript,True,25,0,0,0,50,50,0,0,1,0,0,4323,
+zero_random,333,HumanEval/52,javascript,True,25,0,0,0,50,50,0,0,1,0,0,4323,
+compiler,333,HumanEval/52,javascript,True,25,0,0,0,50,50,0,0,1,0,0,4323,
+compiler_gap,333,HumanEval/52,javascript,True,25,0,0,0,50,50,0,0,1,0,0,4323,
+compiler_random,333,HumanEval/52,javascript,True,25,0,0,0,50,50,0,0,1,0,0,4323,
+rare,333,HumanEval/52,javascript,True,25,0,0,0,50,50,0,0,1,0,0,4323,
+rare_gap,333,HumanEval/52,javascript,True,25,0,0,0,50,50,0,0,1,0,0,4323,
+rare_random,333,HumanEval/52,javascript,True,25,0,0,0,50,50,0,0,1,0,0,4323,
+feedback_neural,333,HumanEval/52,javascript,True,25,0,3,3,50,50,0,0,1,0,0,4375,27 35 47
+base,518,HumanEval/79,python,False,24,1,0,0,23,48,0,0,1,0,0,13608,
+low,518,HumanEval/79,python,False,24,1,6,5,25,47,2,0,1,0,0,13612,27 34 35 41 45 47
+cross,518,HumanEval/79,python,False,24,1,6,5,25,47,2,0,1,0,0,13612,27 34 35 41 45 47
+all,518,HumanEval/79,python,False,24,1,6,5,25,47,2,0,1,0,0,13612,27 34 35 41 45 47
+neural,518,HumanEval/79,python,False,24,1,6,5,25,47,2,0,1,0,0,13612,27 34 35 41 45 47
+neural_mean,518,HumanEval/79,python,False,24,1,6,5,25,47,2,0,1,0,0,13612,27 34 35 41 45 47
+feedback,518,HumanEval/79,python,False,24,1,6,5,25,47,2,0,1,0,0,13612,27 34 35 41 45 47
+feedback_gap,518,HumanEval/79,python,False,24,1,6,5,25,47,2,0,1,0,0,13612,27 34 35 41 45 47
+feedback_random,518,HumanEval/79,python,False,24,1,6,5,25,47,2,0,1,0,0,13612,27 34 35 41 45 47
+zero,518,HumanEval/79,python,False,24,1,6,5,25,47,2,0,1,0,0,13612,27 34 35 41 45 47
+zero_gap,518,HumanEval/79,python,False,24,1,6,5,25,47,2,0,1,0,0,13612,27 34 35 41 45 47
+zero_random,518,HumanEval/79,python,False,24,1,6,5,25,47,2,0,1,0,0,13612,27 34 35 41 45 47
+compiler,518,HumanEval/79,python,False,24,1,6,5,25,47,2,0,1,0,0,13612,27 34 35 41 45 47
+compiler_gap,518,HumanEval/79,python,False,24,1,6,5,25,47,2,0,1,0,0,13612,27 34 35 41 45 47
+compiler_random,518,HumanEval/79,python,False,24,1,6,5,25,47,2,0,1,0,0,13612,27 34 35 41 45 47
+rare,518,HumanEval/79,python,False,24,1,6,5,25,47,2,0,1,0,0,13612,27 34 35 41 45 47
+rare_gap,518,HumanEval/79,python,False,24,1,6,5,25,47,2,0,1,0,0,13612,27 34 35 41 45 47
+rare_random,518,HumanEval/79,python,False,24,1,6,5,25,47,2,0,1,0,0,13612,27 34 35 41 45 47
+feedback_neural,518,HumanEval/79,python,False,24,1,6,5,25,47,2,0,1,0,0,13612,27 34 35 41 45 47
+base,956,HumanEval/146,javascript,True,1,0,0,0,7,50,0,0,1,0,0,12863,
+low,956,HumanEval/146,javascript,True,1,0,1,1,7,50,0,0,1,0,0,12810,37
+cross,956,HumanEval/146,javascript,True,1,0,6,6,7,50,0,0,1,0,0,12992,29 30 31 37 43 49
+all,956,HumanEval/146,javascript,True,1,0,6,6,7,50,0,0,1,0,0,12992,29 30 31 37 43 49
+neural,956,HumanEval/146,javascript,True,1,0,3,3,7,50,0,0,1,0,0,13062,30 37 43
+neural_mean,956,HumanEval/146,javascript,True,1,0,5,5,7,50,0,0,1,0,0,13055,29 30 37 43 49
+feedback,956,HumanEval/146,javascript,True,1,0,1,1,7,50,0,0,1,0,0,12810,37
+feedback_gap,956,HumanEval/146,javascript,True,1,0,1,1,7,50,0,0,1,0,0,12810,37
+feedback_random,956,HumanEval/146,javascript,True,1,0,1,1,7,50,0,0,1,0,0,12810,37
+zero,956,HumanEval/146,javascript,True,1,0,1,1,7,50,0,0,1,0,0,12810,37
+zero_gap,956,HumanEval/146,javascript,True,1,0,1,1,7,50,0,0,1,0,0,12810,37
+zero_random,956,HumanEval/146,javascript,True,1,0,1,1,7,50,0,0,1,0,0,12810,37
+compiler,956,HumanEval/146,javascript,True,1,0,1,1,7,50,0,0,1,0,0,12810,37
+compiler_gap,956,HumanEval/146,javascript,True,1,0,1,1,7,50,0,0,1,0,0,12810,37
+compiler_random,956,HumanEval/146,javascript,True,1,0,1,1,7,50,0,0,1,0,0,12810,37
+rare,956,HumanEval/146,javascript,True,1,0,6,6,7,50,0,0,1,0,0,12992,29 30 31 37 43 49
+rare_gap,956,HumanEval/146,javascript,True,1,0,6,6,7,50,0,0,1,0,0,12828,29 31 35 37 40 49
+rare_random,956,HumanEval/146,javascript,True,1,0,6,6,5,50,0,2,1,0,0,12604,25 31 37 42 46 47
+feedback_neural,956,HumanEval/146,javascript,True,1,0,3,3,7,50,0,0,1,0,0,13062,30 37 43
+base,420,HumanEval/65,python,True,11,0,0,0,7,49,0,0,1,0,0,14732,
+low,420,HumanEval/65,python,True,11,0,4,4,6,48,0,1,1,0,0,15403,25 33 39 43
+cross,420,HumanEval/65,python,True,11,0,6,6,6,49,0,1,1,0,0,15057,26 29 30 39 43 45
+all,420,HumanEval/65,python,True,11,0,8,8,6,48,0,1,1,0,0,15465,25 26 29 30 33 39 43 45
+neural,420,HumanEval/65,python,True,11,0,7,7,6,48,0,1,1,0,0,15638,25 26 29 30 33 39 43
+neural_mean,420,HumanEval/65,python,True,11,0,7,7,6,48,0,1,1,0,0,15638,25 26 29 30 33 39 43
+feedback,420,HumanEval/65,python,True,11,0,4,4,6,48,0,1,1,0,0,15403,25 33 39 43
+feedback_gap,420,HumanEval/65,python,True,11,0,4,4,6,48,0,1,1,0,0,15403,25 33 39 43
+feedback_random,420,HumanEval/65,python,True,11,0,4,4,6,48,0,1,1,0,0,15403,25 33 39 43
+zero,420,HumanEval/65,python,True,11,0,4,4,6,48,0,1,1,0,0,15403,25 33 39 43
+zero_gap,420,HumanEval/65,python,True,11,0,4,4,6,48,0,1,1,0,0,15403,25 33 39 43
+zero_random,420,HumanEval/65,python,True,11,0,4,4,6,48,0,1,1,0,0,15403,25 33 39 43
+compiler,420,HumanEval/65,python,True,11,0,4,4,6,48,0,1,1,0,0,15403,25 33 39 43
+compiler_gap,420,HumanEval/65,python,True,11,0,4,4,6,48,0,1,1,0,0,15403,25 33 39 43
+compiler_random,420,HumanEval/65,python,True,11,0,4,4,6,48,0,1,1,0,0,15403,25 33 39 43
+rare,420,HumanEval/65,python,True,11,0,4,4,6,48,0,1,1,0,0,15403,25 33 39 43
+rare_gap,420,HumanEval/65,python,True,11,0,4,4,6,48,0,1,1,0,0,15403,25 33 39 43
+rare_random,420,HumanEval/65,python,True,11,0,4,4,6,48,0,1,1,0,0,15403,25 33 39 43
+feedback_neural,420,HumanEval/65,python,True,11,0,7,7,6,48,0,1,1,0,0,15638,25 26 29 30 33 39 43
+base,760,HumanEval/115,javascript,True,6,0,0,0,1,50,0,0,1,0,0,11080,
+low,760,HumanEval/115,javascript,True,6,0,1,0,1,50,0,0,1,0,0,11080,43
+cross,760,HumanEval/115,javascript,True,6,0,6,5,1,50,0,0,1,0,0,11031,25 28 31 35 43 49
+all,760,HumanEval/115,javascript,True,6,0,6,5,1,50,0,0,1,0,0,11031,25 28 31 35 43 49
+neural,760,HumanEval/115,javascript,True,6,0,2,1,1,50,0,0,1,0,0,10885,31 43
+neural_mean,760,HumanEval/115,javascript,True,6,0,3,2,1,50,0,0,1,0,0,11083,31 35 43
+feedback,760,HumanEval/115,javascript,True,6,0,1,0,1,50,0,0,1,0,0,11080,43
+feedback_gap,760,HumanEval/115,javascript,True,6,0,1,0,1,50,0,0,1,0,0,11080,43
+feedback_random,760,HumanEval/115,javascript,True,6,0,1,0,1,50,0,0,1,0,0,11080,43
+zero,760,HumanEval/115,javascript,True,6,0,1,0,1,50,0,0,1,0,0,11080,43
+zero_gap,760,HumanEval/115,javascript,True,6,0,1,0,1,50,0,0,1,0,0,11080,43
+zero_random,760,HumanEval/115,javascript,True,6,0,1,0,1,50,0,0,1,0,0,11080,43
+compiler,760,HumanEval/115,javascript,True,6,0,1,0,1,50,0,0,1,0,0,11080,43
+compiler_gap,760,HumanEval/115,javascript,True,6,0,1,0,1,50,0,0,1,0,0,11080,43
+compiler_random,760,HumanEval/115,javascript,True,6,0,1,0,1,50,0,0,1,0,0,11080,43
+rare,760,HumanEval/115,javascript,True,6,0,1,0,1,50,0,0,1,0,0,11080,43
+rare_gap,760,HumanEval/115,javascript,True,6,0,1,0,1,50,0,0,1,0,0,11080,43
+rare_random,760,HumanEval/115,javascript,True,6,0,1,0,1,50,0,0,1,0,0,11080,43
+feedback_neural,760,HumanEval/115,javascript,True,6,0,2,1,1,50,0,0,1,0,0,10885,31 43

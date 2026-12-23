@@ -1,0 +1,5 @@
+trigger,n,different_sets,changed_slots,correct,compiled,coverage,wins,losses,neural_win,neural_loss,neural_vs_gap_p,coverage_p
+feedback,282,5,16,880,1636,41,22,10,0,0,1.0,1.0
+compiler,276,4,10,880,1636,41,22,10,0,0,1.0,1.0
+zero,266,2,8,879,1633,41,21,10,0,0,1.0,1.0
+rare,287,6,20,880,1636,41,22,10,0,0,1.0,1.0
