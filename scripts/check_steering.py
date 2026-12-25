@@ -61,7 +61,7 @@ for m,n in zip(models+['Pooled'],names+['Pooled']):
     x,y,g,l=results['MBPP',m]
     k=1728 if m=='Pooled' else 192
     if k==1728:b.append(r'\midrule')
-    b.append(line([n,f'{100*x/k:.2f}',f'{100*y/k:.2f}',f'{100*(y-x)/k:+.2f}',g,l]+results.get(('HumanEval',m),['--','--'])[:2]))
+    b.append(line([n,f'{100*x/k:.2f}',f'{100*y/k:.2f}',f'{100*(y-x)/k:+.2f}']))
 tex=(root/'paper'/'steering.tex').read_text(encoding='utf8')
 if 'ROWS8' in tex:
     (root/'paper'/'steering.tex').write_text(tex.replace('ROWS8','\n'.join(a)).replace('ROWS44','\n'.join(b)),encoding='utf8')
@@ -69,3 +69,19 @@ else:
     assert all(row in tex for row in a+b)
 print('\n'.join(a+b))
 
+
+# Table 6 uses ordered slots from experiment 11.4, including the held subset.
+with (root/'tables/exploration/paired_summary.csv').open() as f:
+    ordered={(r['split'],r['model'],r['metric'],r['arm']):r
+             for r in csv.DictReader(f) if r['reference']=='baseline'}
+main=(root/'paper/neurips_2026.tex').read_text(encoding='utf8')
+panel=main.split(r'\label{tab:dynamic}')[1].split(r'\end{table}')[0]
+for m,n,split in [(m,n,'all') for m,n in zip(models,names)]+[('all','All problems','all'),('all','Reserved subset','held')]:
+    row=[n]
+    for k in ('p50','p100'):
+        full=ordered[split,m,k,'frozen114']
+        logits=ordered[split,m,k,'logits_only']
+        assert full['ref_total']==logits['ref_total']
+        row.extend(f'{float(v):.2f}' for v in (full['ref_pct'],logits['rate_pct'],full['rate_pct']))
+    assert line(row) in panel,row
+print('Tables 6, 7 and 8 verified.')

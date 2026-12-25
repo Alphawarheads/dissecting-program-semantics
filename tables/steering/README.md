@@ -2,6 +2,8 @@
 
 See [the paper](../../paper/manuscript.pdf), Tables 7 and 8. Run `python scripts/check_steering.py` with NumPy from the repository root. The script checks the printed rows against the cell records and regenerates [paired.csv](paired.csv). It does not run model inference.
 
+Table 8 reports MBPP only. The archive retains the five-checkpoint HumanEval subset for reproducibility. It lacks matched controls for the other four checkpoints.
+
 ## Interpreting the files
 
 - `by_cell.csv` contains eight-draw MBPP outcomes for four checkpoints. A cell is one checkpoint, problem and language. The first two ordinary draws are shared. The random control averages six fixed pair choices, so it can be fractional. The joint rule retrieves donors using attribution without testing target answers. `contrasts.csv` contains pointwise problem bootstrap intervals.

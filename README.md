@@ -5,7 +5,7 @@
 
 [Compiled paper](paper/manuscript.pdf) | [Main source](paper/neurips_2026.tex) | [Intervention section](paper/steering.tex) | [Paired results and replication](tables/steering/README.md)
 
-Across 32 MBPP problems, six languages and nine checkpoints, steering covered 912 of 1,728 cells versus 895 for ordinary sampling with the same 44 seeds. The 61 gains and 44 losses give a net change of +0.98 percentage points (95% problem bootstrap interval [-0.06, 2.08], two-sided sign-flip p = 0.105). The matched HumanEval subset covers five checkpoints (+0.42 points, p = 0.690). Neither comparison establishes a reliable average improvement.
+Across 32 MBPP problems, six languages and nine checkpoints, coverage at 44 candidates was 51.79% for ordinary sampling and 52.78% for head steering with matched seeds. The unrounded difference was +0.98 percentage points (95% problem bootstrap interval [-0.06, 2.08], two-sided sign-flip p = 0.105). This experiment leaves the average effect uncertain.
 
 The separate eight-draw experiment used donor retrieval on four checkpoints. Granite gained 4.69 points initially and 1.56 points when replaying the same choices with new seeds. These are exploratory estimates. Compile the current source in paper/ with the NeurIPS 2026 style file from the course template. The PDF is the Overleaf build.
 
@@ -13,7 +13,7 @@ The separate eight-draw experiment used donor retrieval on four checkpoints. Gra
 
 [Paired results and bootstrap intervals](tables/exploration/paired_summary.csv) | [Method, data dictionary and replication](scripts/exploration/README.md) | [50 slots](tables/exploration/full114) | [100 slots](tables/exploration/budget100)
 
-We compared ordinary sampling, logit-only exploration and activation-guided exploration on the same 9,576 model/problem/language combinations. At 100 slots the three policies cover 4,197, 4,211 and 4,212 combinations. The full policy gains 73 and loses 58 relative to sampling. Its advantage over logit-only exploration is one combination (two gains, one loss). On the 32 reserved problem IDs, both exploration policies cover exactly the same 761 combinations, versus 766 for ordinary sampling. These data do not establish a transferable benefit from the attribution features.
+In Section 8.3, the development comparison at 50 draws reached 73.21% with either the full rule or the logits-only ablation, versus 66.07% with ordinary sampling. On reserved problems at 100 draws, the two exploration policies covered exactly the same cases (37.75%), versus 38.00% for ordinary sampling. Table 6 uses the actual order of draws. Table 5 estimates coverage over random subsets of the baseline pool.
 
 ## December 19 update · Nine checkpoints
 

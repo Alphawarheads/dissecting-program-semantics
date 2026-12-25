@@ -36,40 +36,37 @@ Qwen3 & 29.17 & 28.73 & 29.69 & 30.21 & 29.69 & +0.52\\
 \end{table}
 
 \paragraph{What does retrieval add?}
-Granite covered 86 instead of 77 cells (Table~\ref{tab:pair8}). The gain was 4.69 pp over ordinary sampling (95\% problem bootstrap interval $[1.04,8.85]$) and 3.30 pp over random pairs ($[1.04,5.82]$). The advantage over the static pair was only 1.04 pp ($[0.00,2.60]$). Individual pass rate changed by $+0.39$ pp and compilation by $-0.72$ pp. Both intervals included zero. Across four models, coverage rose from 351 to 357 of 768 cells. Granite was the largest observed gain among several exploratory comparisons. Keeping its pair choices fixed and replacing all eight seeds reduced the gain to 1.56 pp ($[{-2.60},6.25]$). This replay probes sensitivity to sampling, since the original choices still use the original two completions.
+On Granite, coverage increased from 40.10\% to 44.79\% (Table~\ref{tab:pair8}). The gain was 4.69 pp over ordinary sampling (95\% problem bootstrap interval $[1.04,8.85]$) and 3.30 pp over random pairs ($[1.04,5.82]$). The advantage over the static pair was only 1.04 pp ($[0.00,2.60]$). Individual pass rate changed by $+0.39$ pp and compilation by $-0.72$ pp. Both intervals included zero. Across all four models, coverage rose from 45.70\% to 46.48\%. Granite was the largest observed gain among several exploratory comparisons. With the same pair choices and eight fresh draws, Granite covered 42.71\% versus 41.15\% for ordinary sampling, a difference of 1.56 pp ($[{-2.60},6.25]$). This replay probes sensitivity to sampling, since the original choices still use the original two completions.
 
 \subsection{Seed-matched coverage across nine checkpoints}
 \label{sec:matched44}
-We next asked whether distributing draws across several head pairs broadens coverage. This experiment evaluates a different policy from Table~\ref{tab:pair8}. Both pools keep the same eight ordinary outputs. One adds 36 ordinary draws. The other steers those same 36 distinct seeds, cycling through all six pairs six times. Thus neither policy needs a target label to choose a pair. A cell counts as covered when any of its 44 programs passes the supplied tests. This measures the availability of a solution to a test-aware selector. A user without tests may be unable to identify it.
+The eight-draw comparison tests whether retrieval identifies a useful pair. We next asked whether distributing draws across all six pairs broadens coverage without retrieval. This experiment evaluates a different policy from Table~\ref{tab:pair8}. Both pools keep the same eight ordinary outputs. One adds 36 ordinary draws. The other steers those same 36 distinct seeds, cycling through all six pairs six times. Thus neither policy needs a target label to choose a pair. A cell counts as covered when any of its 44 programs passes the supplied tests. This measures the availability of a solution to a test-aware selector. A user without tests may be unable to identify it.
 
 \begin{table}[t]
 \centering\small
-\caption{Coverage at 44 candidates with matched seeds. Each checkpoint has 192 cells per available benchmark. MBPP gains and losses count cells covered exclusively by steering and ordinary sampling, respectively. HumanEval entries are counts out of 192. Dashes indicate missing matched controls. The pooled HumanEval denominator is 960.}
+\caption{MBPP coverage at 44 candidates (\%) across nine checkpoints. Both policies use identical seeds on the same 32 problems in six languages. The difference is steering minus ordinary sampling, computed before rounding.}
 \label{tab:matched44}
-\begin{tabular}{lrrrrrrr}
+\begin{tabular}{lrrr}
 \toprule
-&\multicolumn{5}{c}{MBPP}&\multicolumn{2}{c}{HumanEval}\\
-\cmidrule(lr){2-6}\cmidrule(lr){7-8}
-Checkpoint & Base (\%) & Steer (\%) & $\Delta$ (pp) & Gains & Losses & Base & Steer\\
+Checkpoint & Ordinary (\%) & Steering (\%) & $\Delta$ (pp)\\
 \midrule
-Granite & 59.38 & 61.46 & +2.08 & 6 & 2 & -- & --\\
-Qwen2.5-Coder & 71.35 & 69.27 & -2.08 & 1 & 5 & -- & --\\
-Qwen2.5 & 69.79 & 69.79 & +0.00 & 8 & 8 & -- & --\\
-Qwen3 & 43.23 & 45.31 & +2.08 & 10 & 6 & -- & --\\
-LFM2-700M & 46.35 & 49.48 & +3.12 & 9 & 3 & 37 & 35\\
-LFM2-350M & 18.75 & 16.15 & -2.60 & 3 & 8 & 4 & 6\\
-Gemma 3 & 27.08 & 29.69 & +2.60 & 10 & 5 & 7 & 7\\
-Hunyuan & 63.54 & 65.10 & +1.56 & 6 & 3 & 89 & 92\\
-ERNIE & 66.67 & 68.75 & +2.08 & 8 & 4 & 70 & 71\\
+Granite & 59.38 & 61.46 & +2.08\\
+Qwen2.5-Coder & 71.35 & 69.27 & -2.08\\
+Qwen2.5 & 69.79 & 69.79 & +0.00\\
+Qwen3 & 43.23 & 45.31 & +2.08\\
+LFM2-700M & 46.35 & 49.48 & +3.12\\
+LFM2-350M & 18.75 & 16.15 & -2.60\\
+Gemma 3 & 27.08 & 29.69 & +2.60\\
+Hunyuan & 63.54 & 65.10 & +1.56\\
+ERNIE & 66.67 & 68.75 & +2.08\\
 \midrule
-Pooled & 51.79 & 52.78 & +0.98 & 61 & 44 & 207 & 211\\
+Pooled & 51.79 & 52.78 & +0.98\\
 \bottomrule
 \end{tabular}
 \end{table}
 
-\paragraph{Gains and losses.}
-On MBPP, steering recovered 61 cells but lost 44 that ordinary sampling covered. Six checkpoints gained coverage, two lost coverage and one tied (Table~\ref{tab:matched44}). Across 1,728 cells the net change was 17, from 895 to 912 ($+0.98$ pp). Of 32 problem IDs, 13 gained coverage across models and languages, eight lost coverage and 11 tied. We resampled whole problem IDs 10,000 times, retaining all translations and checkpoints together. The 95\% percentile interval was $[-0.06,2.08]$ pp. An exact two-sided sign flip of the 32 paired problem totals gave $p=0.105$. On the five checkpoints with matched HumanEval controls, coverage rose from 207 to 211 of 960 cells ($+0.42$ pp, $[-1.04,1.88]$, $p=0.690$). Neither benchmark establishes a reliable average gain.
+\paragraph{Does the effect generalize across checkpoints?}
+On MBPP, pooled coverage increased from 51.79\% to 52.78\% (Table~\ref{tab:matched44}). Six checkpoints improved, two declined and one tied. The two LFM2 models moved in opposite directions. The same problems occur in every language and checkpoint, so the unit of inference is the problem ID. We resampled IDs 10,000 times, retaining translations and checkpoints together. The estimated difference was $+0.98$ pp (95\% percentile interval $[-0.06,2.08]$ pp). An exact two-sided sign-flip test on paired problem totals gave $p=0.105$. The data leave the direction of the average effect uncertain.
 
 \paragraph{Why seed allocation matters.}
-For the original four checkpoints on MBPP, applying every pair to the same six seeds produced 413 covered cells. Assigning 36 distinct seeds to the same number of interventions produced 472, compared with 468 under ordinary sampling. The large difference between the two steering pools includes a change in sampling diversity. Only the second comparison holds the added seeds fixed across policies. All differences use unrounded counts.
-
+For the four checkpoints in Table~\ref{tab:pair8}, the 44-candidate pool covered 53.78\% when all six pairs reused the same six additional seeds. Rotating the pairs across 36 distinct additional seeds raised coverage to 61.46\%, close to the 60.94\% from ordinary sampling. Only the latter two pools match both the candidate budget and the seed set. The four-checkpoint comparison isolates the change in sampling design within that subset. Table~\ref{tab:matched44} reports the matched design for all nine checkpoints.
