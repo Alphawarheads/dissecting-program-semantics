@@ -1,6 +1,14 @@
 # Dissecting Program Semantics in Small Code Language Models
 ## A Neuron-Level Study Across Programming Languages and Tasks
 
+## Does attention-head steering improve solution coverage?
+
+[Compiled paper](paper/manuscript.pdf) | [Main source](paper/neurips_2026.tex) | [Intervention section](paper/steering.tex) | [Paired results and replication](tables/steering/README.md)
+
+Across 32 MBPP problems, six languages and nine checkpoints, steering covered 912 of 1,728 cells versus 895 for ordinary sampling with the same 44 seeds. The 61 gains and 44 losses give a net change of +0.98 percentage points (95% problem bootstrap interval [-0.06, 2.08], two-sided sign-flip p = 0.105). The matched HumanEval subset covers five checkpoints (+0.42 points, p = 0.690). Neither comparison establishes a reliable average improvement.
+
+The separate eight-draw experiment used donor retrieval on four checkpoints. Granite gained 4.69 points initially and 1.56 points when replaying the same choices with new seeds. These are exploratory estimates. Compile the current source in paper/ with the NeurIPS 2026 style file from the course template. The PDF is the Overleaf build.
+
 ## Dynamic exploration across nine checkpoints
 
 [Paired results and bootstrap intervals](tables/exploration/paired_summary.csv) | [Method, data dictionary and replication](scripts/exploration/README.md) | [50 slots](tables/exploration/full114) | [100 slots](tables/exploration/budget100)

@@ -1,0 +1,79 @@
+\section{Prompt templates}\label{app:prompts}
+\noindent Braces denote substitutions. Lines wrap for display. We concatenate one opening, the common T1 instructions and the question with blank lines. P1 is the original opening.
+
+\subsection*{T1 \quad Function generation}
+\begingroup\footnotesize\setlength{\parskip}{1.8pt}
+\begin{Verbatim}[listparameters={\setlength{\topsep}{1.5pt}\setlength{\partopsep}{0pt}\setlength{\parskip}{0pt}}]
+P1   Implement the function specified in the question using the requested
+programming language.
+P2   Write a working solution to the following programming problem in the specified
+language.
+P3   You are given a function declaration and its requirements. Complete the
+implementation in the requested language so that it satisfies the specification.
+P4   Complete the following function.
+\end{Verbatim}
+\noindent\textbf{Shared instructions and question}
+\begin{Verbatim}[listparameters={\setlength{\topsep}{1.5pt}\setlength{\partopsep}{0pt}\setlength{\parskip}{0pt}}]
+Follow the given function signature, input constraints, and harness requirements
+exactly. Return only the requested function and any explicitly permitted helper
+functions. Do not include a main program, examples, tests, Markdown fences, or
+explanations.
+
+Question:
+Language: {language}
+Specification and function declaration:
+{source_prompt}
+Harness requirements: {requirement}
+\end{Verbatim}
+\noindent\textbf{Default requirement}
+\begin{Verbatim}[listparameters={\setlength{\topsep}{1.5pt}\setlength{\partopsep}{0pt}\setlength{\parskip}{0pt}}]
+Return the complete function with its original name and signature. Standard-library
+helper functions are permitted. The harness supplies the surrounding imports and
+test program. Do not repeat the surrounding class, package, imports, or tests.
+\end{Verbatim}
+\noindent\textbf{Haskell requirement}
+\begin{Verbatim}[listparameters={\setlength{\topsep}{1.5pt}\setlength{\partopsep}{0pt}\setlength{\parskip}{0pt}}]
+Return the complete function binding; you may include its type signature and helper
+bindings. Use Prelude unless a module is explicitly imported in the source. Do not
+add main or tests.
+\end{Verbatim}
+\endgroup
+\subsection*{T2--T5 \quad Tasks with a reference implementation}
+\begingroup\footnotesize\setlength{\parskip}{1.8pt}
+\noindent\textbf{T2}
+\begin{Verbatim}[listparameters={\setlength{\topsep}{1.5pt}\setlength{\partopsep}{0pt}\setlength{\parskip}{0pt}}]
+Predict the output of this {language} function. Return only its result as JSON. Use
+arrays for sequences.
+Code:
+{code}
+Arguments: {arguments}
+\end{Verbatim}
+\noindent\textbf{T3}
+\begin{Verbatim}[listparameters={\setlength{\topsep}{1.5pt}\setlength{\partopsep}{0pt}\setlength{\parskip}{0pt}}]
+Which description matches this {language} function? Return only A, B, C, or D.
+Code:
+{code}
+A. {description_A}
+B. {description_B}
+C. {description_C}
+D. {description_D}
+\end{Verbatim}
+\noindent\textbf{T4}
+\begin{Verbatim}[listparameters={\setlength{\topsep}{1.5pt}\setlength{\partopsep}{0pt}\setlength{\parskip}{0pt}}]
+Which {language} implementation satisfies this specification? Return only A, B, C,
+or D.
+Specification: {specification}
+A. {implementation_A}
+B. {implementation_B}
+C. {implementation_C}
+D. {implementation_D}
+\end{Verbatim}
+\noindent\textbf{T5}
+\begin{Verbatim}[listparameters={\setlength{\topsep}{1.5pt}\setlength{\partopsep}{0pt}\setlength{\parskip}{0pt}}]
+Will this assertion pass? Return only PASS or FAIL. Values use JSON notation.
+{language} code:
+{code}
+Arguments: {arguments}
+Expected result: {expected}
+\end{Verbatim}
+\endgroup

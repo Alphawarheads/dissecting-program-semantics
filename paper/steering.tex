@@ -1,0 +1,75 @@
+\subsection{Can an intervention on attention heads recover missed solutions?}
+\label{sec:headstudy}
+A recurring attribution pattern can accompany both a passing solution and an earlier failure. We examined the 394 checkpoint--problem--language cells whose first pass occurred on draws 51--100. For modules and heads separately, we measured the cosine distance from the first pass to its nearest absolute attribution profile among distinct failures on draws 1--25. We calibrated the distance against the corresponding distances for failures on draws 26--50. We required at least five reference and nine calibration failures. A profile was flagged when its upper-tail rank, including the query, was at most 0.10. Of 375 eligible cells, 322 (85.9\%) triggered neither flag, 30 triggered only the module flag, 15 only the head flag and eight both. The other 19 cells lacked calibration data. This diagnostic can miss local changes. It motivates testing whether a small change to an existing computation can recover a solution.
+
+\paragraph{Intervention.}
+We kept model weights fixed. At each decoding step we modified the output $h_j$ of two selected heads at the last position, immediately before the attention output projection,
+\[
+     h'_j = h_j + g_j(h_j-\mu_j),\qquad |g_j|\leq 0.2 .
+\]
+Here $\mu_j$ is the calibration mean. Positive gains amplify deviations from that mean and negative gains attenuate them. For a matrix $X$ of signed pass-minus-fail attribution contrasts on training problems, we used ridge coefficients $w=X^\top(XX^\top+I)^{-1}\mathbf{1}$ to orient the gains. We rescaled coefficients within the selected sets to cap their magnitude. Each checkpoint supplied four candidate heads and hence six possible pairs. Granite and the three Qwen models used previously inspected heads in layers 15--20 and 11--16, respectively. For the other five models we selected the six successive attention blocks with the largest summed squared coefficients and took the four largest absolute coefficients in that window. The selection procedures differ across cohorts. Gemma supplied only six training contrasts.
+
+\paragraph{Selecting a pair before seeing test outcomes.}
+For Granite and the three Qwen checkpoints we estimated which pair would improve coverage on a new problem. We used 32 HumanEval problems as donors and evaluated on 32 MBPP problems from MultiPL-E~\citep{mbpp,multiple} available in C++, Java, Haskell, JavaScript, Go and Rust. We used the first 32 cases that passed validation in all six languages after shuffling the common IDs. Each checkpoint contributed 192 cells per benchmark.
+
+We generated two ordinary completions and measured signed gradient-times-centered-activation attribution for each candidate head. The descriptor contains four means, four mean absolute values, four absolute differences between draws and six mean pairwise products. We standardized features using same-checkpoint, same-language donors, clipped each coordinate to $[-3,3]$ and retrieved the eight nearest donors by squared distance. Let $d_i(P)$ be the change in the indicator of at least one pass on donor $i$ when pair $P$ steers the last six of eight draws. We chose the pair maximizing
+\[
+  \widehat d(P)=\tfrac{1}{2}\,\mathrm{mean}_{i\in\mathcal N_8}d_i(P)
+                +\tfrac{1}{2}\,\mathrm{mean}_{i\in\mathcal D}d_i(P).
+\]
+The two initial draws count toward both budgets. We used the selected pair for six further draws with the same seeds as the ordinary control. Donor tests informed the rule. Target tests were used only for evaluation. We replayed decisions from precomputed alternatives, so equal candidate counts do not imply equal experimental cost.
+
+\begin{table}[t]
+\centering\small
+\caption{MBPP coverage within eight draws (\%). Random averages all six fixed pairs. Additive sums the estimated single-head gains. Static uses the best pair averaged over all donors without retrieval. Joint uses the retrieved pair estimate. The final column compares Joint with ordinary sampling in percentage points (pp).}
+\label{tab:pair8}
+\begin{tabular}{lrrrrrr}
+\toprule
+Checkpoint & Ordinary & Random & Additive & Static & Joint & $\Delta$ (pp)\\
+\midrule
+Granite & 40.10 & 41.49 & 42.71 & 43.75 & 44.79 & +4.69\\
+Qwen2.5-Coder & 57.81 & 57.55 & 56.25 & 56.25 & 56.77 & -1.04\\
+Qwen2.5 & 55.73 & 54.77 & 55.21 & 54.17 & 54.69 & -1.04\\
+Qwen3 & 29.17 & 28.73 & 29.69 & 30.21 & 29.69 & +0.52\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{What does retrieval add?}
+Granite covered 86 instead of 77 cells (Table~\ref{tab:pair8}). The gain was 4.69 pp over ordinary sampling (95\% problem bootstrap interval $[1.04,8.85]$) and 3.30 pp over random pairs ($[1.04,5.82]$). The advantage over the static pair was only 1.04 pp ($[0.00,2.60]$). Individual pass rate changed by $+0.39$ pp and compilation by $-0.72$ pp. Both intervals included zero. Across four models, coverage rose from 351 to 357 of 768 cells. Granite was the largest observed gain among several exploratory comparisons. Keeping its pair choices fixed and replacing all eight seeds reduced the gain to 1.56 pp ($[{-2.60},6.25]$). This replay probes sensitivity to sampling, since the original choices still use the original two completions.
+
+\subsection{Seed-matched coverage across nine checkpoints}
+\label{sec:matched44}
+We next asked whether distributing draws across several head pairs broadens coverage. This experiment evaluates a different policy from Table~\ref{tab:pair8}. Both pools keep the same eight ordinary outputs. One adds 36 ordinary draws. The other steers those same 36 distinct seeds, cycling through all six pairs six times. Thus neither policy needs a target label to choose a pair. A cell counts as covered when any of its 44 programs passes the supplied tests. This measures the availability of a solution to a test-aware selector. A user without tests may be unable to identify it.
+
+\begin{table}[t]
+\centering\small
+\caption{Coverage at 44 candidates with matched seeds. Each checkpoint has 192 cells per available benchmark. MBPP gains and losses count cells covered exclusively by steering and ordinary sampling, respectively. HumanEval entries are counts out of 192. Dashes indicate missing matched controls. The pooled HumanEval denominator is 960.}
+\label{tab:matched44}
+\begin{tabular}{lrrrrrrr}
+\toprule
+&\multicolumn{5}{c}{MBPP}&\multicolumn{2}{c}{HumanEval}\\
+\cmidrule(lr){2-6}\cmidrule(lr){7-8}
+Checkpoint & Base (\%) & Steer (\%) & $\Delta$ (pp) & Gains & Losses & Base & Steer\\
+\midrule
+Granite & 59.38 & 61.46 & +2.08 & 6 & 2 & -- & --\\
+Qwen2.5-Coder & 71.35 & 69.27 & -2.08 & 1 & 5 & -- & --\\
+Qwen2.5 & 69.79 & 69.79 & +0.00 & 8 & 8 & -- & --\\
+Qwen3 & 43.23 & 45.31 & +2.08 & 10 & 6 & -- & --\\
+LFM2-700M & 46.35 & 49.48 & +3.12 & 9 & 3 & 37 & 35\\
+LFM2-350M & 18.75 & 16.15 & -2.60 & 3 & 8 & 4 & 6\\
+Gemma 3 & 27.08 & 29.69 & +2.60 & 10 & 5 & 7 & 7\\
+Hunyuan & 63.54 & 65.10 & +1.56 & 6 & 3 & 89 & 92\\
+ERNIE & 66.67 & 68.75 & +2.08 & 8 & 4 & 70 & 71\\
+\midrule
+Pooled & 51.79 & 52.78 & +0.98 & 61 & 44 & 207 & 211\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Gains and losses.}
+On MBPP, steering recovered 61 cells but lost 44 that ordinary sampling covered. Six checkpoints gained coverage, two lost coverage and one tied (Table~\ref{tab:matched44}). Across 1,728 cells the net change was 17, from 895 to 912 ($+0.98$ pp). Of 32 problem IDs, 13 gained coverage across models and languages, eight lost coverage and 11 tied. We resampled whole problem IDs 10,000 times, retaining all translations and checkpoints together. The 95\% percentile interval was $[-0.06,2.08]$ pp. An exact two-sided sign flip of the 32 paired problem totals gave $p=0.105$. On the five checkpoints with matched HumanEval controls, coverage rose from 207 to 211 of 960 cells ($+0.42$ pp, $[-1.04,1.88]$, $p=0.690$). Neither benchmark establishes a reliable average gain.
+
+\paragraph{Why seed allocation matters.}
+For the original four checkpoints on MBPP, applying every pair to the same six seeds produced 413 covered cells. Assigning 36 distinct seeds to the same number of interventions produced 472, compared with 468 under ordinary sampling. The large difference between the two steering pools includes a change in sampling diversity. Only the second comparison holds the added seeds fixed across policies. All differences use unrounded counts.
+
