@@ -13,6 +13,8 @@ names=['Granite','Qwen2.5-Coder','Qwen2.5','Qwen3','LFM2-700M','LFM2-350M','Gemm
 methods=['baseline','random','single_pass8','static_pair_pass8','joint_pass8']
 rows=read('by_cell.csv')
 def line(a):
+    if str(a[-1]).startswith('+') and float(a[-1]) > 0:
+        a = a[:-1] + [r'\textbf{' + a[-1] + '}']
     return ' & '.join(map(str,a))+r'\\'
 a=[]
 for m,n in zip(models[:4],names):
