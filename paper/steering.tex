@@ -1,6 +1,9 @@
 \subsection{Can an intervention on attention heads recover missed solutions?}
 \label{sec:headstudy}
-A recurring attribution pattern can accompany both a passing solution and an earlier failure. We examined the 394 checkpoint--problem--language cells whose first pass occurred on draws 51--100. For modules and heads separately, we measured the cosine distance from the first pass to its nearest absolute attribution profile among distinct failures on draws 1--25. We calibrated the distance against the corresponding distances for failures on draws 26--50. We required at least five reference and nine calibration failures. A profile was flagged when its upper-tail rank, including the query, was at most 0.10. Of 375 eligible cells, 322 (85.9\%) triggered neither flag, 30 triggered only the module flag, 15 only the head flag and eight both. The other 19 cells lacked calibration data. This diagnostic can miss local changes. It motivates testing whether a small change to an existing computation can recover a solution.
+In 394 cells the first pass occurred on draws 51--100. For modules and heads separately, we measured its cosine distance to the nearest absolute attribution profile among distinct failures on draws 1--25. We compared this distance with those of failures on draws 26--50, flagging upper-tail ranks of at most 0.10 (query included). We required five or more reference failures and at least nine calibration failures. Of 375 eligible cells, 85.9\% triggered neither flag. This diagnostic can miss local changes, motivating a test of whether small interventions can recover solutions.
+
+\paragraph{Why intervene on heads?}
+MLP neurons showed the most consistent pass advantage, but absolute overlap gives no direction for changing a channel. The token policy above used both neurons and heads. For a direct intervention, four candidate heads give six pairs that we can evaluate exhaustively on donors and rotate under a fixed draw budget. We use signed contrasts to choose the direction. This design tests a tractable head intervention and leaves the relative efficacy of neuron steering open.
 
 \paragraph{Intervention.}
 We kept model weights fixed. At each decoding step we modified the output $h_j$ of two selected heads at the last position, immediately before the attention output projection,
@@ -40,7 +43,7 @@ On Granite, coverage increased from 40.10\% to 44.79\% (Table~\ref{tab:pair8}). 
 
 \subsection{Seed-matched coverage across nine checkpoints}
 \label{sec:matched44}
-The eight-draw comparison tests whether retrieval identifies a useful pair. We next asked whether distributing draws across all six pairs broadens coverage without retrieval. This experiment evaluates a different policy from Table~\ref{tab:pair8}. Both pools keep the same eight ordinary outputs. One adds 36 ordinary draws. The other steers those same 36 distinct seeds, cycling through all six pairs six times. Thus neither policy needs a target label to choose a pair. A cell counts as covered when any of its 44 programs passes the supplied tests. This measures the availability of a solution to a test-aware selector. A user without tests may be unable to identify it.
+We next replace retrieval with a fixed rotation across all six pairs. Both pools start with the same eight ordinary outputs. One adds 36 ordinary draws. The other steers the same 36 distinct seeds, using each pair six times. Coverage requires any of the 44 programs to pass. It measures whether a solution is available, even if a user without tests cannot identify it.
 
 \begin{table}[t]
 \centering\small
@@ -66,7 +69,10 @@ Pooled & 51.79 & 52.78 & +0.98\\
 \end{table}
 
 \paragraph{Does the effect generalize across checkpoints?}
-On MBPP, pooled coverage increased from 51.79\% to 52.78\% (Table~\ref{tab:matched44}). Six checkpoints improved, two declined and one tied. The two LFM2 models moved in opposite directions. The same problems occur in every language and checkpoint, so the unit of inference is the problem ID. We resampled IDs 10,000 times, retaining translations and checkpoints together. The estimated difference was $+0.98$ pp (95\% percentile interval $[-0.06,2.08]$ pp). An exact two-sided sign-flip test on paired problem totals gave $p=0.105$. The data leave the direction of the average effect uncertain.
+Pooled MBPP coverage rose from 51.79\% to 52.78\% (Table~\ref{tab:matched44}). Six checkpoints improved, two declined and one tied. Resampling 32 problem IDs 10,000 times with translations and checkpoints together gave $+0.98$ pp (95\% interval $[-0.06,2.08]$). An exact two-sided sign-flip test on paired problem totals gave $p=0.105$. The direction of the average effect remains uncertain.
+
+\paragraph{Variation by language.}
+Pooling checkpoints within each language, the largest change was in Java ($+3.82$ pp), followed by Go ($+1.74$), JavaScript and Rust ($+0.69$ each), C++ ($-0.35$) and Haskell ($-0.69$). Excluding Java reduced the pooled difference to $+0.42$ pp. These post hoc summaries describe where the observed change occurred. They do not establish a language-specific benefit.
 
 \paragraph{Why seed allocation matters.}
-For the four checkpoints in Table~\ref{tab:pair8}, the 44-candidate pool covered 53.78\% when all six pairs reused the same six additional seeds. Rotating the pairs across 36 distinct additional seeds raised coverage to 61.46\%, close to the 60.94\% from ordinary sampling. Only the latter two pools match both the candidate budget and the seed set. The four-checkpoint comparison isolates the change in sampling design within that subset. Table~\ref{tab:matched44} reports the matched design for all nine checkpoints.
+For the four checkpoints in Table~\ref{tab:pair8}, steering covered 53.78\% when all six pairs reused the same six additional seeds. With 36 distinct additional seeds, steering covered 61.46\% versus 60.94\% for ordinary sampling. Only the latter comparison matches both candidate count and seed set.

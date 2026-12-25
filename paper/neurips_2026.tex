@@ -17,22 +17,22 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-When a small language model solves the same programming problem repeatedly, which computations recur, and can they guide generation? We analyze 957,600 attempts from nine checkpoints on 152 HumanEval problems in seven languages. After deduplication and length matching, two passing solutions share more highly attributed MLP neurons than two failures in all 38 eligible checkpoint--language groups across eight checkpoints (median gap 2.98 percentage points). Failures also share problem-specific activity. We test two uses of this signal with model weights fixed. At 100 attempts, token exploration with and without attribution covers the same 37.75\% of reserved cases, compared with 38.00\% for ordinary sampling. On 32 MBPP problems in six languages, steering pairs of attention heads with matched sampling seeds covers 52.78\% of cases versus 51.79\% for ordinary sampling at 44 candidates. The gain of 0.98 percentage points has a 95\% problem bootstrap interval of $[-0.06,2.08]$. Recurrence is reproducible across many groups, but neither intervention demonstrates a reliable average improvement.
+When a small language model solves the same programming problem repeatedly, which computations recur, and can they guide generation? We analyze 957,600 attempts from nine checkpoints on 152 HumanEval problems in seven languages. After deduplication and length matching, pairs of passing solutions have higher mean overlap in top-ranked MLP neurons than pairs of failures in all 38 eligible checkpoint--language groups across eight checkpoints (median gap 2.98 percentage points). Failures also share problem-specific activity. We test two uses of this signal with model weights fixed. At 100 attempts, token exploration with and without attribution covers the same 37.75\% of reserved cases, compared with 38.00\% for ordinary sampling. On 32 MBPP problems in six languages, steering pairs of attention heads with matched sampling seeds covers 52.78\% of cases versus 51.79\% for ordinary sampling at 44 candidates. The gain of 0.98 percentage points has a 95\% problem bootstrap interval of $[-0.06,2.08]$. Recurrence is reproducible across many groups, but neither intervention demonstrates a reliable average improvement.
 \end{abstract}
 
 \section{Introduction}
 Large language models can synthesize functions from natural-language specifications and solve algorithmic problems under competition constraints. Codex solved 28.8\% of HumanEval problems with a single sample and 70.2\% with up to 100 samples per problem \citep{humaneval}. AlphaCode combined large-scale sampling with filtering and clustering to reach roughly the median competitor in simulated Codeforces contests \citep{alphacode}. These results expose a practical difficulty. A model may generate a working solution somewhere in a large pool while still producing an incorrect program on the first attempt. What changes inside the model between those two outcomes?
 
-This question matters for small models that run under tight inference budgets. Generating and testing dozens of candidates can erase the savings of using a compact model, and a developer may have no tests for the intended behavior. Reliability also varies across languages. Even at fixed language and prompt, the model can alternate between passing and failing solutions. Aggregate accuracy obscures what these attempts share.
+For small models, repeated sampling and testing can erase the savings of using a compact model. A developer may also lack tests to select a working solution. Even with the language and prompt held fixed, average accuracy obscures what passing and failing attempts share.
 
-Limited capacity makes that overlap difficult to interpret. A multilingual model must track language-specific syntax alongside operations such as indexing and comparison that recur across languages. In toy networks, superposition allows sparse features to share representational dimensions at the cost of interference \citep{superposition}. This suggests a hypothesis for compact code models. A component that contributes to a loop in several languages may also support unrelated features. Even within one language, two programs may share a loop and differ only in whether the final iteration includes an endpoint. A highly recurrent component could reflect the shared loop while revealing little about the boundary error.
+A compact model must handle both language-specific syntax and operations shared across languages. In toy networks, superposition lets sparse features share dimensions at the cost of interference \citep{superposition}. Consider two loops that differ only in whether they include the final index. A unit might recur because both programs use a loop, yet tell us little about the boundary error. We measure correctness by executable tests and recurrence by overlap in attribution rankings. Shared syntax, identifiers or library calls can produce such overlap even when programs behave differently.
 
 Prior work identifies neurons associated with programming languages and concepts \citep{kargaran,yin}. We ask a complementary question. \emph{When the problem is held fixed, does the internal pattern that recurs across successful solutions also recur across failures?} We compare distinct programs of similar length, then vary the problem, programming language, instruction, and task. Across architectures, we compare which problems elicit similar attribution patterns without assuming a correspondence between neuron indices.
 
-An association measured after execution may be difficult to exploit during generation. For instance, two passing solutions could share a loop invariant, but two failures could just as easily repeat an off-by-one error. A decoder sees only a prefix when it must choose the loop bound. We test two decisions a generator can make before it sees the test outcomes. Where should it branch to a different token, and which attention heads, if any, should it change?
+Can a decoder use these patterns before it sees a test verdict? We ask where it should try an alternative token and which attention heads, if any, it should modify.
 
 \paragraph{Contributions.}
-We make three contributions.\footnote{Code and tables (private)\enspace \url{https://github.com/Alphawarheads/dissecting-program-semantics}.}
+Our study has three parts.\footnote{Code and tables (private)\enspace \url{https://github.com/Alphawarheads/dissecting-program-semantics}.}
 \begin{itemize}
 \setlength{\itemsep}{2pt}
 \item \textbf{Recurrence and correctness.} We compare modules, neurons and heads on matched programs, vary instructions, languages and tasks, and measure cross-model agreement on problem identity and correctness across nine small checkpoints.
@@ -48,7 +48,7 @@ HumanEval and MultiPL-E pair specifications with executable tests across languag
 Studies of code models localize language-specific and shared features \citep{kargaran,yin}. Gurnee et al.~\citep{universal} match neurons across GPT-2 training runs using activation correlations. Our checkpoints differ in width, depth, and architecture. Following representational similarity analysis \citep{rsa}, we compare relationships among problems using debiased CKA \citep{cka,biascka}. Agreement at this level leaves individual neuron identities unresolved.
 
 \paragraph{Interventions for code generation.}
-CodeT ranks programs using generated tests \citep{codet}, and CodeRL learns from execution feedback \citep{coderl}. Activation patching can test causal hypotheses suggested by gradient attribution \citep{meng,zhang,atp}. Contrastive activation addition steers decoding with differences of mean activations \citep{caa}. Rahman et al.~\citep{steercode} steer programming language and library choice. Low-rank adaptation learns weight updates \citep{lora}. Our token exploration policy uses attribution to rank sites for branching without fitting new parameters. It changes a discrete token choice while keeping the internal computation of each forward pass intact. We separately intervene on the outputs of attention heads and measure coverage under matched sampling seeds.
+CodeT ranks programs using generated tests \citep{codet}, and CodeRL learns from execution feedback \citep{coderl}. Activation patching can test causal hypotheses suggested by gradient attribution \citep{meng,zhang,atp}. Contrastive activation addition steers decoding with differences of mean activations \citep{caa}. Rahman et al.~\citep{steercode} steer programming language and library choice. Low-rank adaptation learns weight updates \citep{lora}. We evaluate two inference-time policies with fixed weights. One ranks token alternatives using attribution. The other modifies head outputs under matched sampling seeds.
 
 \section{Experimental setup}
 \begin{table}[!ht]
@@ -91,7 +91,7 @@ For answer $y$ to prompt $x$, let $F$ be the mean token log likelihood of $y$ gi
 Here $H$ includes generated positions that predict a subsequent answer token. We estimate the baseline $\mu_m$ from 70 fixed pilot continuations per model without using test outcomes. Pilot problems remain in the analysis. We apply the same score to each MLP channel before the down projection and to each attention head before the output projection. For both LFM2 variants, we count heads only in attention layers. For Granite we score channels at the input to the shared MLP output projection. We rank absolute scores across layers separately for each unit type and answer, retaining the top 20\% of modules, 1\% of MLP channels or 20\% of heads, rounded up. A channel is called a neuron throughout. These sets measure local sensitivity of the observed answer's log likelihood. Selection alone cannot establish causal necessity. Gemma's 100 Java attempts on HumanEval/96 produced empty answers and count only toward accuracy.
 
 \paragraph{Matched comparisons.}
-Within each problem we deduplicated evaluated code, excluding conflicting labels and otherwise keeping the lowest seed. We greedily paired passing and failing answers without replacement by smallest token-count difference, breaking ties by seed. Pairs had to fall in the same 32-token bin, differ by at most eight tokens, and agree on whether generation reached the token limit. We retained problems with at least five pairs. 
+Within each problem we deduplicated evaluated code, excluding conflicting labels and otherwise keeping the lowest seed. We greedily paired passing and failing answers without replacement by smallest token-count difference, breaking ties by seed. Pairs had to fall in the same 32-token bin, differ by at most eight tokens, and agree on whether generation reached the token limit. We retained problems with at least five pairs.
 
 \paragraph{Three contrasts.}
 For each checkpoint and language we average Jaccard overlap $J$ over distinct answer pairs within a problem, then equally over problems. Write $W_{CC}$ for two passes, $W_{EE}$ for two failures and $W_{CE}$ for a mixed pair. For $B$ we average over pairs of answers from different problems, then equally over distinct problem pairs. We ask whether holding the problem fixed increases overlap ($G$), whether passes are more consistent ($D$), and whether matching the outcome matters on average ($S$).
@@ -124,7 +124,7 @@ Attention head & 26.75 & 25.77 & 25.54 & 3.70 & 2.65 & 2.14 & 1.39 & 1.07\\
 \end{tabular*}
 \end{table}
 
-\paragraph{The problem leaves a signature even in failures.}
+\paragraph{Failures also show problem-specific overlap.}
 In all 38 eligible groups, same-problem overlap exceeded cross-problem overlap for every outcome pairing at all three resolutions (Table~\ref{tab:units}). Even a pass and a failure shared more MLP neurons when they answered the same question (median gain 5.69 pp). For neurons and heads, every pointwise gain interval excluded zero. For modules we also pooled CC, EE and CE with weights $(1/4,1/4,1/2)$. The median pooled gain was 1.57 pp. We tested it with 1,999 shuffles within outcome, length and truncation strata using 100,000 fixed cross-problem pairs.
 
 \begin{figure}[p]
@@ -136,10 +136,12 @@ In all 38 eligible groups, same-problem overlap exceeded cross-problem overlap f
 \paragraph{Passing solutions are more consistent, with exceptions.}
 The pass advantage $D$ was positive and supported for neurons in all 38 eligible groups (Figure~\ref{fig:effects}). Heads showed a positive estimate in 36 groups and support in 28. Modules showed support in 16. ERNIE illustrates the distinction. Neurons showed a supported advantage in all six eligible languages, while heads showed none. Its head estimates were slightly negative in Python and JavaScript. The outcome contrast $S$ had support in 38 groups for neurons and 36 for heads.
 
-The other 25 groups cannot support the same inference. Gemma 3 passed 4,426 of 106,400 attempts. After deduplication and length matching, its 271 pairs covered only one to nine problems per language. Across the seven languages its median $D$ was 4.34 pp for neurons and 2.67 pp for heads. These estimates are descriptive. Java, for example, contributes just one problem with five pairs. LFM2-350M passed only one of 15,200 Java attempts, so no problem could supply the five required pairs.
+The remaining 25 groups have limited coverage. Gemma 3 supplied 271 matched pairs but only one to nine problems per language. Its median $D$ across languages was 4.34 pp for neurons and 2.67 pp for heads, both descriptive. LFM2-350M passed only one Java attempt, precluding a matched comparison.
 
-\paragraph{Does the result depend on counting a problem multiple times?}
-Neuron $D$ was positive in 1,829 of 2,142 eligible model--language--problem cells and head $D$ in 1,462. We averaged cells within each original problem and weighted the 139 problems equally. Resampling whole IDs 5,000 times gave a mean advantage of 2.98 pp for neurons (95\% interval $[2.66,3.36]$) and 1.35 pp for heads ($[1.17,1.57]$). The respective counts of positive problem means were 138 and 131. This check keeps translations together but conditions on observed coverage.
+\paragraph{Sensitivity to problem coverage.}
+The matched analysis covers 2,142 of 9,576 checkpoint--language--problem cells (22.37\%). To give each problem equal weight, we averaged $D$ over its available cells, then over 139 problems. The mean was 2.98 pp for neurons (95\% interval $[2.66,3.36]$) and 1.35 pp for heads ($[1.17,1.57]$), resampling whole IDs 5,000 times. The corresponding problem means were positive for 138 and 131 IDs.
+
+Holding the 38 eligible groups fixed, we raised the minimum number of matched pairs per cell from five to 10, 15 and 20. Mean neuron $D$ fell to 2.65, 2.47 and 2.31 pp over 133, 126 and 120 retained problems, respectively. At the strictest threshold, 96.67\% of problem means remained positive. These descriptive checks change which cells contribute, so the smaller gap may reflect a different mix of problems.
 
 \paragraph{Comparing models on identical problems.}
 In the original five-checkpoint subset, only Python had at least 20 problems shared by all four eligible models. On these 22 problems, mean neuron $D$ was positive for Qwen2.5-Coder, Qwen2.5, Qwen3 and LFM2-700M (0.42, 2.20, 1.49 and 3.38 pp). Head differences were $-0.14$, 1.63, 0.58 and 1.97 pp, respectively. This descriptive check shows how changing the problem set can affect the sign of a small estimate.
@@ -243,7 +245,7 @@ Single-token answers have no generated history to score. We therefore recomputed
 Across 7,893 responses per task, T3, T4 and T5 scored 30.86\%, 29.93\% and 50.35\%, against uniform baselines of 25\%, 25\% and 50\%. T2 yielded 17 strict matches (0.22\%). Removing fences and unwrapping a sole \texttt{result} field raised the count to 476 (6.03\%). T2 therefore measures format compliance alongside execution. A single response per cell for T2--T5 cannot estimate repeatability.
 
 No eligible cross-task comparison met the adjusted criterion under strict scoring (0/1,597, minimum $q=.063$) or normalization (0/1,621, minimum $q=.0504$). The latter minimum lies close to the cutoff. These tests leave small transfer effects unresolved.
-The stronger evidence for recurrence across openings than across tasks is consistent with task dependence. Coverage, scoring and attribution position also change across tasks, so this comparison cannot isolate the effect of the instruction alone.
+Under strict scoring, no contrast involving a T2 pass reached the 20-ID threshold. Differences in coverage, scoring and attribution position prevent us from isolating task effects by comparing these results with the opening controls.
 \section{Shared problem geometry and weak agreement on correctness}
 
 \paragraph{Exploratory cross-model alignment.}
@@ -271,7 +273,7 @@ Of 880 within-model block tests, 650 supported positive directional consistency.
 
 \section{Multilingual evaluation dataset}
 \paragraph{Scope and provenance.}
-Our experiments use HumanEval and MBPP with MultiPL-E translations \citep{humaneval,mbpp,multiple}. For future evaluation we index 6,917 entries from Aizu Online Judge, CSES, CodingBat, Harvard CS50, Helsinki MOOCs, Rustlings and Exercism \citep{exercism}. We retain provenance, grading evidence, reuse terms and source-specific difficulty when available. A judge ID alone does not ensure access to tests.
+We evaluated models on HumanEval and MBPP with MultiPL-E translations \citep{humaneval,mbpp,multiple}. Separately, we screened 9,420 entries and retained 6,917 with grading evidence across Aizu Online Judge, CSES, CodingBat, Harvard CS50, Helsinki MOOCs, Rustlings and Exercism \citep{exercism}. We record provenance, reuse terms and available difficulty ratings. A judge ID alone does not guarantee test access.
 \paragraph{Grouping and coverage.}
 We grouped ports by exercise slug or function name, matched long normalized statements and reviewed additional course equivalents. We retained 416 candidate pairs for further review. Distinct keys can still encode similar tasks. Of 5,299 candidate families, 3,790 have a standard input/output entry and 3,701 have unresolved reuse terms. The index preserves links and metadata. The accompanying repository records the sources, checksums, grouping rules and counts by language.
 
@@ -307,11 +309,11 @@ Gemma 3 & 4.16 & 7.30 & 8.40 & 10.49 & 11.09 & 6.93 \\
 
 Table~\ref{tab:oracle100} shows that checkpoint rankings depend on the sampling budget. Hunyuan trailed ERNIE at one draw (14.03\% vs.\ 17.50\%) but covered more pairs at 100 draws (60.90\% vs.\ 53.95\%). Among pairs solved by Qwen2.5-Coder, 28.11\% had a per-attempt pass rate of at most 10\%, making selection difficult even when a solution was available.
 
-For a selector restricted to this pool, pass@100 is an empirical upper bound. A decoder can exceed it by producing a passing program outside the pool. We therefore compare policies within each checkpoint, problem and language combination (a cell). Sections~\ref{sec:dynamic} and~\ref{sec:allocation} change token selection. Sections~\ref{sec:headstudy} and~\ref{sec:matched44} change head activations directly.
+A selector cannot recover a solution absent from its pool. Can patterns measured on completed programs guide the generation of new candidates? We first use neuron and head recurrence to rank token alternatives, then directly modify attention heads. Both comparisons count final programs within each checkpoint--problem--language combination (a cell).
 
 \subsection{Dynamic exploration budget}
 \label{sec:dynamic}
-The recurrence results suggest two competing predictions. Passing answers tend to share more MLP neurons, so a token supported by recurring units might be worth exploring. Yet failures also recruit many of these units. If recurrence mainly identifies the problem, a small gap between token logits may tell us just as much about where to branch. We test these predictions by changing one token choice per selected attempt and ablating the attribution term.
+We test whether recurring units help identify where to try a second-choice token beyond what the gap between the two leading logits predicts. Each selected attempt permits one forced choice.
 
 \paragraph{Warm-up and candidate sites.}
 We retain the first 25 ordinary samples in every cell. We divide the remaining 75 slots into three blocks of 25. For each slot we replay its baseline prefix and look for the first eligible position after eight generated tokens and before the 384-token cutoff. Lexical rules rotate among subsets of four classes by slot and cell ID. They target comparisons, boundary values, loop ranges and return expressions. For example, after \texttt{if i}, a model might favor $<$ over $\leq$. The two operators differ on equality, so a single choice can change program behavior. The rules inspect the prefix and predicted alternatives. They do not determine whether equality is the right behavior.
@@ -327,14 +329,14 @@ At a candidate site, let $t_1,\ldots,t_5$ be the five highest-logit tokens. For 
 The first term favors uncertain choices. The second rewards the runner-up when its attributed units recur more often than those of the leading token. The profiles mix passes and failures, so a high score need not predict a repair.
 
 \paragraph{Allocation and ablation.}
-In each block we select up to 12 sites with the smallest gaps satisfying $g\leq1.8$. If at least 20 warm-up attempts failed to compile, we also select sites with $g>1.8$ among the six highest scores in the entire block. This trigger limits when attribution can affect decoding. The \emph{logits-only} control drops the sum in Eq.~\ref{eq:branch} and retains the trigger, site rules and caps. Actual branch counts can differ. At selected sites we force $t_2$ once and resample the suffix. We reuse the original completion if it already chose $t_2$ or if the slot was unselected. Model weights and hidden states remain unchanged. Hidden test outcomes play no role in branch selection.
+In each block we select up to 12 sites with the smallest gaps satisfying $g\leq1.8$. If at least 20 warm-up attempts failed to compile, we also select sites with $g>1.8$ among the six highest scores in the entire block. This trigger limits when attribution can affect decoding. The \emph{logits-only} control drops the sum in Eq.~\ref{eq:branch} and retains the trigger, site rules and caps. Actual branch counts can differ. At selected sites we force $t_2$ once and resample the suffix. We reuse the original completion if it already chose $t_2$ or if the slot was unselected. We never edit weights or hidden states directly. Hidden test outcomes play no role in branch selection.
 
 \subsection{Does attribution improve token exploration?}\label{sec:allocation}
 \paragraph{What was fixed before evaluation?}
-We partitioned the 152 problem IDs into 100 for earlier analysis, 20 for development and 32 reserved for evaluating the policy, keeping translations together. We chose the rule on 56 Qwen2.5-Coder development cells (eight per language) and froze it across checkpoints. Extending the budget from 50 to 100 repeats the same block rule without updating the warm-up profiles. Earlier descriptive analyses used the entire benchmark. The reserved IDs test transfer of the allocation rule within this benchmark. The full sample includes development data.
+We kept translations together and assigned 100 IDs to earlier analysis, 20 to development and 32 to policy evaluation. We chose the rule on 56 Qwen2.5-Coder development cells (eight per language), froze it across checkpoints and repeated it in each block with fixed warm-up profiles. The 32 IDs were reserved for policy evaluation only. Earlier descriptive analyses used all 152 IDs.
 
 \paragraph{Outcome and uncertainty.}
-For each policy we measure the fraction of cells with at least one pass in the first $k$ ordered slots. Order matters because early attempts guide later decisions. Table~\ref{tab:oracle100} averages over random subsets, so its baseline can differ at 50 and coincides at 100 for ordinary sampling. We compare equal numbers of final programs. Offline replay, peer-language samples and gradient computations add work, so this comparison cannot establish a speedup. For the decoding comparisons, we resample problem IDs 10,000 times, keeping all languages, checkpoints and policies together. We report paired 95\% percentile intervals conditional on these runs. Checkpoint comparisons are exploratory.
+We report the fraction of cells with a pass in the first $k$ ordered slots. Table~\ref{tab:oracle100} instead averages over random subsets, so ordinary coverage can differ at 50 but agrees at 100. Equal candidate counts do not match the cost of replay, peer-language samples or gradients. Paired 95\% percentile intervals use 10,000 draws of problem IDs, retaining all translations, checkpoints and policies together. They condition on these runs.
 
 \begin{table}[htbp]
 \centering\small
@@ -363,13 +365,15 @@ Reserved subset & 33.23 & 33.33 & 33.43 & 38.00 & 37.75 & 37.75\\
 \end{table}
 
 \paragraph{Development ablation.}
-On the Qwen2.5-Coder development subset, coverage at 50 attempts rose from 66.07\% with ordinary sampling to 69.64\% with small-gap exploration and 73.21\% with the full rule. The full rule also raised the individual pass rate from 31.00\% to 31.43\% and compilation success from 57.89\% to 58.46\%. However, the logits-only ablation also reached 73.21\% coverage and 31.43\% individual accuracy. Selecting the same number of additional large-gap sites at random yielded 73.21\% coverage and 31.36\% accuracy. The development result therefore does not isolate an advantage from attribution.
+On the Qwen2.5-Coder development subset, 50-draw coverage was 66.07\% with ordinary sampling, 69.64\% with small-gap exploration and 73.21\% with the full rule. Individual pass and compilation rates rose from 31.00\% to 31.43\% and from 57.89\% to 58.46\%, respectively. Logits alone matched both the full rule's coverage and pass rate. Choosing the same number of extra large-gap sites randomly also reached 73.21\% coverage, with 31.36\% passing.
 
 \paragraph{Transfer to reserved problems.}
 On the reserved subset (Table~\ref{tab:dynamic}), the full rule changed coverage at 50 attempts from 33.23\% to 33.43\% ($+0.20$ pp, 95\% interval $[-0.15,0.55]$). At 100 attempts coverage changed from 38.00\% to 37.75\% ($-0.25$ pp, $[-0.69,0.20]$). The full and logits-only policies covered exactly the same cases at 100 attempts. Even for Qwen2.5-Coder, coverage at that budget fell from 69.64\% to 68.75\% on reserved problems.
 
-\paragraph{Why coverage barely changed.}
-Across the full benchmark, the compiler trigger fired in 33.64\% of cells. The full and logits-only policies replaced a token in 10.24\% and 10.20\% of attempts, respectively. At 100 attempts the full score improved coverage over logits alone by just $0.010$ pp ($[-0.021,0.052]$). Relative to ordinary sampling, the full rule changed coverage by $+0.16$ pp ($[-0.06,0.38]$) while individual accuracy fell from 12.95\% to 12.89\% and compilation success from 51.69\% to 51.64\%. Coverage depends on whether any candidate passes, so small changes in average accuracy need not move coverage in the same direction. All differences use unrounded rates.
+\paragraph{How often could attribution matter?}
+Only the compiler trigger, active in 33.64\% of all cells, allowed attribution to affect selection. Across 2,016 reserved cells at 100 attempts, the full and logits-only rules differed in the number of actual replacements in 2.48\% of cells and in the number of passes in 0.15\%. Equal counts can mask different token choices. This narrow contrast limits what the ablation can tell us about attribution under other policies.
+
+On all problems, including development, the full rule changed coverage at 100 attempts by $+0.010$ pp versus logits alone ($[-0.021,0.052]$) and $+0.16$ pp versus ordinary sampling ($[-0.06,0.38]$). Relative to ordinary sampling, individual accuracy fell from 12.95\% to 12.89\% and compilation success from 51.69\% to 51.64\%. Differences use unrounded rates.
 
 \input{steering.tex}
 
@@ -381,9 +385,9 @@ Attribution depends on calibration and rank cutoffs. Shared code fragments or fo
 The token exploration policy uses lexical rules, unsigned attribution, parallel translations and compiler feedback. The head interventions depend on the choice of candidate heads and a small donor set. We explored multiple policies and seed sets. Intervention intervals are pointwise and do not correct for this search. Intervals cover problem variation under fixed seeds and checkpoints.
 
 \section{Conclusion \& Future Works}
-Repeated attempts share a problem-specific pattern even when the programs fail. Passing solutions show the clearest additional overlap at the level of individual MLP neurons. This retrospective regularity gives limited guidance about what to change during decoding. At 100 attempts the activation and logit-only policies covered exactly the same cells on the reserved problems. With direct head steering, the largest eight-draw gain shrank on new seeds. Across nine checkpoints on MBPP, rotating head pairs at matched seeds changed coverage from 51.79\% to 52.78\%. The interval for the difference includes zero. The results support recurrence as a description of completed programs, while its value for guiding generation remains uncertain.
+Even failed programs shared problem-specific attribution patterns. Among problems with enough distinct, comparable passes and failures, passing solutions showed the most consistent overlap advantage for MLP neurons. This association gave limited guidance during generation. Attribution and logits alone covered the same reserved cells at 100 attempts. The largest eight-draw steering gain shrank on fresh seeds, and the nine-checkpoint estimate on MBPP remained compatible with zero. Whether recurrence helps under other intervention rules remains open.
 
-A useful next test is whether a rule can identify harmful interventions before generation. Such a rule should be fixed on separate problems, evaluated across independent seed sets and compared with ordinary sampling at matched inference time. A larger sample of independent problems would help distinguish small effects from variation across tasks.
+A next step is to match compilable failures to passes by syntax tree and token similarity. This would help separate shared code structure from behavior. Future intervention studies should freeze decisions on separate problems, vary seeds independently and match inference time.
 
 \clearpage
 \begingroup\small
@@ -401,7 +405,7 @@ A useful next test is whether a rule can identify harmful interventions before g
 \bibitem{atp} J. Kram\'ar, T. Lieberum, R. Shah, and N. Nanda. AtP*: An Efficient and Scalable Method for Localizing LLM Behaviour to Components. arXiv:2403.00745, 2024.
 \bibitem{qwen} B. Hui et al. Qwen2.5-Coder Technical Report. arXiv:2409.12186, 2024. \url{https://arxiv.org/abs/2409.12186}.
 \bibitem{bh} Y. Benjamini and Y. Hochberg. Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing. \emph{Journal of the Royal Statistical Society, Series B}, 57(1):289--300, 1995.
-\bibitem{curveball} G. Strona et al. A Fast and Unbiased Procedure to Randomize Ecological Binary Matrices with Fixed Row and Column Totals. \emph{Nature Communications}, 5:4114, 2014. doi:10.1038/ncomms5114.
+
 \bibitem{evalplus} J. Liu, C. S. Xia, Y. Wang, and L. Zhang. Is Your Code Generated by ChatGPT Really Correct? Rigorous Evaluation of Large Language Models for Code Generation. \emph{NeurIPS}, 36, 2023.
 \bibitem{lora} E. J. Hu et al. LoRA: Low-Rank Adaptation of Large Language Models. \emph{ICLR}, 2022. \url{https://openreview.net/forum?id=nZeVKeeFYf9}.
 

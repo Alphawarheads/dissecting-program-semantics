@@ -1,6 +1,10 @@
 # Dissecting Program Semantics in Small Code Language Models
 ## A Neuron-Level Study Across Programming Languages and Tasks
 
+## Manuscript checks
+
+Run `python scripts/descriptive_checks.py` to reproduce the [MLP matching thresholds](tables/checks/mlp_thresholds.csv), [reserved-set ablation](tables/checks/held_ablation.csv) and [MBPP breakdown](tables/checks/mbpp_languages.csv) from archived summaries. The first keeps the original 38 groups and re-averages over retained cells within each problem, then over IDs. The second compares aggregate counts within each cell, which cannot identify individual edits. The language breakdown is exploratory.
+
 ## Does attention-head steering improve solution coverage?
 
 [Compiled paper](paper/manuscript.pdf) | [Main source](paper/neurips_2026.tex) | [Intervention section](paper/steering.tex) | [Paired results and replication](tables/steering/README.md)
