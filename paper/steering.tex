@@ -1,4 +1,4 @@
-\subsection{Can an intervention on attention heads recover missed solutions?}
+\subsection{Which head pair should steer the last six of eight draws?}
 \label{sec:headstudy}
 In 394 cells the first pass occurred on draws 51--100. For modules and heads separately, we measured its cosine distance to the nearest absolute attribution profile among distinct failures on draws 1--25. We compared this distance with those of failures on draws 26--50, flagging upper-tail ranks of at most 0.10 (query included). We required five or more reference failures and at least nine calibration failures. Of 375 eligible cells, 85.9\% triggered neither flag. This diagnostic can miss local changes, motivating a test of whether small interventions can recover solutions.
 
@@ -20,11 +20,11 @@ We generated two ordinary completions and measured signed gradient-times-centere
   \widehat d(P)=\tfrac{1}{2}\,\mathrm{mean}_{i\in\mathcal N_8}d_i(P)
                 +\tfrac{1}{2}\,\mathrm{mean}_{i\in\mathcal D}d_i(P).
 \]
-The two initial draws count toward both budgets. We used the selected pair for six further draws with the same seeds as the ordinary control. Donor tests informed the rule. Target tests were used only for evaluation. We replayed decisions from precomputed alternatives, so equal candidate counts do not imply equal experimental cost.
+Both policies count the first two draws and use identical seeds for the remaining six. Only donor outcomes inform selection. Replaying precomputed alternatives matches candidate counts but adds computation.
 
-\begin{table}[t]
+\begin{table}[!ht]
 \centering\small
-\caption{MBPP coverage within eight draws (\%). Random averages all six fixed pairs. Additive sums the estimated single-head gains. Static uses the best pair averaged over all donors without retrieval. Joint uses the retrieved pair estimate. The final column compares Joint with ordinary sampling in percentage points (pp).}
+\caption{Pair selection on MBPP at eight draws (\%). Random averages six pairs. Additive sums single-head estimates. Static uses the best pair across donors. Joint retrieves similar donors. Bold marks positive differences between Joint and ordinary sampling.}
 \label{tab:pair8}
 \begin{tabular}{lrrrrrr}
 \toprule
@@ -39,15 +39,15 @@ Qwen3 & 29.17 & 28.73 & 29.69 & 30.21 & 29.69 & \textbf{+0.52}\\
 \end{table}
 
 \paragraph{What does retrieval add?}
-On Granite, coverage increased from 40.10\% to 44.79\% (Table~\ref{tab:pair8}). The gain was 4.69 pp over ordinary sampling (95\% problem bootstrap interval $[1.04,8.85]$) and 3.30 pp over random pairs ($[1.04,5.82]$). The advantage over the static pair was only 1.04 pp ($[0.00,2.60]$). Individual pass rate changed by $+0.39$ pp and compilation by $-0.72$ pp. Both intervals included zero. Across all four models, coverage rose from 45.70\% to 46.48\%. Granite was the largest observed gain among several exploratory comparisons. With the same pair choices and eight fresh draws, Granite covered 42.71\% versus 41.15\% for ordinary sampling, a difference of 1.56 pp ($[{-2.60},6.25]$). This replay probes sensitivity to sampling, since the original choices still use the original two completions.
+Across four models, Joint covered 46.48\% versus 45.70\% for ordinary sampling (Table~\ref{tab:pair8}). Granite showed the largest gain, $+4.69$ pp (95\% problem bootstrap interval $[1.04,8.85]$). Joint beat Random by 3.30 pp ($[1.04,5.82]$) but exceeded Static by only 1.04 pp ($[0.00,2.60]$). Individual pass and compilation rates changed by $+0.39$ and $-0.72$ pp, with both intervals spanning zero. Reusing the original pair choices on eight fresh draws reduced Granite's advantage to 1.56 pp (42.71\% vs.\ 41.15\%, $[-2.60,6.25]$). This checks seed sensitivity with the original retrieval decisions held fixed.
 
-\subsection{Seed-matched coverage across nine checkpoints}
+\subsection{Does rotating head pairs improve coverage at a fixed budget?}
 \label{sec:matched44}
-We next replace retrieval with a fixed rotation across all six pairs. Both pools start with the same eight ordinary outputs. One adds 36 ordinary draws. The other steers the same 36 distinct seeds, using each pair six times. Coverage requires any of the 44 programs to pass. It measures whether a solution is available, even if a user without tests cannot identify it.
+Here we test whether varying the intervention across draws broadens coverage. We drop retrieval and cycle through all six pairs six times, comparing each steered draw with ordinary sampling at the same seed. We retain the same eight initial ordinary outputs in both pools. This tests rotation at 44 draws, so the difference from Table~\ref{tab:pair8} cannot identify the effect of increasing the budget alone.
 
-\begin{table}[t]
+\begin{table}[!ht]
 \centering\small
-\caption{MBPP coverage at 44 candidates (\%) across nine checkpoints. Both policies use identical seeds on the same 32 problems in six languages. The difference is steering minus ordinary sampling, computed before rounding.}
+\caption{Fixed rotation on MBPP at 44 draws (\%). Both policies share eight ordinary draws and the same 36 additional seeds. Bold marks positive changes in coverage, computed before rounding.}
 \label{tab:matched44}
 \begin{tabular}{lrrr}
 \toprule
@@ -68,8 +68,8 @@ Pooled & 51.79 & 52.78 & \textbf{+0.98}\\
 \end{tabular}
 \end{table}
 
-\paragraph{Does the effect generalize across checkpoints?}
-Pooled MBPP coverage rose from 51.79\% to 52.78\% (Table~\ref{tab:matched44}). Six checkpoints improved, two declined and one tied. Resampling 32 problem IDs 10,000 times with translations and checkpoints together gave $+0.98$ pp (95\% interval $[-0.06,2.08]$). An exact two-sided sign-flip test on paired problem totals gave $p=0.105$. The direction of the average effect remains uncertain.
+\paragraph{Coverage across nine checkpoints.}
+Pooled MBPP coverage rose from 51.79\% to 52.78\% (Table~\ref{tab:matched44}). Six checkpoints improved, two declined and one tied. Resampling 32 problem IDs 10,000 times with translations and checkpoints together gave $+0.98$ pp (95\% interval $[-0.06,2.08]$). An exact two-sided sign-flip test on paired problem totals gave $p=0.105$. The direction of the average effect remains uncertain. Coverage measures whether a passing program exists in the pool. Selecting it without tests is a separate problem.
 
 \paragraph{Variation by language.}
 Pooling checkpoints within each language, the largest change was in Java ($+3.82$ pp), followed by Go ($+1.74$), JavaScript and Rust ($+0.69$ each), C++ ($-0.35$) and Haskell ($-0.69$). Excluding Java reduced the pooled difference to $+0.42$ pp. These post hoc summaries describe where the observed change occurred. They do not establish a language-specific benefit.

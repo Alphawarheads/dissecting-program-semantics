@@ -340,7 +340,7 @@ We report the fraction of cells with a pass in the first $k$ ordered slots. Tabl
 
 \begin{table}[htbp]
 \centering\small
-\caption{Ordered coverage (\%) for dynamic exploration. Each entry is the percentage of problem--language pairs with a passing program by the stated budget. Base uses ordinary sampling. Logits omits the attribution term from the full rule. Checkpoint rows include all 152 problems. The final two rows pool checkpoints and overlap because the reserved problems are a subset.}
+\caption{Ordered coverage (\%) by sampling budget. Base samples normally. Logits drops attribution from Full. Bold marks each row maximum within a budget, including ties. Model rows use all 152 problems. The pooled rows cover all problems and the 32 reserved IDs, respectively.}
 \label{tab:dynamic}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
 \toprule
@@ -348,18 +348,18 @@ We report the fraction of cells with a pass in the first $k$ ordered slots. Tabl
 \cmidrule(lr){2-4}\cmidrule(lr){5-7}
 Checkpoint & Base & Logits & Full & Base & Logits & Full\\
 \midrule
-Qwen2.5-Coder & 66.45 & 66.82 & 66.92 & 70.21 & 71.33 & 71.24\\
-Hunyuan & 54.89 & 54.79 & 54.79 & 60.90 & 61.00 & 61.09\\
-Qwen2.5 & 54.42 & 54.23 & 54.32 & 59.77 & 60.15 & 60.24\\
-ERNIE & 49.06 & 48.78 & 48.78 & 53.95 & 53.67 & 53.67\\
-Granite & 38.16 & 38.44 & 38.44 & 43.23 & 43.33 & 43.33\\
-Qwen3 & 36.84 & 37.22 & 37.22 & 40.98 & 41.07 & 41.07\\
-LFM2-700M & 31.67 & 31.77 & 31.86 & 35.43 & 35.43 & 35.43\\
-LFM2-350M & 15.60 & 15.60 & 15.60 & 18.89 & 18.61 & 18.61\\
-Gemma 3 & 10.34 & 10.34 & 10.34 & 11.09 & 11.18 & 11.18\\
+Qwen2.5-Coder & 66.45 & 66.82 & \textbf{66.92} & 70.21 & \textbf{71.33} & 71.24\\
+Hunyuan & \textbf{54.89} & 54.79 & 54.79 & 60.90 & 61.00 & \textbf{61.09}\\
+Qwen2.5 & \textbf{54.42} & 54.23 & 54.32 & 59.77 & 60.15 & \textbf{60.24}\\
+ERNIE & \textbf{49.06} & 48.78 & 48.78 & \textbf{53.95} & 53.67 & 53.67\\
+Granite & 38.16 & \textbf{38.44} & \textbf{38.44} & 43.23 & \textbf{43.33} & \textbf{43.33}\\
+Qwen3 & 36.84 & \textbf{37.22} & \textbf{37.22} & 40.98 & \textbf{41.07} & \textbf{41.07}\\
+LFM2-700M & 31.67 & 31.77 & \textbf{31.86} & \textbf{35.43} & \textbf{35.43} & \textbf{35.43}\\
+LFM2-350M & \textbf{15.60} & \textbf{15.60} & \textbf{15.60} & \textbf{18.89} & 18.61 & 18.61\\
+Gemma 3 & \textbf{10.34} & \textbf{10.34} & \textbf{10.34} & 11.09 & \textbf{11.18} & \textbf{11.18}\\
 \midrule
-All problems & 39.71 & 39.78 & 39.81 & 43.83 & 43.97 & 43.98\\
-Reserved subset & 33.23 & 33.33 & 33.43 & 38.00 & 37.75 & 37.75\\
+All problems & 39.71 & 39.78 & \textbf{39.81} & 43.83 & 43.97 & \textbf{43.98}\\
+Reserved subset & 33.23 & 33.33 & \textbf{33.43} & \textbf{38.00} & 37.75 & 37.75\\
 \bottomrule
 \end{tabular*}
 \end{table}

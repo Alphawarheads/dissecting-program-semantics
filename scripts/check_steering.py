@@ -84,6 +84,7 @@ for m,n,split in [(m,n,'all') for m,n in zip(models,names)]+[('all','All problem
         full=ordered[split,m,k,'frozen114']
         logits=ordered[split,m,k,'logits_only']
         assert full['ref_total']==logits['ref_total']
-        row.extend(f'{float(v):.2f}' for v in (full['ref_pct'],logits['rate_pct'],full['rate_pct']))
+        values = [float(v) for v in (full['ref_pct'], logits['rate_pct'], full['rate_pct'])]
+        row.extend(r'\textbf{' + f'{v:.2f}' + '}' if v == max(values) else f'{v:.2f}' for v in values)
     assert line(row) in panel,row
 print('Tables 6, 7 and 8 verified.')
