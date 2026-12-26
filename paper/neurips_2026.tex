@@ -41,14 +41,14 @@ Our study has three parts.\footnote{Code and tables (private)\enspace \url{https
 \end{itemize}
 
 \section{Related Works}
-
-HumanEval and MultiPL-E provide executable tests across languages \citep{humaneval,multiple}. EvalPlus shows why passing a suite need not imply correctness on unseen inputs \citep{evalplus}. CRUXEval motivates our output prediction task \citep{cruxeval}.
+\paragraph{Code generation and evaluation.}
+HumanEval and MultiPL-E pair specifications with executable tests across languages \citep{humaneval,multiple}. EvalPlus shows how additional tests expose previously undetected faults \citep{evalplus}. We therefore interpret a pass relative to the supplied suite. CRUXEval motivates our output prediction task \citep{cruxeval}. Our separate Exercism subset \citep{exercism} provides parallel reference checks for evaluation beyond HumanEval.
 
 \paragraph{Shared representations.}
-Gurnee et al.~\citep{universal} match neurons across GPT-2 runs. For models of different widths and architectures, we compare relationships among problems using debiased centered kernel alignment (CKA) \citep{rsa,cka,biascka}.
+Studies of code models localize language-specific and shared features \citep{kargaran,yin}. Gurnee et al.~\citep{universal} match neurons across GPT-2 training runs using activation correlations. Our checkpoints differ in width, depth, and architecture. Following representational similarity analysis \citep{rsa}, we compare relationships among problems using debiased CKA \citep{cka,biascka}. Agreement at this level leaves individual neuron identities unresolved.
 
 \paragraph{Interventions for code generation.}
-CodeT ranks programs using generated tests \citep{codet}, and CodeRL learns from execution feedback \citep{coderl}. Activation patching tests hypotheses from attribution \citep{meng,zhang,atp}. Prior steering work targets behavior via activation differences \citep{caa} or controls language and library choice \citep{steercode}. We measure executable solution coverage without fitting weight updates such as LoRA \citep{lora}.
+CodeT ranks programs using generated tests \citep{codet}, and CodeRL learns from execution feedback \citep{coderl}. Activation patching can test causal hypotheses suggested by gradient attribution \citep{meng,zhang,atp}. Contrastive activation addition steers decoding with differences of mean activations \citep{caa}. Rahman et al.~\citep{steercode} steer programming language and library choice. Low-rank adaptation learns weight updates \citep{lora}. We evaluate two inference-time policies with fixed weights. One ranks token alternatives using attribution. The other modifies head outputs under matched sampling seeds.
 
 \section{Experimental setup}
 \begin{table}[!ht]
