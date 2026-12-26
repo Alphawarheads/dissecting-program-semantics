@@ -1,19 +1,19 @@
 \subsection{Which head pair should steer the last six of eight draws?}
 \label{sec:headstudy}
-In 394 cells the first pass occurred on draws 51--100. For modules and heads separately, we measured its cosine distance to the nearest absolute attribution profile among distinct failures on draws 1--25. We compared this distance with those of failures on draws 26--50, flagging upper-tail ranks of at most 0.10 (query included). We required five or more reference failures and at least nine calibration failures. Of 375 eligible cells, 85.9\% triggered neither flag. This diagnostic can miss local changes, motivating a test of whether small interventions can recover solutions.
+Of 394 HumanEval cells first solved on draws 51--100, 375 had at least five distinct reference failures (draws 1--25) and nine calibration failures (26--50). We ranked the first pass's cosine distance to its nearest reference against calibration distances using absolute module and head attribution separately. In 85.9\% of eligible cells both upper-tail ranks exceeded 0.10 (query included). Local changes could still matter.
 
 \paragraph{Why intervene on heads?}
-MLP neurons showed the most consistent pass advantage, but absolute overlap gives no direction for changing a channel. The token policy above used both neurons and heads. For a direct intervention, four candidate heads give six pairs that we can evaluate exhaustively on donors and rotate under a fixed draw budget. We use signed contrasts to choose the direction. This design tests a tractable head intervention and leaves the relative efficacy of neuron steering open.
+MLP overlap showed the clearest pass advantage but gives no intervention direction. Four candidate heads permit exhaustive evaluation of six pairs on donors. Signed contrasts orient these edits. We leave direct comparison with neuron steering open.
 
 \paragraph{Intervention.}
-We kept model weights fixed. At each decoding step we modified the output $h_j$ of two selected heads at the last position, immediately before the attention output projection,
+At each step we edit two heads at the last position before output projection, keeping weights fixed.
 \[
      h'_j = h_j + g_j(h_j-\mu_j),\qquad |g_j|\leq 0.2 .
 \]
-Here $\mu_j$ is the calibration mean. Positive gains amplify deviations from that mean and negative gains attenuate them. For a matrix $X$ of signed pass-minus-fail attribution contrasts on training problems, we used ridge coefficients $w=X^\top(XX^\top+I)^{-1}\mathbf{1}$ to orient the gains. We rescaled coefficients within the selected sets to cap their magnitude. Each checkpoint supplied four candidate heads and hence six possible pairs. Granite and the three Qwen models used previously inspected heads in layers 15--20 and 11--16, respectively. For the other five models we selected the six successive attention blocks with the largest summed squared coefficients and took the four largest absolute coefficients in that window. The selection procedures differ across cohorts. Gemma supplied only six training contrasts.
+Gains amplify or attenuate deviations from calibration mean $\mu_j$. For signed training contrasts $X$ (pass minus failure), we rescale ridge coefficients $w=X^\top(XX^\top+I)^{-1}\mathbf{1}$ within selected sets to enforce the cap. Granite and the Qwen models use previously inspected heads in layers 15--20 and 11--16, respectively. For the other five, we maximize summed squared coefficients over six consecutive attention blocks and take the four largest absolute coefficients there. Gemma supplied only six contrasts.
 
-\paragraph{Selecting a pair before seeing test outcomes.}
-For Granite and the three Qwen checkpoints we estimated which pair would improve coverage on a new problem. We used 32 HumanEval problems as donors and evaluated on 32 MBPP problems from MultiPL-E~\citep{mbpp,multiple} available in C++, Java, Haskell, JavaScript, Go and Rust. We used the first 32 cases that passed validation in all six languages after shuffling the common IDs. Each checkpoint contributed 192 cells per benchmark.
+\paragraph{Donor retrieval.}
+For Granite and three Qwen models we used 32 HumanEval donors and 32 MBPP targets \citep{mbpp,multiple}. We shuffled common IDs and took the first 32 validated in all six non-Python languages per benchmark (192 cells per checkpoint).
 
 We generated two ordinary completions and measured signed gradient-times-centered-activation attribution for each candidate head. The descriptor contains four means, four mean absolute values, four absolute differences between draws and six mean pairwise products. We standardized features using same-checkpoint, same-language donors, clipped each coordinate to $[-3,3]$ and retrieved the eight nearest donors by squared distance. Let $d_i(P)$ be the change in the indicator of at least one pass on donor $i$ when pair $P$ steers the last six of eight draws. We chose the pair maximizing
 \[
@@ -43,7 +43,7 @@ Across four models, Joint covered 46.48\% versus 45.70\% for ordinary sampling (
 
 \subsection{Does rotating head pairs improve coverage at a fixed budget?}
 \label{sec:matched44}
-Here we test whether varying the intervention across draws broadens coverage. We drop retrieval and cycle through all six pairs six times, comparing each steered draw with ordinary sampling at the same seed. We retain the same eight initial ordinary outputs in both pools. This tests rotation at 44 draws, so the difference from Table~\ref{tab:pair8} cannot identify the effect of increasing the budget alone.
+We drop retrieval, retain eight shared ordinary draws and cycle through six pairs six times. Each steered draw has an ordinary control with the same seed. This evaluates a different policy from Table~\ref{tab:pair8} at a different budget.
 
 \begin{table}[!ht]
 \centering\small
@@ -69,10 +69,10 @@ Pooled & 51.79 & 52.78 & \textbf{+0.98}\\
 \end{table}
 
 \paragraph{Coverage across nine checkpoints.}
-Pooled MBPP coverage rose from 51.79\% to 52.78\% (Table~\ref{tab:matched44}). Six checkpoints improved, two declined and one tied. Resampling 32 problem IDs 10,000 times with translations and checkpoints together gave $+0.98$ pp (95\% interval $[-0.06,2.08]$). An exact two-sided sign-flip test on paired problem totals gave $p=0.105$. The direction of the average effect remains uncertain. Coverage measures whether a passing program exists in the pool. Selecting it without tests is a separate problem.
+The paired change was $+0.98$ pp (Table~\ref{tab:matched44}, 95\% interval $[-0.06,2.08]$, 10,000 resamples of the 32 IDs with languages and checkpoints together). An exact two-sided sign-flip test on problem totals gave $p=.105$. Coverage measures solution availability, leaving selection without tests unresolved.
 
 \paragraph{Variation by language.}
-Pooling checkpoints within each language, the largest change was in Java ($+3.82$ pp), followed by Go ($+1.74$), JavaScript and Rust ($+0.69$ each), C++ ($-0.35$) and Haskell ($-0.69$). Excluding Java reduced the pooled difference to $+0.42$ pp. These post hoc summaries describe where the observed change occurred. They do not establish a language-specific benefit.
+Changes ranged from $+3.82$ pp in Java to $-0.69$ in Haskell (Go $+1.74$, JavaScript and Rust $+0.69$ each, C++ $-0.35$). Excluding Java reduced the pooled difference to $+0.42$ pp. These language comparisons are exploratory.
 
 \paragraph{Why seed allocation matters.}
 For the four checkpoints in Table~\ref{tab:pair8}, steering covered 53.78\% when all six pairs reused the same six additional seeds. With 36 distinct additional seeds, steering covered 61.46\% versus 60.94\% for ordinary sampling. Only the latter comparison matches both candidate count and seed set.
