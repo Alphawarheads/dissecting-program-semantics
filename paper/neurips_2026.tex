@@ -21,19 +21,23 @@ Small code models often produce both correct and incorrect programs for the same
 \end{abstract}
 
 \section{Introduction}
-Codex solved 28.8\% of HumanEval in one draw and 70.2\% in 100 \citep{humaneval}. AlphaCode combined sampling with filtering and clustering to reach roughly median performance in simulated contests \citep{alphacode}. For small models, repeated generation and testing can erode the savings of compact inference. What distinguishes a pass from a failure on the same problem?
+Large language models can synthesize functions from natural-language specifications and solve algorithmic problems under competition constraints. Codex solved 28.8\% of HumanEval problems with a single sample and 70.2\% with up to 100 samples per problem \citep{humaneval}. AlphaCode combined large-scale sampling with filtering and clustering to reach roughly the median competitor in simulated Codeforces contests \citep{alphacode}. These results expose a practical difficulty. A model may generate a working solution somewhere in a large pool while still producing an incorrect program on the first attempt. What changes inside the model between those two outcomes?
 
-Superposition allows features to share dimensions in toy networks \citep{superposition}. In code, two loops might recruit similar units yet differ on the final index. We measure correctness by executable tests and recurrence by attribution overlap. Shared syntax alone could produce overlap.
+For small models, repeated sampling and testing can erase the savings of using a compact model. A developer may also lack tests to select a working solution. Even with the language and prompt held fixed, average accuracy obscures what passing and failing attempts share.
 
-Prior work links neurons to languages and concepts \citep{kargaran,yin}. We compare distinct, length-matched answers to ask whether recurrence tracks success and can guide decoding.
+A compact model must handle both language-specific syntax and operations shared across languages. In toy networks, superposition lets sparse features share dimensions at the cost of interference \citep{superposition}. Consider two loops that differ only in whether they include the final index. A unit might recur because both programs use a loop, yet tell us little about the boundary error. We measure correctness by executable tests and recurrence by overlap in attribution rankings. Shared syntax, identifiers or library calls can produce such overlap even when programs behave differently.
+
+Prior work identifies neurons associated with programming languages and concepts \citep{kargaran,yin}. We ask a complementary question. \emph{When the problem is held fixed, does the internal pattern that recurs across successful solutions also recur across failures?} We compare distinct programs of similar length, then vary the problem, programming language, instruction, and task. Across architectures, we compare which problems elicit similar attribution patterns without assuming a correspondence between neuron indices.
+
+Can a decoder use these patterns before it sees a test verdict? We ask where it should try an alternative token and which attention heads, if any, it should modify.
 
 \paragraph{Contributions.}
-We make three contributions.\footnote{Code and tables (private)\enspace \url{https://github.com/Alphawarheads/dissecting-program-semantics}.}
+Our study has three parts.\footnote{Code and tables (private)\enspace \url{https://github.com/Alphawarheads/dissecting-program-semantics}.}
 \begin{itemize}
 \setlength{\itemsep}{2pt}
-\item We compare neuron and head overlap by outcome and test module recurrence across tasks and languages in nine models.
-\item We index 5,299 candidate exercise families and verify 368 reference solutions in 16 languages.
-\item We test token exploration and head steering at matched sampling budgets with fixed weights.
+\item \textbf{Recurrence and correctness.} We compare modules, neurons and heads on matched programs, vary instructions, languages and tasks, and measure cross-model agreement on problem identity and correctness across nine small checkpoints.
+\item \textbf{Multilingual evaluation data.} We index 5,299 candidate exercise families and verify 368 reference implementations for 23 exercises in 16 languages. We document coverage and reuse restrictions separately from the main benchmark.
+\item \textbf{From recurrence to intervention.} We test whether attribution can guide token exploration or direct changes to attention heads without updating model weights. We compare token exploration with a logits-only ablation, then evaluate head selection and multi-pair steering separately at matched candidate budgets.
 \end{itemize}
 
 \section{Related Works}
